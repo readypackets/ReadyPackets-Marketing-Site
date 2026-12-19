@@ -15,15 +15,15 @@ All public customer-entry calls to action use the primary portal root (`https://
 
 - Story-led landing page with an explanation of the ReadyPackets process
 - Public pages for process, solution areas, FAQ, about, contact, privacy/cookies, accessibility, Terms of Use, and Refund Policy
-- An accessible, price-free packet explorer for seven approved offerings and all 19 associated tiers; opening a packet expands the full-width responsive comparison with every tier, timeline, outcome, and included offering
+- An accessible, price-free packet explorer for seven approved offerings and all 19 associated tiers; opening a packet expands the full-width responsive comparison with every tier, timeline, outcome, and included offering/expandable source description from Product Matrix v4.0
 - Semantic HTML, responsive CSS, keyboard-first navigation, reduced-motion support, and WCAG 2.2 AA design/test target
 - System-first Light/Dark/System icon control with local-only explicit preference storage
 - Indexable server-rendered-in-build HTML—no JavaScript required for core content
 - Canonical tags, Open Graph/Twitter metadata, Organization/WebSite/FAQ schema, XML sitemap, `robots.txt`, `llms.txt`, and `ai.txt`
-- Consent-first Microsoft Clarity measurement configured for the public website; no provider request before affirmative Analytics consent, while PostHog remains unconfigured
+- Consent-first Google Tag Manager (`GTM-KBV88BVM`) on every page including 404, plus Microsoft Clarity; no provider request before fresh Analytics consent, while PostHog remains unconfigured. GA4 reporting requires a published Google Analytics destination in the container
 - Consent-gated manual AdSense and direct-sponsorship capability, disabled by default and documented for required CMP/privacy review
 - Hostinger/Bluehost Apache/LiteSpeed `.htaccess` security headers and canonical-host redirect baseline
-- Supplied ReadyPackets Document-Flow trademark brand assets
+- Only the supplied, approved updated ReadyPackets light/dark PNG logo family; no retired Document-Flow artwork
 
 ## Local build
 
@@ -53,7 +53,7 @@ Edit `scripts/site-data.mjs` before a production build only to:
 2. Confirm the primary/alternate portal URLs.
 3. Review public copy, service boundaries, and legal/contact addresses.
 
-`src/assets/js/site-config.js` contains the public Microsoft Clarity project identifier for the ReadyPackets website. Add a PostHog project key only after the equivalent privacy review. Provider identifiers are public browser configuration—not secrets.
+The shared page head and 404 template set public Google container `GTM-KBV88BVM`; `src/assets/js/google-analytics.js` initializes its consent-first loader. `src/assets/js/site-config.js` contains the public Microsoft Clarity project identifier for the ReadyPackets website. Add a PostHog project key only after the equivalent privacy review. Provider identifiers are public browser configuration—not secrets.
 
 Analytics and advertising are still not loaded until a visitor affirmatively opts in through the matching privacy preference. Never place a password, private key, API secret, database credential, portal key, or any non-public value in `site-config.js`. Before configuring an ad identifier, follow [Advertising, Sponsorship, and Consent Operations](docs/ADVERTISING_AND_CONSENT_OPERATIONS.md); a browser preference gate is not a substitute for a certified CMP/TCF implementation where that is required.
 

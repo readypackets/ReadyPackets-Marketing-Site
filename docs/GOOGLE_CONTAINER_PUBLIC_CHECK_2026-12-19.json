@@ -1,0 +1,16 @@
+{
+  "endpoint": "https://www.googletagmanager.com/gtm.js?id=GTM-KBV88BVM",
+  "http_status": 200,
+  "sha256": "856586285b04c416269b99d5646c055d4235bf681f358f77e717f089f8e614dd",
+  "ga4_like_identifiers": [
+    "G-PS9J90TF19"
+  ],
+  "limitation": "Public script inspected as text only; not executed. Account ownership, consent-configured tags and Analytics reports not verified.",
+  "observed_automatic_user_data_settings": {
+    "auto_enabled": true,
+    "email_detection": true,
+    "phone_detection": true,
+    "address_detection": true
+  },
+  "required_operator_review": "Disable automatic user-provided-data capabilities in Google tag settings and verify the intended GA4 property/reporting."
+}

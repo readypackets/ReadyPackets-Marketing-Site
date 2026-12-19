@@ -1,0 +1,31 @@
+{
+  "tests": [
+    "fresh visitor has no provider requests",
+    "essential-only persists without analytics",
+    "advertising-only does not load Google or Clarity",
+    "Analytics choice loads each configured provider once",
+    "withdrawal reloads and blocks subsequent provider loads",
+    "readable stale grants stay blocked when writes/deletions fail",
+    "returning v2 visitor must consent again",
+    "keyboard offering details do not close their parent; packet exclusivity remains",
+    "11-page responsive reflow at 320px",
+    "11-page responsive reflow at 390px",
+    "11-page responsive reflow at 768px",
+    "11-page responsive reflow at 1024px",
+    "11-page responsive reflow at 1440px",
+    "light/dark presentation and no JavaScript/CSP errors",
+    "nested custom 404 has working root assets, preferences and Google coverage",
+    "returning Analytics visitor loads Google once on every page including 404"
+  ],
+  "passed": 16,
+  "pages": 11,
+  "widths": [
+    320,
+    390,
+    768,
+    1024,
+    1440
+  ],
+  "external_requests": "All intercepted/mocked; no provider telemetry",
+  "javascript_csp_errors": []
+}

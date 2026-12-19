@@ -197,6 +197,9 @@ p { margin: 0 0 1rem; }
 .packet-tier__features { display: grid; gap: .5rem; margin: 0; padding: 0; list-style: none; }
 .packet-tier__features li { position: relative; padding-left: 1.35rem; color: var(--body); font-size: .93rem; }
 .packet-tier__features li::before { position: absolute; top: .13rem; left: 0; color: var(--teal-dark); content: "✓"; font-weight: 900; }
+.packet-offering { min-width: 0; border: 0; border-radius: 0; background: transparent; overflow-wrap: anywhere; }
+.packet-offering > summary { min-height: 2.75rem; padding: .25rem 0; color: var(--heading); cursor: pointer; font-weight: 650; }
+.packet-offering > p { margin: .35rem 0 .75rem; color: var(--body); line-height: 1.65; }
 .packet-tier-tabs { display: flex; flex-wrap: wrap; gap: .45rem; padding-top: 1rem; }
 .packet-tier-button { min-height: 2.35rem; padding: .45rem .68rem; border: 1px solid var(--line); border-radius: 100rem; background: var(--surface); color: var(--body); font: inherit; font-size: .88rem; font-weight: 800; transition: background-color .15s ease, border-color .15s ease, color .15s ease, transform .15s ease; }
 .packet-tier-button:hover, .packet-tier-button[aria-selected="true"] { border-color: var(--teal-dark); background: var(--teal-dark); color: #fff; }

@@ -34,7 +34,7 @@ function footerHtml() {
 }
 
 function consentHtml() {
-  return `<aside id="cookie-banner" class="cookie-banner" aria-label="Cookie preferences" hidden><p><strong>Your privacy choices.</strong> ReadyPackets uses essential storage to remember this preference. Optional analytics and advertising are off until you choose them. Read the <a href="/privacy.html">Privacy &amp; cookie notice</a>.</p><div class="cookie-actions"><button class="button button--gold" type="button" data-consent-accept>Accept optional features</button><button class="button button--light" type="button" data-consent-essential>Use essential only</button><button class="text-button" type="button" data-consent-open>Customize</button></div></aside><dialog id="cookie-preferences" aria-labelledby="cookie-title"><form method="dialog"><h2 id="cookie-title">Privacy preferences</h2><p>Essential preference storage is required to remember this decision. Optional analytics and advertising are disabled unless you select them.</p><label><input type="checkbox" checked disabled><span><strong>Essential</strong><br>Remembers your privacy preference. Required for the site to honor your selection.</span></label><label><input id="analytics-preference" type="checkbox"><span><strong>Analytics (optional)</strong><br>Allows configured Microsoft Clarity measurement after affirmative consent. If ReadyPackets later configures PostHog, its autocapture and session replay remain disabled.</span></label><label><input id="advertising-preference" type="checkbox"><span><strong>Advertising (optional)</strong><br>Allows only a configured, clearly labelled sponsored placement or manual AdSense unit after affirmative consent. See the privacy notice before enabling this option.</span></label><div class="dialog-actions"><button class="button button--outline" type="button" data-consent-close>Cancel</button><button class="button" value="save" type="submit">Save preferences</button></div></form></dialog>`;
+  return `<aside id="cookie-banner" class="cookie-banner" aria-label="Cookie preferences" hidden><p><strong>Your privacy choices.</strong> ReadyPackets uses essential storage to remember this preference. Optional analytics and advertising are off until you choose them. Read the <a href="/privacy.html">Privacy &amp; cookie notice</a>.</p><div class="cookie-actions"><button class="button button--gold" type="button" data-consent-accept>Accept optional features</button><button class="button button--light" type="button" data-consent-essential>Use essential only</button><button class="text-button" type="button" data-consent-open>Customize</button></div></aside><dialog id="cookie-preferences" aria-labelledby="cookie-title"><form method="dialog"><h2 id="cookie-title">Privacy preferences</h2><p>Essential preference storage is required to remember this decision. Optional analytics and advertising are disabled unless you select them.</p><label><input type="checkbox" checked disabled><span><strong>Essential</strong><br>Remembers your privacy preference. Required for the site to honor your selection.</span></label><label><input id="analytics-preference" type="checkbox"><span><strong>Analytics (optional)</strong><br>Allows configured Google Analytics through Google Tag Manager and Microsoft Clarity measurement after affirmative consent. Google advertising consent stays denied. If ReadyPackets later configures PostHog, its autocapture and session replay remain disabled.</span></label><label><input id="advertising-preference" type="checkbox"><span><strong>Advertising (optional)</strong><br>Allows only a configured, clearly labelled sponsored placement or manual AdSense unit after affirmative consent. See the privacy notice before enabling this option.</span></label><div class="dialog-actions"><button class="button button--outline" type="button" data-consent-close>Cancel</button><button class="button" value="save" type="submit">Save preferences</button></div></form></dialog>`;
 }
 
 function pageSchema(page) {
@@ -52,6 +52,7 @@ function render(filename, page) {
 <html lang="en-US">
 <head>
   <meta charset="utf-8">
+  <script src="/assets/js/google-analytics.js" data-google-container="GTM-KBV88BVM"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#F7FAFB">
@@ -94,6 +95,7 @@ const versionedAssetSources = [
   path.join(source, "assets", "js", "site.js"),
   path.join(source, "assets", "js", "theme.js"),
   path.join(source, "assets", "js", "site-config.js"),
+  path.join(source, "assets", "js", "google-analytics.js"),
   ...brandAssets.sort().map((filename) => path.join(source, "assets", "brand", filename)),
 ];
 const revisionHash = createHash("sha256");
@@ -111,7 +113,7 @@ await cp(path.join(source, "llms.txt"), path.join(output, "llms.txt"));
 await cp(path.join(source, "ai.txt"), path.join(output, "ai.txt"));
 await cp(path.join(source, "sitemap.xml"), path.join(output, "sitemap.xml"));
 await cp(path.join(source, "humans.txt"), path.join(output, "humans.txt"));
-await writeFile(path.join(output, "404.html"), versionLocalAssetUrls(await readFile(path.join(source, "404.html"), "utf8")), "utf8");
+await writeFile(path.join(output, "404.html"), versionLocalAssetUrls((await readFile(path.join(source, "404.html"), "utf8")).replace("</body>", `${consentHtml()}\n</body>`)), "utf8");
 await cp(path.join(source, ".well-known"), path.join(output, ".well-known"), { recursive: true });
 for (const [filename, page] of Object.entries(pages)) {
   const destination = path.join(output, filename);

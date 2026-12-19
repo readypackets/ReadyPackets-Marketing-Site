@@ -3,9 +3,7 @@
   "use strict";
 
   const CONFIG = window.READYPACKETS_WEBSITE_CONFIG || {};
-  const CONSENT_KEY = "rp_website_consent_v2";
-  const LEGACY_CONSENT_KEY = "rp_website_consent_v1";
-  const CONSENT_VERSION = 2;
+  const PRIVACY = window.READYPACKETS_PRIVACY;
   const analyticsLoaded = { clarity: false, posthog: false };
   let posthogConfigured = false;
   let adsenseLoadPromise = null;
@@ -18,38 +16,11 @@
   }
 
   function readConsent() {
-    try {
-      const raw = localStorage.getItem(CONSENT_KEY);
-      if (!raw) return null;
-      const parsed = JSON.parse(raw);
-      if (parsed?.version !== CONSENT_VERSION || typeof parsed.analytics !== "boolean" || typeof parsed.advertising !== "boolean") return null;
-      return parsed;
-    } catch {
-      return null;
-    }
-  }
-
-  function clearLegacyConsent() {
-    try {
-      localStorage.removeItem(LEGACY_CONSENT_KEY);
-      document.cookie = `${LEGACY_CONSENT_KEY}=; Max-Age=0; Path=/; SameSite=Lax; Secure`;
-    } catch {
-      // Privacy preferences are optional browser storage; a storage failure leaves the site usable.
-    }
+    return PRIVACY?.readConsent() || null;
   }
 
   function writeConsent({ analytics, advertising }) {
-    const consent = {
-      version: CONSENT_VERSION,
-      essential: true,
-      analytics: Boolean(analytics),
-      advertising: Boolean(advertising),
-      updatedAt: new Date().toISOString(),
-    };
-    localStorage.setItem(CONSENT_KEY, JSON.stringify(consent));
-    document.cookie = `${CONSENT_KEY}=${encodeURIComponent(JSON.stringify({ version: CONSENT_VERSION, analytics: consent.analytics, advertising: consent.advertising }))}; Max-Age=31536000; Path=/; SameSite=Lax; Secure`;
-    clearLegacyConsent();
-    return consent;
+    return PRIVACY?.writeConsent({ analytics, advertising }) || null;
   }
 
   function setBannerVisible(visible) {
@@ -84,7 +55,7 @@
     script.src = `${host}/static/array.js`;
     script.referrerPolicy = "strict-origin-when-cross-origin";
     script.onload = () => {
-      if (!window.posthog || posthogConfigured) return;
+      if (!window.posthog || posthogConfigured || !readConsent()?.analytics) return;
       window.posthog.init(projectKey, {
         api_host: host,
         autocapture: false,
@@ -104,12 +75,14 @@
   function applyAnalytics(consent) {
     const analytics = CONFIG.analytics || {};
     if (!consent?.analytics) {
-      window.clarity?.("consent", false);
+      window.clarity?.("consentv2", { ad_Storage: "denied", analytics_Storage: "denied" });
       window.posthog?.opt_out_capturing?.();
       return;
     }
     loadClarity(safeConfig(analytics.clarityProjectId));
     loadPostHog(safeConfig(analytics.posthogProjectKey), safeConfig(analytics.posthogHost));
+    window.clarity?.("consentv2", { ad_Storage: "denied", analytics_Storage: "granted" });
+    if (posthogConfigured) window.posthog?.opt_in_capturing?.();
   }
 
   function validAdSensePublisher(value) {
@@ -254,8 +227,10 @@
   }
 
   function applyOptionalPreferences(consent) {
+    if (!PRIVACY) return; // A missing consent bootstrap must fail closed.
     applyAnalytics(consent);
     applyAdvertising(consent);
+    PRIVACY.applyGoogleConsent(consent);
   }
 
   function configureConsent() {
@@ -311,7 +286,7 @@
 
   function configurePacketExplorers() {
     $$(".packet-explorer").forEach((explorer) => {
-      const disclosures = $$('[data-packet-card] details', explorer);
+      const disclosures = $$('[data-packet-card] > .packet-card__details', explorer);
       let alreadyOpen = false;
 
       disclosures.forEach((disclosure) => {

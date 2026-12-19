@@ -3,6 +3,7 @@ import { access, readFile, readdir, stat } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { pages, site } from "./site-data.mjs";
+import { packetGroups } from "./packet-catalogue.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(root, "dist");
@@ -21,7 +22,7 @@ function contrastRatio(foreground, background) {
 
 const required = [
   ".htaccess", "404.html", "robots.txt", "sitemap.xml", "llms.txt", "ai.txt", "humans.txt", "site.webmanifest", ".well-known/security.txt",
-  "assets/css/site.css", "assets/js/site.js", "assets/js/theme.js", "assets/js/site-config.js",
+  "assets/css/site.css", "assets/js/site.js", "assets/js/theme.js", "assets/js/site-config.js", "assets/js/google-analytics.js",
   "assets/brand/readypackets-approved-header-icon-light.png", "assets/brand/readypackets-approved-header-icon-dark.png",
   "assets/brand/readypackets-approved-header-wordmark-light.png", "assets/brand/readypackets-approved-header-wordmark-dark.png",
   "assets/brand/readypackets-approved-header-rule-light.png", "assets/brand/readypackets-approved-header-rule-dark.png",
@@ -55,7 +56,12 @@ assert.ok(!("dependencies" in hostingerManifest), "Hostinger build manifest must
 assert.ok(!("devDependencies" in hostingerManifest), "Hostinger build manifest must not add build dependencies");
 const sourceJs = await readFile(path.join(dist, "assets/js/site.js"), "utf8");
 const themeJs = await readFile(path.join(dist, "assets/js/theme.js"), "utf8");
-assert.match(sourceJs, /rp_website_consent_v2/);
+const googleJs = await readFile(path.join(dist, "assets/js/google-analytics.js"), "utf8");
+assert.match(googleJs, /rp_website_consent_v3/);
+assert.match(sourceJs, /READYPACKETS_PRIVACY/);
+assert.match(sourceJs, /PRIVACY\.applyGoogleConsent\(consent\)/);
+assert.match(googleJs, /if \(!granted\)/);
+assert.match(googleJs, /window\.location\.reload\(\)/);
 assert.match(sourceJs, /consentv2/);
 assert.match(sourceJs, /function loadClarity\(projectId\)/);
 assert.match(sourceJs, /if \(!consent\?\.analytics\) \{[\s\S]*?return;[\s\S]*?\}[\s\S]*?loadClarity\(safeConfig\(analytics\.clarityProjectId\)\)/);
@@ -75,6 +81,7 @@ assert.match(sourceJs, /applyAdvertising/);
 assert.match(sourceJs, /adsensePublisherId/);
 assert.match(sourceJs, /advertising-preference/);
 assert.match(sourceJs, /data-ad-placement/);
+assert.match(sourceJs, /\[data-packet-card\] > \.packet-card__details/);
 assert.ok(!/https?:\/\//i.test(themeJs), "Theme preference loader must not contact an external origin");
 
 for (const [file, page] of Object.entries(pages)) {
@@ -155,6 +162,15 @@ assert.match(indexHtml, /readypackets-approved-header-icon-dark\.png/);
 assert.match(indexHtml, /readypackets-approved-header-wordmark-dark\.png/);
 assert.ok(!/readypackets-(?:full-lockup-square|document-flow|mark-(?:light|dark))/i.test(indexHtml), "Homepage must not use retired artwork");
 
+assert.equal(packetGroups.length, 7);
+assert.equal(packetGroups.reduce((count, group) => count + group.tiers.length, 0), 19);
+const offeringCount = packetGroups.flatMap((group) => group.tiers).reduce((count, tier) => count + tier.features.length, 0);
+assert.equal(offeringCount, 115, "Product Matrix v4.0 has 115 public offering descriptions");
+for (const group of packetGroups) for (const tier of group.tiers) for (const feature of tier.features) {
+  assert.ok(typeof feature.name === "string" && feature.name.trim(), "Every v4 offering must have a source heading");
+  assert.ok(typeof feature.description === "string" && feature.description.trim(), "Every v4 offering must have a source description");
+}
+
 for (const file of ["index.html", "solutions.html"]) {
   const html = await readFile(path.join(dist, file), "utf8");
   assert.equal((html.match(/data-packet-card/g) || []).length, 7, `${file} must render all seven approved packet groups`);
@@ -165,6 +181,12 @@ for (const file of ["index.html", "solutions.html"]) {
   assert.match(html, /Everything in Basic, plus:/);
   assert.match(html, /Everything in Standard, plus:/);
   assert.ok(!/\$\s*\d/.test(html), `${file} must not display a packet price`);
+  assert.equal((html.match(/class="packet-offering"/g) || []).length, offeringCount, `${file} must include a description disclosure for every offering`);
+  assert.match(html, /Friction &amp; Viability Snapshot/);
+  assert.match(html, /Operational Ownership &amp; Handoff Matrix/);
+  assert.match(html, /Operational Resilience &amp; Exception-Response Playbook/);
+  assert.ok(!/Basic Friction Analysis|One-Hour Operational Implementation Call|Two-Hour Senior Architect Strategy Session/.test(html), `${file} contains a superseded v3 offering`);
+  assert.ok(!/15%|2027 Pricing|NeuralNudge|Strategic Reserve/.test(html), `${file} contains non-public matrix material`);
 }
 
 for (const [file, placement] of [["index.html", "home-inline"], ["solutions.html", "solutions-inline"]]) {
@@ -207,6 +229,9 @@ assert.match(headers, /SetEnvIfNoCase Host "\^go\\\.readypackets\\\.com/);
 assert.match(headers, /X-Robots-Tag "noindex, nofollow, noarchive" env=rp_staging_host/);
 assert.match(headers, /pagead2\.googlesyndication\.com/);
 assert.match(headers, /googleads\.g\.doubleclick\.net/);
+assert.match(headers, /https:\/\/www\.googletagmanager\.com/);
+assert.match(headers, /https:\/\/\*\.google-analytics\.com/);
+assert.match(headers, /ErrorDocument 404 \/404\.html/);
 const stylesheet = await readFile(path.join(dist, "assets/css/site.css"), "utf8");
 assert.match(stylesheet, /:root\[data-theme="dark"\]/);
 assert.match(stylesheet, /@media \(prefers-color-scheme: dark\)/);
@@ -223,9 +248,22 @@ assert.match(stylesheet, /\.packet-tier-comparison/);
 assert.match(stylesheet, /\.ad-placement\[hidden\]/);
 const notFound = await readFile(path.join(dist, "404.html"), "utf8");
 assert.match(notFound, /<meta name="color-scheme" content="light dark">/);
-assert.match(notFound, /<script src="assets\/js\/theme\.js\?v=[a-f0-9]{12}"><\/script>/);
+assert.match(notFound, /<script src="\/assets\/js\/theme\.js\?v=[a-f0-9]{12}"><\/script>/);
 assert.match(notFound, /data-theme-toggle/);
 assert.match(notFound, /readypackets-approved-header-tagline-light\.png/);
+
+for (const file of [...Object.keys(pages), "404.html"]) {
+  const html = await readFile(path.join(dist, file), "utf8");
+  assert.match(html, /<head>\s*<meta charset="utf-8">\s*<script src="\/assets\/js\/google-analytics\.js\?v=[a-f0-9]{12}" data-google-container="GTM-KBV88BVM"><\/script>/);
+  assert.equal((html.match(/data-google-container="GTM-KBV88BVM"/g) || []).length, 1, `${file} must initialize Google only once`);
+  assert.ok(!/src="https:\/\/www\.googletagmanager\.com/.test(html), `${file} must not contact Google before consent`);
+  assert.ok(!html.includes("googletagmanager.com/ns.html"), `${file} must not bypass consent through a noscript iframe`);
+  assert.match(html, /data-consent-open/);
+  assert.match(html, /id="analytics-preference"/);
+  assert.match(html, /Google Analytics through Google Tag Manager/);
+  assert.match(html, /src="\/assets\/js\/site\.js\?v=[a-f0-9]{12}"/);
+}
+await import("./test-google-analytics.mjs");
 
 for (const file of required) {
   const info = await stat(path.join(dist, file));

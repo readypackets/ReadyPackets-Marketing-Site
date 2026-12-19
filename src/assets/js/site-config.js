@@ -3,7 +3,7 @@
  *
  * These values are embedded in browser-delivered files. Never place portal
  * credentials, API secrets, database information, encryption keys, payment
- * details, or any private value here. Microsoft Clarity project IDs, PostHog
+ * details, or any private value here. Google Tag Manager container IDs, Microsoft Clarity project IDs, PostHog
  * project keys, AdSense publisher IDs, and AdSense slot IDs are browser-visible
  * identifiers, not secrets.
  *
@@ -12,6 +12,9 @@
  * affirmative preference. Microsoft Clarity is configured for the public
  * ReadyPackets website; it must never be added as an unconditional page-head
  * tag because that would bypass the visitor's Analytics choice. See
+ * Google container GTM-KBV88BVM is set in the shared page head and 404 template,
+ * and loaded by the first-party google-analytics.js only after fresh Analytics
+ * consent (preference v3). Never also add an unconditional Google tag. See
  * docs/ANALYTICS_AND_PRIVACY.md and
  * docs/ADVERTISING_AND_CONSENT_OPERATIONS.md before changing these settings.
  */

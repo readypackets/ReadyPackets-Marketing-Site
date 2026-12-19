@@ -14,7 +14,9 @@ Confirm `Content-Security-Policy`, `X-Content-Type-Options`, `Referrer-Policy`, 
 
 ## Optional provider allowlist
 
-The CSP lists Microsoft Clarity and PostHog only to make optional, consented analytics possible. It also lists the minimal reviewed Google advertising origins required by the disabled-by-default manual-placement capability. An allowlisted CSP origin does not load a provider. `site.js` injects neither an analytics provider nor an advertising script until the visitor has actively selected the matching optional preference and the matching public configuration exists. The advertising implementation guide is [Advertising, Sponsorship, and Consent Operations](ADVERTISING_AND_CONSENT_OPERATIONS.md).
+The CSP allows the Google Tag Manager script at `https://www.googletagmanager.com` and Google Analytics collection/image origins, in addition to the existing Microsoft Clarity/PostHog and disabled-by-default advertising allowlists. These permissions do not load a provider. The first-party `google-analytics.js` blocks Google until fresh Analytics consent; `site.js` retains the corresponding analytics/advertising gates. Neither inline executable code nor `unsafe-eval` is allowed. Extra container integrations or preview tools need separate precise review, not a broad wildcard exemption. See [Analytics and Privacy](ANALYTICS_AND_PRIVACY.md) and [Advertising, Sponsorship, and Consent Operations](ADVERTISING_AND_CONSENT_OPERATIONS.md).
+
+`ErrorDocument 404 /404.html` serves the custom not-found page, which uses root-relative assets and the same consent controls/Google bootstrap as other pages. Verify a nested nonexistent URL returns HTTP 404 and that its permanent Cookie preferences control remains usable after a saved essential-only choice.
 
 ## Host compatibility
 

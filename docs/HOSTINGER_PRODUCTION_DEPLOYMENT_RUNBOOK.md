@@ -280,7 +280,9 @@ Also verify manually in a private/incognito browser window:
 - The mobile **Menu** control opens and closes with keyboard and touch.
 - The compact color-theme icon has an accessible name and cycles **System → Light → Dark → System** with keyboard, touch, and pointer input.
 - The cookie choice panel appears on a first visit.
-- **Use essential only** does not load Clarity or PostHog.
+- **Use essential only** and Advertising-only do not load Google Tag Manager, Clarity, or PostHog. Older consent records must prompt for a new choice.
+- Analytics consent loads the supplied Google container once on each page; withdrawal reloads and blocks subsequent loads. Test the custom 404 and its permanent Cookie preferences control too.
+- Home and solutions display seven v4.0 groups, 19 tiers and expandable offering descriptions; opening an offering does not close its parent packet.
 - Every customer-entry portal CTA, including the header **My Portal** button, opens `https://my.readypackets.com/` (the primary portal root), not a hard-coded registration path.
 - The header **My Portal** button remains clearly readable with a visible keyboard focus indicator in both Light and Dark theme modes.
 - The portal links do not redirect users back to the Hostinger marketing host.
@@ -293,11 +295,11 @@ Analytics is intentionally disabled by default. The site works fully without it.
 
 Only after the public privacy notice, provider settings, data-processing agreements, retention, and operator decisions are reviewed:
 
-1. Update `src/assets/js/site-config.js` in the private repository with a public Microsoft Clarity project ID and/or public PostHog project key.
-2. Confirm the endpoint is correct before building.
+1. Google container `GTM-KBV88BVM` is configured in the shared head/404 bootstrap; Clarity is configured in `src/assets/js/site-config.js`. Add PostHog only after equivalent review. Do not paste a second Google/GA4 tag.
+2. Verify the container's GA4 destination and disable automatic user-provided-data detection in Google tag settings. See the specific observed configuration and checklist in [Analytics and Privacy](ANALYTICS_AND_PRIVACY.md). Keep Google advertising consent denied.
 3. Commit and push the reviewed change to `main`.
 4. Confirm the GitHub validation and `hostinger-static` publication workflows are green, then confirm Hostinger deployed the new static branch. If using the manual fallback, run `npm run package` and upload the new static artifact instead.
-5. Test in a clean browser profile that neither provider script loads until the visitor affirmatively selects **Accept analytics**.
+5. Test in a clean browser profile that no provider script loads until the visitor affirmatively selects Analytics. Verify Tag Assistant and the intended GA4 Realtime/DebugView without duplicate page views; a published deploy branch is not proof of live hosting or Analytics reporting.
 
 Do not place API secrets, personal API keys, portal IDs, customer identifiers, database credentials, or portal tracking identifiers in the marketing-site configuration.
 

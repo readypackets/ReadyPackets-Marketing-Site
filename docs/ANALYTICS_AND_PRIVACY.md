@@ -1,53 +1,64 @@
-# Consent-First Optional Providers
+# Consent-first website analytics and optional providers
 
-## Default behavior
+## Current configuration
 
-The ReadyPackets website has no analytics or advertising dependency at build time and **does not load Microsoft Clarity, PostHog, AdSense, or a sponsor placement by default**. Microsoft Clarity is configured with a public project identifier for the ReadyPackets website; PostHog and advertising configuration remain empty. A browser loads an optional provider only when all of these conditions are true:
+The independent ReadyPackets website uses Google Tag Manager container **`GTM-KBV88BVM`** and Microsoft Clarity project **`z1tfowyskv`**. PostHog and advertising identifiers remain empty. There is no analytics package, authentication integration, hosted application dependency, or external build dependency.
 
-1. The site operator has entered the provider’s public project identifier in `src/assets/js/site-config.js`.
-2. The site has been rebuilt and deployed.
-3. The visitor has affirmatively selected the matching **Analytics** or **Advertising** preference in the privacy dialog.
+Every generated page, including the custom 404 page, includes one first-party `google-analytics.js` script immediately after the charset declaration at the top of `<head>`. Its `data-google-container` attribute contains the supplied public container ID. This locally hosted script initializes `window.dataLayer` and the supplied `gtag` function, sets consent defaults to denied, and creates the supplied async `https://www.googletagmanager.com/gtm.js?id=GTM-KBV88BVM` script only after affirmative **Analytics** consent. `gtag('js', new Date())` is queued before that asynchronous load. There is no unconditional external script, inline executable snippet, duplicate direct Google tag, or consent-bypassing noscript iframe.
 
-The user can select Essential only, choose either optional category, or withdraw a choice later. Essential local storage remembers that decision. The compact color-theme icon defaults to **System** and follows the operating-system preference; activation cycles System → Light → Dark, and only an explicit Light or Dark choice is stored locally, without being sent to an optional provider or the portal.
+This is the consent-gated equivalent of the owner's snippet, not a byte-for-byte unconditional insertion. Google’s current installation guide contains the supplied two-script form; adding the older two-part installation on top would create a duplicate.
 
-## Data minimization controls in the source
+## Consent and withdrawal
 
-| Control | ReadyPackets static site behavior |
-| --- | --- |
-| Default | No optional provider tag or network request before affirmative Analytics consent |
-| Consent | No provider tag or request before affirmative Analytics selection |
-| PostHog | `autocapture: false`, `capture_pageview: false`, `disable_session_recording: true`, `person_profiles: "never"`, and opt-out-by-default |
-| PostHog events | One reviewed page-view event with marketing-surface and path only |
-| Clarity | The public ReadyPackets website project is loaded after consent only; ConsentV2 is sent with analytics storage granted and ad storage denied |
-| Advertising | Disabled unless separately configured and the visitor selects Advertising; manual placements only, clearly labelled, and never inserted in navigation or portal actions |
-| Direct sponsors | A factual HTTPS sponsor link can render after Advertising consent; no sponsor tag or click-tracking code is injected by the website |
-| Form data | No marketing contact form exists; the site avoids collecting form values |
-| Portal linkage | No cross-site analytics handoff, shared session cookie, customer ID, e-mail, order ID, or portal identity is implemented |
-| Color theme | System is the default; explicit light/dark choices are local-only and do not affect consent or analytics behavior |
-| Withdrawal | New capture is stopped and configured providers receive an opt-out instruction |
+The shared first-party preference module is `window.READYPACKETS_PRIVACY`. Both the early Google bootstrap and deferred website behavior use the same reader/writer. Consent version **3** uses `rp_website_consent_v3`; versions 1 and 2 are not accepted and are removed where browser storage permits. Adding Google is a material provider change, so prior Analytics consent is not reused. A valid saved record needs Boolean Analytics/Advertising choices and a nonfuture update timestamp within one year.
 
-## Operator steps before enabling a provider
+Fresh visits, essential-only choices, advertising-only choices, expired records, malformed records, old records, and unavailable storage produce no Google or Clarity loader request. A browser-storage failure does not crash the preference dialog: the immediate choice is applied to the current page, while later visits ask again. Failed writes invalidate an old stored grant and set a denial-only cookie (`rp_website_consent_denied_v3`) so a readable stale grant cannot resume tracking after withdrawal/reload. A cookie is never used as a fallback permission to grant consent.
 
-1. Obtain legal/privacy review for the intended audience and jurisdictions.
-2. Publish reviewed final privacy/cookie notices, including provider identity, purpose, lawful basis, data categories, retention, recipients/transfers, and rights process.
-3. Configure provider-side privacy controls: region, data-processing agreement, retention, IP treatment, masking, access roles, and deletion/export process.
-4. Create a Microsoft Clarity project and/or PostHog project for the public website hostname only. Do not reuse a project configured to ingest portal, order, file, or support data.
-5. In `src/assets/js/site-config.js`, insert only the provider project identifier and supported PostHog host. These values are public browser configuration, not secrets.
-6. Rebuild, validate, deploy, and test both a fresh visitor and a visitor who chooses Essential only.
-7. Review the provider dashboard to confirm the event schema contains only approved marketing paths and no unexpected personal data.
+Google `analytics_storage` is granted only for Analytics. **`ad_storage`, `ad_user_data`, and `ad_personalization` always remain denied** for this Analytics integration, including when the separate Advertising category is selected. `ads_data_redaction` is enabled, URL passthrough is disabled, and the website does not enable Google signals or ad personalization signals.
 
-## Advertising activation
+Withdrawal first opts out other configured providers and updates Google to denied. If Google code has already loaded, the external script element is removed and the current document reloads, ending the existing provider runtime. Removing a script alone would not unload JavaScript that already executed. Cross-tab withdrawal/removal also reloads an already-consented tab. A request already in flight may finish; consent is not retrospective deletion of provider-held data.
 
-Advertising requires the additional requirements in [Advertising, Sponsorship, and Consent Operations](ADVERTISING_AND_CONSENT_OPERATIONS.md). The ReadyPackets preference dialog is a browser-level fail-closed gate; it is not represented as a replacement for a Google-certified CMP/TCF implementation where Google requires one for EEA, UK, or Swiss advertising traffic. Do not enable an AdSense publisher ID or slot until the advertising checklist, provider review, and required CMP have been completed.
+Clarity receives ConsentV2 with analytics granted/denied as appropriate and advertising denied. Optional PostHog retains disabled autocapture/session replay, `person_profiles: 'never'`, opt-out-by-default, and the reviewed path-only website event. Its delayed loader checks consent again before initialization. Advertising retains its separate configured-placement gate.
 
-## Never place these values in the marketing repository or public configuration
+## Google Analytics versus Tag Manager
 
-- Provider management/API keys
-- Portal database credentials or connection strings
-- Session, CSRF, encryption, backup, signing, OAuth, SAML, Stripe, Microsoft Graph, SMTP, or Cloudflare secrets
-- Customer/account/order/file identifiers
-- Any production `portal.env` content
+`GTM-KBV88BVM` is a **Tag Manager container ID**, not a GA4 measurement ID. The site installs the supplied container; GA4 reports depend on a Google Analytics destination/Google tag being configured and published inside it. Do not invent a `G-...` measurement ID or also paste a standalone GA4 tag into the website.
 
-## Compliance posture
+The application source cannot prove correct property ownership, destination settings, tag firing, reporting, access roles, retention, or data processing. These are separate provider-side acceptance checks. No Google account settings are changed by this repository update.
 
-The controls are designed to support consent-first privacy operations and reduce collection. They do not by themselves establish GDPR, UK GDPR, ePrivacy, CPRA/CCPA, state privacy, or other regulatory compliance. The site operator remains responsible for legal basis, notice, consent records where required, vendor terms, transfer safeguards, data-subject rights, provider settings, retention, and jurisdiction-specific obligations.
+The public container endpoint returned HTTP 200 on December 19, 2026. Its downloaded code, inspected as text only, contains destination identifier **`G-PS9J90TF19`**, enhanced event-detection flags, and an automatic user-provided-data capability with email/phone/address detection enabled. This is evidence of a published configuration, not proof of data collection or reporting. The site keeps advertising-user-data consent denied and never explicitly supplies user data, but automatic detection should also be disabled in Google’s own settings for this public marketing integration. That account setting is not controlled by a static source deployment. The scoped check is recorded in `GOOGLE_CONTAINER_PUBLIC_CHECK_2026-12-19.json`; the container was not executed during development tests.
+
+For the owner’s Google workspace:
+
+1. Open the supplied container in Google Tag Manager and verify that its published Google Analytics destination belongs to the intended ReadyPackets GA4 web stream for `https://www.readypackets.com/`. If no destination exists, configure the Google tag with the actual Tag ID from that property.
+2. Use the Google-recommended Initialization trigger for the destination, with **additional consent required for `analytics_storage`**. Review every other container tag; remove or block tags that lack consent checks, especially custom HTML or advertising tags. Keep this container restricted to reviewed public website measurement.
+3. If introducing a container-side consent template, use Google’s `setDefaultConsentState` / `updateConsentState` APIs and ensure it does not override the site's denied defaults or ignore withdrawal. Google recommends those APIs for GTM templates. This site instead uses the documented on-page gtag consent alternative, with the entire container blocked until an affirmative choice and a fresh document on withdrawal. Avoid firing arbitrary measurement events concurrently with consent updates.
+4. In **Google tag settings → Allow user-provided data capabilities**, disable automatic user-provided-data detection/collection (including email, phone, and address) for this marketing integration. Review enhanced measurement, URL/query collection, outbound-link URLs, masking, Google signals, linked ad products, retention, region, access roles, export/deletion controls, and applicable terms. The site sets query/fragment-free Google page-location/referrer parameters, but a container tag can override them or inspect the page directly. Do not enable collection of sensitive URL parameters, form inputs, authenticated information, or portal identifiers.
+5. Preview the deployed site with Google Tag Assistant. Test fresh, essential-only, Analytics-only, advertising-only, repeat visits, and withdrawal. Confirm one destination/page view per page, no duplicate tags, and no provider request before consent. Preview may require a separately reviewed CSP change; do not broadly relax production CSP.
+6. Confirm expected events in the intended GA4 Realtime/DebugView, then verify ordinary reporting after processing. A successful static build or a successful container download is not proof of Analytics reporting.
+
+## Data minimization and security
+
+The website has no contact form, portal API connection, shared portal session cookie, or cross-site identity handoff. It does not send custom emails, account/order/file/payment identifiers, document names, messages, or authenticated portal identifiers to Google or Clarity. Providers may still process permitted browser/device/network information and configured website interactions.
+
+Apache/LiteSpeed CSP adds only the Google Tag Manager script origin and Google Analytics collection/image origins needed by this integration. It retains `script-src 'self'` with explicit provider allowlists, no `unsafe-inline`, no `unsafe-eval`, no wildcard global origin, and the existing frame/object restrictions. Custom HTML tags, extra integrations, advertising services, or debug tools may be blocked intentionally. Review a precise additional origin before adding it. Hosts that ignore `.htaccess` need equivalent headers configured in their hosting/CDN layer.
+
+Never commit provider management/API tokens, portal settings, passwords, private keys, customer data, or service credentials. Public GTM/Clarity identifiers are not secrets. See [Advertising and Consent Operations](ADVERTISING_AND_CONSENT_OPERATIONS.md) before enabling advertising; the site's dialog is not a Google-certified CMP/TCF implementation.
+
+## Validation
+
+`npm run validate` checks every normal page and 404 for a single versioned first-party Google head bootstrap, matching container ID, usable consent controls, and no unconditional Google loader/iframe. It also runs `scripts/test-google-analytics.mjs`, which exercises consent/default ordering, old/expired/corrupt records, duplicate prevention, advertising denial, withdrawal, cross-tab changes, and blocked storage without contacting Google.
+
+`scripts/test-browser.py` is an optional development-only Chromium/Playwright regression runner. It serves the static artifact with the actual CSP and mocks all external provider responses. Playwright is not a website runtime/build dependency. Mocked tests demonstrate website loading/privacy behavior, not actual Google Analytics processing.
+
+## Sources verified December 19, 2026
+
+- [Google: Install a web container](https://support.google.com/tagmanager/answer/14847097?hl=en) — current supplied snippet form and high-in-head placement.
+- [Google: Set up consent mode](https://developers.google.com/tag-platform/security/guides/consent) — denied defaults, consent v2 types, updates/withdrawal, recommended GTM template APIs, and documented on-page alternative.
+- [Google: Set up Google Analytics in Tag Manager](https://support.google.com/tagmanager/answer/9442095?hl=en) — Analytics destination, Tag ID, preview, and publishing.
+- [Google: Configure Google tag settings](https://support.google.com/analytics/answer/12131703?hl=en) — automatic event detection and user-provided-data capabilities.
+- [Google: Consent mode reference](https://support.google.com/tagmanager/answer/13802165?hl=en) — advertising-user-data denial and the distinction between denied storage and blocked tag loading.
+
+## Compliance responsibility
+
+These controls support consent-first operation; they do not certify ADA, GDPR, ePrivacy, CPRA, or other legal compliance. ReadyPackets remains responsible for legal/privacy review, final notices, lawful basis, vendor terms, retention, rights requests, transfer safeguards, provider configuration, and deployed acceptance testing. The System/Light/Dark preference remains local-only and independent of analytics consent.
