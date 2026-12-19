@@ -1,0 +1,182 @@
+{
+  "checked_at": "2026-12-19T20:46:27.000584+00:00",
+  "site": "https://www.readypackets.com",
+  "pages": [
+    {
+      "path": "/",
+      "status": 200,
+      "google_bootstraps": 1,
+      "preferences": true,
+      "v4_heading": true,
+      "csp_allows_google": true,
+      "csp_no_unsafe_inline": true,
+      "csp_present": true,
+      "asset_revisions": [
+        "5a6593b16945"
+      ],
+      "custom_404": false
+    },
+    {
+      "path": "/process.html",
+      "status": 200,
+      "google_bootstraps": 1,
+      "preferences": true,
+      "v4_heading": false,
+      "csp_allows_google": true,
+      "csp_no_unsafe_inline": true,
+      "csp_present": true,
+      "asset_revisions": [
+        "5a6593b16945"
+      ],
+      "custom_404": false
+    },
+    {
+      "path": "/solutions.html",
+      "status": 200,
+      "google_bootstraps": 1,
+      "preferences": true,
+      "v4_heading": true,
+      "csp_allows_google": true,
+      "csp_no_unsafe_inline": true,
+      "csp_present": true,
+      "asset_revisions": [
+        "5a6593b16945"
+      ],
+      "custom_404": false
+    },
+    {
+      "path": "/faq.html",
+      "status": 200,
+      "google_bootstraps": 1,
+      "preferences": true,
+      "v4_heading": false,
+      "csp_allows_google": true,
+      "csp_no_unsafe_inline": true,
+      "csp_present": true,
+      "asset_revisions": [
+        "5a6593b16945"
+      ],
+      "custom_404": false
+    },
+    {
+      "path": "/about.html",
+      "status": 200,
+      "google_bootstraps": 1,
+      "preferences": true,
+      "v4_heading": false,
+      "csp_allows_google": true,
+      "csp_no_unsafe_inline": true,
+      "csp_present": true,
+      "asset_revisions": [
+        "5a6593b16945"
+      ],
+      "custom_404": false
+    },
+    {
+      "path": "/contact.html",
+      "status": 200,
+      "google_bootstraps": 1,
+      "preferences": true,
+      "v4_heading": false,
+      "csp_allows_google": true,
+      "csp_no_unsafe_inline": true,
+      "csp_present": true,
+      "asset_revisions": [
+        "5a6593b16945"
+      ],
+      "custom_404": false
+    },
+    {
+      "path": "/privacy.html",
+      "status": 200,
+      "google_bootstraps": 1,
+      "preferences": true,
+      "v4_heading": false,
+      "csp_allows_google": true,
+      "csp_no_unsafe_inline": true,
+      "csp_present": true,
+      "asset_revisions": [
+        "5a6593b16945"
+      ],
+      "custom_404": false
+    },
+    {
+      "path": "/accessibility.html",
+      "status": 200,
+      "google_bootstraps": 1,
+      "preferences": true,
+      "v4_heading": false,
+      "csp_allows_google": true,
+      "csp_no_unsafe_inline": true,
+      "csp_present": true,
+      "asset_revisions": [
+        "5a6593b16945"
+      ],
+      "custom_404": false
+    },
+    {
+      "path": "/terms/",
+      "status": 200,
+      "google_bootstraps": 1,
+      "preferences": true,
+      "v4_heading": false,
+      "csp_allows_google": true,
+      "csp_no_unsafe_inline": true,
+      "csp_present": true,
+      "asset_revisions": [
+        "5a6593b16945"
+      ],
+      "custom_404": false
+    },
+    {
+      "path": "/refunds/",
+      "status": 200,
+      "google_bootstraps": 1,
+      "preferences": true,
+      "v4_heading": false,
+      "csp_allows_google": true,
+      "csp_no_unsafe_inline": true,
+      "csp_present": true,
+      "asset_revisions": [
+        "5a6593b16945"
+      ],
+      "custom_404": false
+    },
+    {
+      "path": "/marketing-release-check-missing/deep-page",
+      "status": 404,
+      "google_bootstraps": 1,
+      "preferences": true,
+      "v4_heading": false,
+      "csp_allows_google": true,
+      "csp_no_unsafe_inline": true,
+      "csp_present": true,
+      "asset_revisions": [
+        "5a6593b16945"
+      ],
+      "custom_404": true
+    }
+  ],
+  "result": "passed",
+  "limits": "Read-only live HTML/header checks. No browser/provider script execution, account/dashboard access, or direct hosting change. GA4 reporting not verified.",
+  "asset_byte_matches": [
+    {
+      "path": "assets/js/google-analytics.js",
+      "status": 200,
+      "sha256": "e4ca3cb894ff5efcbafac5f58c2a90d286920f1650ac5508477abc58c387aff3",
+      "matches_reviewed_dist": true
+    },
+    {
+      "path": "assets/js/site.js",
+      "status": 200,
+      "sha256": "717030345852ea587cdc9d7ecd57c6e219fd5f095a9928910dd0e791e85e70e9",
+      "matches_reviewed_dist": true
+    },
+    {
+      "path": "assets/css/site.css",
+      "status": 200,
+      "sha256": "74ce46327bfb714e15757bddbda2b080a25f9ab034c8b6f396652fa1291e1676",
+      "matches_reviewed_dist": true
+    }
+  ]
+}

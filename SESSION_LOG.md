@@ -487,3 +487,16 @@ The public configuration contains blank publisher/slot/sponsor values. Before a 
 Completed 2026-12-19T20:45:01.084015+00:00: `npm run package` passed, including **12 dependency-free Google consent scenarios** and **10 normal pages / 35 required artifacts**. The complete Chromium suite passed **16 scenarios**, including the failed-write/deletion withdrawal reproduction, all 11 pages, five screen widths, keyboard disclosures, actual CSP and no JavaScript/CSP errors. All external provider traffic was mocked. The test cookie model was corrected to preserve independent browser cookies rather than overwrite the entire cookie string; the strengthened regressions then passed.
 
 The final archive passes ZIP integrity and public-only membership checks. SHA-256: `c32ed4b20d1fb16645d3e0998131283899006685b0bd391bc7e3be4d6ca1bbb0`. Source syntax, whitespace and changed-file high-confidence credential checks passed. The final source/docs publication and workflows follow.
+
+### GitHub and live publication acceptance
+
+Implementation source commit: **`6005f2f072301509aadb9ef2178c3f3029ce746c`**, published to `main`. Both exact-commit workflows passed:
+
+- [Static marketing site validation — 50537638427](https://github.com/readypackets/ReadyPackets-Marketing-Site/actions/runs/50537638427).
+- [Publish Hostinger static branch — 50537638482](https://github.com/readypackets/ReadyPackets-Marketing-Site/actions/runs/50537638482).
+
+The generated `hostinger-static` source marker was independently read and equals that implementation commit. Read-only production checks now confirm that **all 11 live routes** serve one Google bootstrap and working preference markup, expected normal/404 HTTP status, and a Google-compatible restrictive CSP. Homepage and solutions contain the v4 replacement. Live Google bootstrap, site behavior and CSS bytes match the exact tested static release; asset revision is `5a6593b16945`. An initial generic urllib asset request returned 403; repeating the public read with the same explicit release-check User-Agent and site Referer used by accepted requests returned 200 and matching bytes. No hosting/security setting was changed for that check.
+
+The existing GitHub/hosting publication path made the release visible; no direct Hostinger account or server operation was performed. This validates deployed HTML/first-party assets, not actual GA4 collection/reporting. Google-side automatic user-data detection should be disabled and the intended property/Realtime reports verified using `docs/ANALYTICS_AND_PRIVACY.md`. No Google account change or provider telemetry test was performed.
+
+Authoritative evidence: `docs/GITHUB_IMPLEMENTATION_VALIDATION_2026-12-19.json` and `docs/LIVE_MARKETING_CHECK_2026-12-19.json`. This closing documentation commit publishes these results and triggers the existing workflows again without changing website runtime assets.
