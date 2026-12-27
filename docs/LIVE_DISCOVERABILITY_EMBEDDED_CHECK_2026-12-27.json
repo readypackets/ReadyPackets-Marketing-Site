@@ -1,0 +1,420 @@
+{
+  "checkedAt": "2026-12-27T18:59:18.416365+00:00",
+  "pages": [
+    {
+      "path": "/",
+      "status": 200,
+      "canonical": "https://www.readypackets.com/",
+      "title": "ReadyPackets | Turn a business idea into a prepared business packet",
+      "descriptionLength": 137,
+      "initialMainTextCharacters": 33391,
+      "schemaTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "staticHeadingsAndContent": true,
+      "searchIndexable": true
+    },
+    {
+      "path": "/process.html",
+      "status": 200,
+      "canonical": "https://www.readypackets.com/process.html",
+      "title": "The ReadyPackets process | A clear path from idea to prepared packet",
+      "descriptionLength": 125,
+      "initialMainTextCharacters": 1888,
+      "schemaTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "staticHeadingsAndContent": true,
+      "searchIndexable": true
+    },
+    {
+      "path": "/solutions.html",
+      "status": 200,
+      "canonical": "https://www.readypackets.com/solutions.html",
+      "title": "What ReadyPackets builds | Business documentation and operating foundations",
+      "descriptionLength": 134,
+      "initialMainTextCharacters": 31082,
+      "schemaTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "staticHeadingsAndContent": true,
+      "searchIndexable": true
+    },
+    {
+      "path": "/tutorials.html",
+      "status": 200,
+      "canonical": "https://www.readypackets.com/tutorials.html",
+      "title": "ReadyPackets Tutorials | Company overview and Packet 1\u00e2\u0080\u00937 videos",
+      "descriptionLength": 142,
+      "initialMainTextCharacters": 4334,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage"
+      ],
+      "staticHeadingsAndContent": true,
+      "searchIndexable": true
+    },
+    {
+      "path": "/faq.html",
+      "status": 200,
+      "canonical": "https://www.readypackets.com/faq.html",
+      "title": "ReadyPackets FAQ | Clear answers for founders",
+      "descriptionLength": 115,
+      "initialMainTextCharacters": 2774,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "FAQPage"
+      ],
+      "staticHeadingsAndContent": true,
+      "searchIndexable": true
+    },
+    {
+      "path": "/about.html",
+      "status": 200,
+      "canonical": "https://www.readypackets.com/about.html",
+      "title": "About ReadyPackets | A clearer way to prepare a business",
+      "descriptionLength": 121,
+      "initialMainTextCharacters": 1141,
+      "schemaTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "staticHeadingsAndContent": true,
+      "searchIndexable": true
+    },
+    {
+      "path": "/contact.html",
+      "status": 200,
+      "canonical": "https://www.readypackets.com/contact.html",
+      "title": "Contact ReadyPackets | General questions and portal access",
+      "descriptionLength": 121,
+      "initialMainTextCharacters": 1194,
+      "schemaTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "staticHeadingsAndContent": true,
+      "searchIndexable": true
+    },
+    {
+      "path": "/privacy.html",
+      "status": 200,
+      "canonical": "https://www.readypackets.com/privacy.html",
+      "title": "Privacy & cookie notice | ReadyPackets website",
+      "descriptionLength": 142,
+      "initialMainTextCharacters": 7089,
+      "schemaTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "staticHeadingsAndContent": true,
+      "searchIndexable": true
+    },
+    {
+      "path": "/accessibility.html",
+      "status": 200,
+      "canonical": "https://www.readypackets.com/accessibility.html",
+      "title": "Accessibility statement | ReadyPackets website",
+      "descriptionLength": 97,
+      "initialMainTextCharacters": 1503,
+      "schemaTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "staticHeadingsAndContent": true,
+      "searchIndexable": true
+    },
+    {
+      "path": "/terms/",
+      "status": 200,
+      "canonical": "https://www.readypackets.com/terms/",
+      "title": "Terms of Use | ReadyPackets",
+      "descriptionLength": 85,
+      "initialMainTextCharacters": 3679,
+      "schemaTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "staticHeadingsAndContent": true,
+      "searchIndexable": true
+    },
+    {
+      "path": "/refunds/",
+      "status": 200,
+      "canonical": "https://www.readypackets.com/refunds/",
+      "title": "Refund Policy | ReadyPackets",
+      "descriptionLength": 115,
+      "initialMainTextCharacters": 4339,
+      "schemaTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "staticHeadingsAndContent": true,
+      "searchIndexable": true
+    }
+  ],
+  "sitemapLocations": [
+    "https://www.readypackets.com/",
+    "https://www.readypackets.com/process.html",
+    "https://www.readypackets.com/solutions.html",
+    "https://www.readypackets.com/tutorials.html",
+    "https://www.readypackets.com/faq.html",
+    "https://www.readypackets.com/about.html",
+    "https://www.readypackets.com/contact.html",
+    "https://www.readypackets.com/accessibility.html",
+    "https://www.readypackets.com/privacy.html",
+    "https://www.readypackets.com/terms/",
+    "https://www.readypackets.com/refunds/"
+  ],
+  "discoveryFiles": [
+    "robots.txt",
+    "sitemap.xml",
+    "llms.txt",
+    "ai.txt"
+  ],
+  "representativeCrawlerResponses": [
+    {
+      "userAgent": "Googlebot",
+      "robotsAllowsPublicTutorial": true,
+      "responses": [
+        {
+          "path": "/tutorials.html",
+          "status": 200,
+          "initialContentAvailable": true,
+          "gatewayRestrictionObserved": false
+        },
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "initialContentAvailable": true,
+          "gatewayRestrictionObserved": false
+        },
+        {
+          "path": "/llms.txt",
+          "status": 403,
+          "initialContentAvailable": false,
+          "gatewayRestrictionObserved": true
+        }
+      ],
+      "allSampleResponsesAvailable": false,
+      "actualSearchEngineIndexingProven": false,
+      "verifiedCrawlerIPUsed": false
+    },
+    {
+      "userAgent": "bingbot",
+      "robotsAllowsPublicTutorial": true,
+      "responses": [
+        {
+          "path": "/tutorials.html",
+          "status": 403,
+          "initialContentAvailable": false,
+          "gatewayRestrictionObserved": true
+        },
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "initialContentAvailable": true,
+          "gatewayRestrictionObserved": false
+        },
+        {
+          "path": "/llms.txt",
+          "status": 403,
+          "initialContentAvailable": false,
+          "gatewayRestrictionObserved": true
+        }
+      ],
+      "allSampleResponsesAvailable": false,
+      "actualSearchEngineIndexingProven": false,
+      "verifiedCrawlerIPUsed": false
+    },
+    {
+      "userAgent": "OAI-SearchBot",
+      "robotsAllowsPublicTutorial": true,
+      "responses": [
+        {
+          "path": "/tutorials.html",
+          "status": 200,
+          "initialContentAvailable": true,
+          "gatewayRestrictionObserved": false
+        },
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "initialContentAvailable": true,
+          "gatewayRestrictionObserved": false
+        },
+        {
+          "path": "/llms.txt",
+          "status": 200,
+          "initialContentAvailable": true,
+          "gatewayRestrictionObserved": false
+        }
+      ],
+      "allSampleResponsesAvailable": true,
+      "actualSearchEngineIndexingProven": false,
+      "verifiedCrawlerIPUsed": false
+    },
+    {
+      "userAgent": "ChatGPT-User",
+      "robotsAllowsPublicTutorial": true,
+      "responses": [
+        {
+          "path": "/tutorials.html",
+          "status": 200,
+          "initialContentAvailable": true,
+          "gatewayRestrictionObserved": false
+        },
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "initialContentAvailable": true,
+          "gatewayRestrictionObserved": false
+        },
+        {
+          "path": "/llms.txt",
+          "status": 200,
+          "initialContentAvailable": true,
+          "gatewayRestrictionObserved": false
+        }
+      ],
+      "allSampleResponsesAvailable": true,
+      "actualSearchEngineIndexingProven": false,
+      "verifiedCrawlerIPUsed": false
+    },
+    {
+      "userAgent": "Claude-SearchBot",
+      "robotsAllowsPublicTutorial": true,
+      "responses": [
+        {
+          "path": "/tutorials.html",
+          "status": 200,
+          "initialContentAvailable": true,
+          "gatewayRestrictionObserved": false
+        },
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "initialContentAvailable": true,
+          "gatewayRestrictionObserved": false
+        },
+        {
+          "path": "/llms.txt",
+          "status": 200,
+          "initialContentAvailable": true,
+          "gatewayRestrictionObserved": false
+        }
+      ],
+      "allSampleResponsesAvailable": true,
+      "actualSearchEngineIndexingProven": false,
+      "verifiedCrawlerIPUsed": false
+    },
+    {
+      "userAgent": "Claude-User",
+      "robotsAllowsPublicTutorial": true,
+      "responses": [
+        {
+          "path": "/tutorials.html",
+          "status": 200,
+          "initialContentAvailable": true,
+          "gatewayRestrictionObserved": false
+        },
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "initialContentAvailable": true,
+          "gatewayRestrictionObserved": false
+        },
+        {
+          "path": "/llms.txt",
+          "status": 200,
+          "initialContentAvailable": true,
+          "gatewayRestrictionObserved": false
+        }
+      ],
+      "allSampleResponsesAvailable": true,
+      "actualSearchEngineIndexingProven": false,
+      "verifiedCrawlerIPUsed": false
+    },
+    {
+      "userAgent": "PerplexityBot",
+      "robotsAllowsPublicTutorial": true,
+      "responses": [
+        {
+          "path": "/tutorials.html",
+          "status": 200,
+          "initialContentAvailable": true,
+          "gatewayRestrictionObserved": false
+        },
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "initialContentAvailable": true,
+          "gatewayRestrictionObserved": false
+        },
+        {
+          "path": "/llms.txt",
+          "status": 200,
+          "initialContentAvailable": true,
+          "gatewayRestrictionObserved": false
+        }
+      ],
+      "allSampleResponsesAvailable": true,
+      "actualSearchEngineIndexingProven": false,
+      "verifiedCrawlerIPUsed": false
+    },
+    {
+      "userAgent": "Perplexity-User",
+      "robotsAllowsPublicTutorial": true,
+      "responses": [
+        {
+          "path": "/tutorials.html",
+          "status": 200,
+          "initialContentAvailable": true,
+          "gatewayRestrictionObserved": false
+        },
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "initialContentAvailable": true,
+          "gatewayRestrictionObserved": false
+        },
+        {
+          "path": "/llms.txt",
+          "status": 200,
+          "initialContentAvailable": true,
+          "gatewayRestrictionObserved": false
+        }
+      ],
+      "allSampleResponsesAvailable": true,
+      "actualSearchEngineIndexingProven": false,
+      "verifiedCrawlerIPUsed": false
+    }
+  ],
+  "trainingCrawlerPolicy": [
+    {
+      "userAgent": "GPTBot",
+      "robotsAllowsPublicTutorial": false
+    },
+    {
+      "userAgent": "ClaudeBot",
+      "robotsAllowsPublicTutorial": false
+    },
+    {
+      "userAgent": "Google-Extended",
+      "robotsAllowsPublicTutorial": false
+    }
+  ],
+  "cloudflareManagedRobotsPresent": true,
+  "real404": true,
+  "guarantees": {
+    "allDevices": false,
+    "legalADACompliance": false,
+    "searchRankingOrAIInclusion": false
+  },
+  "limits": "User-Agent probes verify current HTTP availability and robots intent only, not genuine verified-IP crawler visits or future inclusion. Cloudflare/account-side crawler rules can change. Search Console/Bing ownership and sitemap submission remain recommended."
+}

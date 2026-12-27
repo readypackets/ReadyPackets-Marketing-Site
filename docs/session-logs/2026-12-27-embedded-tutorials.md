@@ -95,3 +95,31 @@ A temporary release-verifier bug initially counted `data-video-player` together 
 The header/metadata/discovery follow-up passed a fresh `npm run package`, all **10 dedicated embedded scenarios / 128 active geometry combinations**, and **eight accessibility scans with zero automated violations**. A separate read-only source reviewer found no blocker and confirmed no training opt-in, broadened CSP, runtime dependency or portal exposure. Previous 24-scenario all-route/browser results remain applicable to the unchanged visual/browser code; the modified header parser was tested afresh. Archive SHA-256: `3c520f0ce7f8c06bc296146146e8e110df560585f35559a119c7b47453bbb88d`.
 
 The corrected public header, metadata, robots rules and real desktop/mobile controls must be checked after this source publication. No Cloudflare settings, bot-training permission, provider account or portal data is changed. The existing real-player bot-challenge limitation remains explicit.
+
+## Final live acceptance
+
+Corrected implementation source: **`ee616a83a31b0333a6676b045ff12103b9b07114`**. Both exact-commit GitHub workflows passed: [Static marketing site validation — 52155812036](https://github.com/readypackets/ReadyPackets-Marketing-Site/actions/runs/52155812036) and [Publish Hostinger static branch — 52155812023](https://github.com/readypackets/ReadyPackets-Marketing-Site/actions/runs/52155812023). The generated `hostinger-static` source marker matched that exact commit.
+
+All **12 live routes** passed expected HTTP status, tutorial navigation, current asset revision `d59c509c1647`, parent anti-framing, strict CSP, origin referrer and the corrected unescaped exact-origin Permissions-Policy. **11 live first-party assets** byte-match the tested artifact. Eight direct watch links/play buttons, seven packet mappings, neutral Packet 7 preview and approved logo repair remain intact. The core browser/CSS bytes are unchanged by the subsequent header/metadata/discovery correction.
+
+Live raw-HTML checks passed on **11 indexable pages**, including distinct titles/descriptions, canonical links, meaningful semantic content, Organization/WebSite/FAQ/Tutorials schema and complete approved PNG social-preview metadata. The **11 sitemap URLs**, `robots.txt`, `llms.txt`, `ai.txt`, and a real noindex HTTP404 were verified. Public robots permits the selected search/AI-retrieval names and preserves training opt-out. Of **24 sample search/retrieval User-Agent requests**, **three returned HTTP403**. These probes do not originate from genuine verified crawler IPs, so they cannot establish a genuine Google/Bing/AI crawl failure or universal access. Cloudflare security was not weakened or changed to accept spoofed bots. Search Console/Bing ownership, sitemap submission and verified crawler monitoring remain operator recommendations. An independent external AI-readable fetch successfully extracted all eight live tutorial titles/watch links and packet descriptions.
+
+Four clean **1440/390px × Light/Dark** live browser cases passed first-party controls, no initial YouTube request, keyboard play/close/refocus, minimum player geometry, unload and unchanged preference storage. All eight real desktop video probes again showed YouTube's **sign-in/bot challenge**. **Actual tutorial media playback is not claimed as verified**. The site has the embedded players and persistent external fallback; provider restrictions, browser playback policy and captions remain separate from the first-party acceptance.
+
+Final evidence: `docs/GITHUB_EMBEDDED_IMPLEMENTATION_VALIDATION_2026-12-27.json`, `docs/LIVE_EMBEDDED_MARKETING_CHECK_2026-12-27.json`, `docs/LIVE_DISCOVERABILITY_EMBEDDED_CHECK_2026-12-27.json`, `docs/LIVE_EMBEDDED_BROWSER_CHECK_2026-12-27.json`, the browser/accessibility files listed above and separate embedded screenshots. No portal/VPS, customer data, authentication/MFA, demo/gallery, provider-account or DNS/TLS change occurred. The following documentation-only publication saves acceptance without modifying runtime behavior; its workflows/marker are checked separately without another evidence-commit loop.
+
+Closing progress response, verbatim:
+
+> The corrected update is live, and the public security headers now pass. Responsive, accessibility, metadata, sitemap and AI-readable content checks also passed. I’m saving the final evidence to GitHub, including the limits: YouTube blocked automated playback with a bot challenge, and Cloudflare rejected three unverified crawler probes.
+
+## Final user-facing response
+
+The update is live on the [Tutorials page](https://www.readypackets.com/tutorials.html). All eight tutorials now have **Play here**, **Close video**, and retained **Watch on YouTube** links.
+
+- **Responsive:** All 12 routes tested at eight widths from 320–1440px, plus 128 active-player layouts across Light/Dark modes.
+- **Accessibility:** Keyboard play/close/focus controls passed; eight WCAG scans returned zero automated violations. This is not legal ADA certification.
+- **SEO/AEO/GEO:** Verified crawlable HTML, canonical metadata, structured data, social previews, sitemap, search/AI-retrieval robots rules, `llms.txt` and `ai.txt`.
+
+Code, application context and session records are published to [GitHub](https://github.com/readypackets/ReadyPackets-Marketing-Site). The [full change and validation record](/home/ubuntu/readypackets-marketing-update-20261219/docs/session-logs/2026-12-27-embedded-tutorials.md) includes the tests and deployment evidence.
+
+**Verification limits:** YouTube’s bot challenge prevented automated proof of actual video playback. Cloudflare also rejected some unverified crawler probes; genuine crawler access should be confirmed in Search Console/Bing Webmaster Tools. Neither indexing by every engine nor universal device/legal compliance can be guaranteed. The portal, demos and screenshot galleries remain unchanged.

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T18:49:17.222321+00:00",
+  "checkedAt": "2026-12-27T19:00:37.234460+00:00",
   "origin": "https://www.readypackets.com",
   "scope": "Real public embedded-player requests, keyboard play/close, mobile/desktop light/dark, unchanged privacy preferences; native media samples distinguish playback from iframe load.",
   "actualProviderViewingRequestsMade": true,
@@ -46,7 +46,7 @@
           "videoId": "Rf2ccqA9Hck",
           "iframeDimensions": {
             "x": 129,
-            "y": 1183.609375,
+            "y": 1185.609375,
             "width": 377.734375,
             "height": 212.46875
           },
@@ -133,7 +133,7 @@
           "videoId": "neanF-Gpc4w",
           "iframeDimensions": {
             "x": 129,
-            "y": 865.65625,
+            "y": 875.65625,
             "width": 377.734375,
             "height": 212.46875
           },
@@ -220,7 +220,7 @@
           "videoId": "G4ihEgnN81A",
           "iframeDimensions": {
             "x": 129,
-            "y": 902.28125,
+            "y": 905.28125,
             "width": 377.734375,
             "height": 212.46875
           },
@@ -260,7 +260,7 @@
           "videoId": "8yhyoRTAix8",
           "iframeDimensions": {
             "x": 16,
-            "y": 1305.234375,
+            "y": 1307.234375,
             "width": 358,
             "height": 201.375
           },
@@ -300,7 +300,7 @@
           "videoId": "8yhyoRTAix8",
           "iframeDimensions": {
             "x": 128,
-            "y": 920.4375,
+            "y": 918.4375,
             "width": 568,
             "height": 319.5
           },
@@ -340,7 +340,7 @@
           "videoId": "8yhyoRTAix8",
           "iframeDimensions": {
             "x": 16,
-            "y": 1305.234375,
+            "y": 1309.234375,
             "width": 358,
             "height": 201.375
           },
