@@ -314,10 +314,25 @@
     });
   }
 
+  function openLinkedPacket() {
+    const card = document.getElementById(window.location.hash.slice(1));
+    if (!card?.matches("[data-packet-card]")) return;
+    const disclosure = $(":scope > .packet-card__details", card);
+    const explorer = card.closest(".packet-explorer");
+    if (!disclosure || !explorer) return;
+    $$('[data-packet-card] > .packet-card__details', explorer).forEach((other) => {
+      if (other !== disclosure) other.open = false;
+    });
+    disclosure.open = true;
+    requestAnimationFrame(() => card.scrollIntoView({ block: "start" }));
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     configureMobileNavigation();
     configureConsent();
     markExternalPortalLinks();
     configurePacketExplorers();
+    openLinkedPacket();
+    window.addEventListener("hashchange", openLinkedPacket);
   });
 })();

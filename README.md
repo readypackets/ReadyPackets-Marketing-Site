@@ -16,6 +16,7 @@ All public customer-entry calls to action use the primary portal root (`https://
 - Story-led landing page with an explanation of the ReadyPackets process
 - Public pages for process, solution areas, FAQ, about, contact, privacy/cookies, accessibility, Terms of Use, and Refund Policy
 - An accessible, price-free packet explorer for seven approved offerings and all 19 associated tiers; opening a packet expands the full-width responsive comparison with every tier, timeline, outcome, and included offering/expandable source description from Product Matrix v4.0
+- Tutorials page with all eight official channel videos verified December 27, 2026: Company Overview and Packet 1–7, mapped to the seven current packet offerings; local thumbnails and explicit outbound watch links, with no embedded player or YouTube runtime
 - Semantic HTML, responsive CSS, keyboard-first navigation, reduced-motion support, and WCAG 2.2 AA design/test target
 - System-first Light/Dark/System icon control with local-only explicit preference storage
 - Indexable server-rendered-in-build HTML—no JavaScript required for core content
@@ -44,6 +45,16 @@ npm run package
 ```
 
 This writes `ReadyPackets-Marketing-Static.zip`. Upload the **contents** of `dist/` (or extract the archive directly) to the public web root—not the source tree.
+
+## Tutorial maintenance
+
+`scripts/tutorial-videos.mjs` is a verified build-time channel snapshot, not automatic synchronization. `docs/YOUTUBE_VIDEO_SOURCE_2026-12-27.json` records the official channel and oEmbed verification. Each packet number maps to the same numbered video; Company Overview remains general. The shared packet explorer links back to each tutorial, and tutorial offering links open the corresponding packet disclosure when JavaScript is available. All catalogue content and links also remain available without JavaScript.
+
+To add a future upload, verify it belongs to `@ReadyPackets`, update the inventory and source record, save its thumbnail under `src/assets/tutorials/`, and update the dated page copy and tests. Keep provider assets local and watch links explicit. No YouTube API, OAuth, remote thumbnail request, iframe, or new CSP allowance is needed at runtime. The Tutorials page uses CollectionPage/ItemList schema; unknown upload dates are not invented for video-rich-result markup.
+
+The optional development browser regression runner is `python3 scripts/test-browser.py` and requires Playwright plus Chromium on the testing machine only. Neither is a deployed site dependency.
+
+Packet 7 uses a neutral first-party HTML/CSS preview because its official thumbnail contains a discount claim. The public site remains price-free, and the official video link is unchanged. The other seven previews are locally hosted official JPEG thumbnails. Automated About/Tutorials accessibility checks run with `python3 scripts/test-accessibility.py --axe-script /path/to/trusted/axe.min.js`; the scanner is development-only and never copied to `dist/`.
 
 ## Configuration
 

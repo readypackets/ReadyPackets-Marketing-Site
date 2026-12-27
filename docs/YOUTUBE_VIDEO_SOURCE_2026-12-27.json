@@ -1,0 +1,82 @@
+{
+  "verifiedOn": "2026-12-27",
+  "channel": "https://www.youtube.com/@ReadyPackets",
+  "channelId": "UCjGid64BMoTB1bfyXYKhjiw",
+  "channelVideoCount": 8,
+  "source": "Official channel videos page and official YouTube oEmbed responses. Snapshot, not automatic synchronization.",
+  "videos": [
+    {
+      "videoId": "8yhyoRTAix8",
+      "url": "https://www.youtube.com/watch?v=8yhyoRTAix8",
+      "title": "Company Overview",
+      "author_name": "ReadyPackets",
+      "author_url": "https://www.youtube.com/@ReadyPackets",
+      "thumbnail_url": "https://i.ytimg.com/vi/8yhyoRTAix8/hqdefault.jpg",
+      "local_thumbnail": "/assets/tutorials/8yhyoRTAix8.jpg"
+    },
+    {
+      "videoId": "Rf2ccqA9Hck",
+      "url": "https://www.youtube.com/watch?v=Rf2ccqA9Hck",
+      "title": "Packet 1",
+      "author_name": "ReadyPackets",
+      "author_url": "https://www.youtube.com/@ReadyPackets",
+      "thumbnail_url": "https://i.ytimg.com/vi/Rf2ccqA9Hck/hqdefault.jpg",
+      "local_thumbnail": "/assets/tutorials/Rf2ccqA9Hck.jpg"
+    },
+    {
+      "videoId": "Q2rzpBO6wDo",
+      "url": "https://www.youtube.com/watch?v=Q2rzpBO6wDo",
+      "title": "Packet 2",
+      "author_name": "ReadyPackets",
+      "author_url": "https://www.youtube.com/@ReadyPackets",
+      "thumbnail_url": "https://i.ytimg.com/vi/Q2rzpBO6wDo/hqdefault.jpg",
+      "local_thumbnail": "/assets/tutorials/Q2rzpBO6wDo.jpg"
+    },
+    {
+      "videoId": "q25nVYmujYM",
+      "url": "https://www.youtube.com/watch?v=q25nVYmujYM",
+      "title": "Packet 3",
+      "author_name": "ReadyPackets",
+      "author_url": "https://www.youtube.com/@ReadyPackets",
+      "thumbnail_url": "https://i.ytimg.com/vi/q25nVYmujYM/hqdefault.jpg",
+      "local_thumbnail": "/assets/tutorials/q25nVYmujYM.jpg"
+    },
+    {
+      "videoId": "neanF-Gpc4w",
+      "url": "https://www.youtube.com/watch?v=neanF-Gpc4w",
+      "title": "Packet 4",
+      "author_name": "ReadyPackets",
+      "author_url": "https://www.youtube.com/@ReadyPackets",
+      "thumbnail_url": "https://i.ytimg.com/vi/neanF-Gpc4w/hqdefault.jpg",
+      "local_thumbnail": "/assets/tutorials/neanF-Gpc4w.jpg"
+    },
+    {
+      "videoId": "o0x4x9Ym_3U",
+      "url": "https://www.youtube.com/watch?v=o0x4x9Ym_3U",
+      "title": "Packet 5",
+      "author_name": "ReadyPackets",
+      "author_url": "https://www.youtube.com/@ReadyPackets",
+      "thumbnail_url": "https://i.ytimg.com/vi/o0x4x9Ym_3U/hqdefault.jpg",
+      "local_thumbnail": "/assets/tutorials/o0x4x9Ym_3U.jpg"
+    },
+    {
+      "videoId": "HdivkKw4N6I",
+      "url": "https://www.youtube.com/watch?v=HdivkKw4N6I",
+      "title": "Packet 6",
+      "author_name": "ReadyPackets",
+      "author_url": "https://www.youtube.com/@ReadyPackets",
+      "thumbnail_url": "https://i.ytimg.com/vi/HdivkKw4N6I/hqdefault.jpg",
+      "local_thumbnail": "/assets/tutorials/HdivkKw4N6I.jpg"
+    },
+    {
+      "videoId": "G4ihEgnN81A",
+      "url": "https://www.youtube.com/watch?v=G4ihEgnN81A",
+      "title": "Packet 7",
+      "author_name": "ReadyPackets",
+      "author_url": "https://www.youtube.com/@ReadyPackets",
+      "thumbnail_url": "https://i.ytimg.com/vi/G4ihEgnN81A/hqdefault.jpg",
+      "local_thumbnail": null,
+      "preview": "First-party HTML/CSS text poster. Original thumbnail is excluded because it contains a discount claim; the official video link is unchanged."
+    }
+  ]
+}

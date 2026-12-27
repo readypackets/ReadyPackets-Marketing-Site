@@ -500,3 +500,13 @@ The generated `hostinger-static` source marker was independently read and equals
 The existing GitHub/hosting publication path made the release visible; no direct Hostinger account or server operation was performed. This validates deployed HTML/first-party assets, not actual GA4 collection/reporting. Google-side automatic user-data detection should be disabled and the intended property/Realtime reports verified using `docs/ANALYTICS_AND_PRIVACY.md`. No Google account change or provider telemetry test was performed.
 
 Authoritative evidence: `docs/GITHUB_IMPLEMENTATION_VALIDATION_2026-12-19.json` and `docs/LIVE_MARKETING_CHECK_2026-12-19.json`. This closing documentation commit publishes these results and triggers the existing workflows again without changing website runtime assets.
+
+---
+
+## 2026-12-27 — About logo and Tutorials
+
+**User request:** Fix distorted About-page logo rendering and add all official `@ReadyPackets` videos in a Tutorials page mapped to each packet.
+
+**Implementation:** Preserve the approved component PNGs; fix standalone icon automatic height and scoped proportions; switch About's full light/dark composition correctly; retain dark heroes. Add Company Overview and Packet 1–7 with seven reciprocal catalogue links, shared navigation/footer/404 discovery, canonical metadata, CollectionPage/ItemList schema, sitemap and AI-readable guidance. Host seven JPEG previews locally and use a neutral Packet 7 poster to avoid its promotional discount claim. No iframe, provider SDK/API, runtime dependency, OAuth, pre-consent YouTube call or CSP weakening. Portal, demos and screenshot galleries remain unchanged.
+
+**Full current prompt, assistant responses, decisions, defects, evidence and publication record:** `docs/session-logs/2026-12-27-about-logo-tutorials.md`. Application continuity is updated under `context/APPLICATION_CONTEXT.md`. Official channel/oEmbed evidence and browser/accessibility/logo/contrast validation records are stored under `docs/` with the same date. GitHub source/deploy-branch/live outcomes are recorded separately after verification.

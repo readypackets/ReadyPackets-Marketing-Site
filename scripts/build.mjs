@@ -3,6 +3,7 @@ import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { approvedBrandLockupHtml, pages, nav, site, faqsForSchema } from "./site-data.mjs";
+import { tutorialVideos, videoUrl } from "./tutorial-videos.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const source = path.join(root, "src");
@@ -30,7 +31,7 @@ function approvedHeaderLogoHtml() {
 }
 
 function footerHtml() {
-  return `<footer class="footer"><div class="wrap footer-grid"><div><a class="brand brand--footer-approved-lockup" href="/" aria-label="ReadyPackets home">${approvedBrandLockupHtml("dark", { label: "" })}</a><p class="footer-tagline">Your Business, Professionally Packeted™</p><p>Structured business documentation and practical operating foundations for founders ready to move forward.</p></div><div><h2>Explore</h2><ul><li><a href="/process.html">The process</a></li><li><a href="/solutions.html">What we build</a></li><li><a href="/faq.html">Frequently asked questions</a></li><li><a href="/about.html">About ReadyPackets</a></li></ul></div><div><h2>Portal</h2><ul><li><a href="${site.portalUrl}" data-portal-link>Open portal</a></li><li><a href="${site.portalUrl}/login" data-portal-link>Sign in</a></li><li><a href="${site.alternatePortalUrl}/login" data-portal-link>Alternate portal address</a></li></ul></div><div><h2>Policies</h2><ul><li><a href="/contact.html">Contact</a></li><li><a href="/privacy.html">Privacy &amp; cookies</a></li><li><a href="/accessibility.html">Accessibility</a></li><li><a href="/terms/">Terms of Use</a></li><li><a href="/refunds/">Refund Policy</a></li></ul></div></div><div class="wrap footer-bottom"><span>© ${new Date().getFullYear()} ReadyPackets. All rights reserved.</span><button class="text-button" type="button" data-consent-open>Cookie preferences</button></div></footer>`;
+  return `<footer class="footer"><div class="wrap footer-grid"><div><a class="brand brand--footer-approved-lockup" href="/" aria-label="ReadyPackets home">${approvedBrandLockupHtml("dark", { label: "" })}</a><p class="footer-tagline">Your Business, Professionally Packeted™</p><p>Structured business documentation and practical operating foundations for founders ready to move forward.</p></div><div><h2>Explore</h2><ul><li><a href="/process.html">The process</a></li><li><a href="/solutions.html">What we build</a></li><li><a href="/tutorials.html">Tutorials</a></li><li><a href="/faq.html">Frequently asked questions</a></li><li><a href="/about.html">About ReadyPackets</a></li></ul></div><div><h2>Portal</h2><ul><li><a href="${site.portalUrl}" data-portal-link>Open portal</a></li><li><a href="${site.portalUrl}/login" data-portal-link>Sign in</a></li><li><a href="${site.alternatePortalUrl}/login" data-portal-link>Alternate portal address</a></li></ul></div><div><h2>Policies</h2><ul><li><a href="/contact.html">Contact</a></li><li><a href="/privacy.html">Privacy &amp; cookies</a></li><li><a href="/accessibility.html">Accessibility</a></li><li><a href="/terms/">Terms of Use</a></li><li><a href="/refunds/">Refund Policy</a></li></ul></div></div><div class="wrap footer-bottom"><span>© ${new Date().getFullYear()} ReadyPackets. All rights reserved.</span><button class="text-button" type="button" data-consent-open>Cookie preferences</button></div></footer>`;
 }
 
 function consentHtml() {
@@ -43,6 +44,12 @@ function pageSchema(page) {
     { "@context": "https://schema.org", "@type": "WebSite", "@id": `${site.url}/#website`, name: site.name, url: site.url, publisher: { "@id": `${site.url}/#organization` }, inLanguage: "en-US" },
   ];
   if (page.faq) graph.push({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqsForSchema.map(([question, answer]) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) });
+  if (page.tutorials) graph.push({
+    "@context": "https://schema.org", "@type": "CollectionPage", "@id": `${site.url}/tutorials.html#webpage`,
+    url: `${site.url}/tutorials.html`, name: "ReadyPackets Tutorials", description: page.description,
+    isPartOf: { "@id": `${site.url}/#website` }, publisher: { "@id": `${site.url}/#organization` }, inLanguage: "en-US",
+    mainEntity: { "@type": "ItemList", numberOfItems: tutorialVideos.length, itemListElement: tutorialVideos.map((video, index) => ({ "@type": "ListItem", position: index + 1, name: video.title, url: videoUrl(video) })) },
+  });
   return graph.map(escapeJson).map((json) => `<script type="application/ld+json">${json}</script>`).join("\n");
 }
 

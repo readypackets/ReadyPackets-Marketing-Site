@@ -1,0 +1,20 @@
+{
+  "baselineSource": "fef9ad9912efa92d5d0fc1d973ee8efc0e645946",
+  "method": "Same new About markup with baseline versus corrected CSS, isolating the icon geometry rule.",
+  "measurements": [
+    {
+      "state": "before",
+      "width": 47.1875,
+      "height": 905,
+      "naturalWidth": 880,
+      "naturalHeight": 905
+    },
+    {
+      "state": "after",
+      "width": 110.390625,
+      "height": 113.515625,
+      "naturalWidth": 880,
+      "naturalHeight": 905
+    }
+  ]
+}

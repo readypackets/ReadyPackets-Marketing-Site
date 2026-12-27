@@ -33,6 +33,12 @@ Keep every supplied image at its native aspect ratio with `object-fit: contain`;
 
 The brand colors remain Navy `#0D1B2A`, Teal `#20A090`, Teal Light `#2EC4B6`, Teal Dark `#1A7A6E`, Gold `#C9A84C`, Gray Dark `#4A5568`, and White `#FFFFFF`. Color must never be the sole way that an interface communicates meaning. Maintain WCAG 2.2 AA contrast for all text and interactive controls; the logo itself is an image, not a substitute for accessible text.
 
+### December 27, 2026 marketing layout correction
+
+Standalone hero/About compositions must set automatic icon height on `.brand-header-lockup__icon` itself; they cannot rely on `.brand img` rules intended for header/footer links. The supplied icon dimensions are 880 × 905. Setting only a narrow CSS width while leaving the HTML height active distorts that image. Header/footer icon sizing and larger hero/showcase sizing use separate scoped values. The About showcase switches the entire light/dark composition with the page theme; permanently navy heroes always use the dark family.
+
+The marketing browser regression runner checks the rendered/native aspect ratios of all visible components at narrow and wide viewport widths, including explicit Light/Dark and System with both OS preferences. Static validation also guards automatic height, approved asset names, and paired About showcase markup. No approved source PNG changes as part of this repair.
+
 ## Release checklist
 
 1. Use only files in the approved family above in deployable public asset directories.

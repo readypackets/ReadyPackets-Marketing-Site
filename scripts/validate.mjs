@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { pages, site } from "./site-data.mjs";
 import { packetGroups } from "./packet-catalogue.mjs";
+import { tutorialVideos, packetTutorial, videoUrl } from "./tutorial-videos.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(root, "dist");
@@ -132,6 +133,8 @@ assert.match(sitemap, /https:\/\/www\.readypackets\.com\/solutions\.html/);
 assert.match(sitemap, /https:\/\/www\.readypackets\.com\/terms\//);
 assert.match(sitemap, /https:\/\/www\.readypackets\.com\/refunds\//);
 assert.match(llms, /Primary portal: https:\/\/my\.readypackets\.com/);
+assert.ok(sitemap.includes(`${site.url}/tutorials.html`));
+assert.ok(llms.includes(`${site.url}/tutorials.html`));
 assert.ok(!llms.includes("Manus"));
 
 for (const logo of ["readypackets-approved-header-icon-light.png", "readypackets-approved-header-icon-dark.png", "readypackets-approved-header-wordmark-light.png", "readypackets-approved-header-wordmark-dark.png"]) {
@@ -248,6 +251,53 @@ assert.match(stylesheet, /\.packet-tier-comparison/);
 assert.match(stylesheet, /\.ad-placement\[hidden\]/);
 const notFound = await readFile(path.join(dist, "404.html"), "utf8");
 assert.match(notFound, /<meta name="color-scheme" content="light dark">/);
+assert.match(stylesheet, /\.brand-header-lockup__icon[^}]*height: auto !important[^}]*object-fit: contain/);
+assert.match(stylesheet, /\.brand--hero-approved\.brand-mark--dark[^}]*display: inline-flex/);
+assert.match(notFound, /href="\/tutorials\.html"/);
+const aboutHtml = await readFile(path.join(dist, "about.html"), "utf8");
+assert.equal((aboutHtml.match(/brand--showcase-approved/g) || []).length, 2, "About must contain coordinated light/dark showcase lockups");
+
+const tutorialsHtml = await readFile(path.join(dist, "tutorials.html"), "utf8");
+const sourceVideos = JSON.parse(await readFile(path.join(root, "docs/YOUTUBE_VIDEO_SOURCE_2026-12-27.json"), "utf8"));
+assert.equal(tutorialVideos.length, 8);
+assert.equal(new Set(tutorialVideos.map((video) => video.id)).size, 8);
+assert.deepEqual(tutorialVideos.map((video) => video.id), sourceVideos.videos.map((video) => video.videoId));
+assert.equal(sourceVideos.channelVideoCount, tutorialVideos.length);
+assert.equal((tutorialsHtml.match(/data-tutorial-packet=/g) || []).length, 7);
+assert.ok(!/<iframe|<video|<source/i.test(tutorialsHtml), "Tutorials must not auto-load a provider player");
+assert.equal((tutorialsHtml.match(/data-watch-link><span class="sr-only">/g) || []).length, 8, "Watch links must use native text with a descriptive video title");
+for (const video of tutorialVideos) {
+  assert.ok(tutorialsHtml.includes(`id="${video.anchor}"`));
+  assert.ok(tutorialsHtml.includes(`href="${videoUrl(video)}" target="_blank" rel="noopener noreferrer"`));
+  if (video.preview === "text") {
+    assert.ok(tutorialsHtml.includes('class="tutorial-thumbnail__poster"'));
+    assert.ok(!tutorialsHtml.includes(`/assets/tutorials/${video.id}.jpg`));
+    continue;
+  }
+  assert.ok(tutorialsHtml.includes(`src="/assets/tutorials/${video.id}.jpg"`));
+  const thumbnail = await readFile(path.join(dist, "assets/tutorials", `${video.id}.jpg`));
+  assert.ok(thumbnail.length > 1000 && thumbnail[0] === 0xff && thumbnail[1] === 0xd8, "Every preview must be a local JPEG");
+}
+assert.equal((await readdir(path.join(dist, "assets/tutorials"))).length, 7);
+assert.ok(!/15%|\$\s*\d/.test(tutorialsHtml), "Tutorial library must remain price-free");
+for (const group of packetGroups) {
+  const video = packetTutorial(group.number);
+  assert.ok(tutorialsHtml.includes(`href="/solutions.html#solutions-packet-${group.slug}"`));
+  for (const [file, prefix] of [["index.html", "home-packet"], ["solutions.html", "solutions-packet"]]) {
+    const html = await readFile(path.join(dist, file), "utf8");
+    assert.ok(html.includes(`id="${prefix}-${group.slug}"`));
+    assert.ok(html.includes(`href="/tutorials.html#${video.anchor}"`));
+  }
+}
+for (const file of Object.keys(pages)) {
+  const html = await readFile(path.join(dist, file), "utf8");
+  assert.ok(html.includes('<a href="/tutorials.html"'), `${file} must link Tutorials in the shared navigation`);
+  assert.ok(html.match(/href="\/tutorials\.html"/g).length >= 2, `${file} must link Tutorials in header and footer`);
+}
+const collection = [...tutorialsHtml.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((match) => JSON.parse(match[1])).find((item) => item["@type"] === "CollectionPage");
+assert.equal(collection.mainEntity.numberOfItems, 8);
+assert.deepEqual(collection.mainEntity.itemListElement.map((item) => item.url), tutorialVideos.map(videoUrl));
+assert.match(tutorialsHtml, /aria-current="page">Tutorials/);
 assert.match(notFound, /<script src="\/assets\/js\/theme\.js\?v=[a-f0-9]{12}"><\/script>/);
 assert.match(notFound, /data-theme-toggle/);
 assert.match(notFound, /readypackets-approved-header-tagline-light\.png/);

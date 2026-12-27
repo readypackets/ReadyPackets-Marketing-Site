@@ -1,3 +1,5 @@
+import { packetTutorial } from "./tutorial-videos.mjs";
+
 function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, (character) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[character]);
 }
@@ -678,11 +680,12 @@ export const packetGroups = [
 export function packetExplorerHtml(prefix, portalUrl) {
   return `<div class="packet-explorer">${packetGroups.map((group) => {
     const cardId = `${prefix}-${group.slug}`;
+    const tutorial = packetTutorial(group.number);
     const tiers = group.tiers.map((tier, index) => {
       const features = tier.features.map((feature) => `<li><details class="packet-offering"><summary>${escapeHtml(feature.name)}</summary><p>${escapeHtml(feature.description)}</p></details></li>`).join("");
       const inherited = tier.inheritedFrom ? `<p class="packet-tier__inherited">${escapeHtml(tier.inheritedFrom)}</p>` : "";
       return `<section class="packet-tier" aria-labelledby="${cardId}-tier-${index}"><div class="packet-tier__heading"><h4 id="${cardId}-tier-${index}">${escapeHtml(tier.name)}</h4><p class="packet-tier__timeline">${escapeHtml(tier.timeline)}</p></div><p class="packet-tier__outcome">${escapeHtml(tier.outcome)}</p>${inherited}<p class="packet-tier__label">Included offerings</p><ul class="packet-tier__features">${features}</ul></section>`;
     }).join("");
-    return `<article class="packet-card" data-packet-card><details class="packet-card__details"><summary><span class="packet-card__summary"><span class="icon-badge" aria-hidden="true">${escapeHtml(group.number)}</span><span><span class="packet-card__category">${escapeHtml(group.category)}</span><h3>${escapeHtml(group.title)}</h3><p>${escapeHtml(group.description)}</p></span></span><span class="packet-card__prompt"><span>View all tiers</span><span aria-hidden="true">↓</span></span></summary><div class="packet-card__body"><p class="packet-card__all-tiers">Every tier is shown side by side when space allows. On smaller screens, the same details reflow into one readable column.</p><div class="packet-tier-comparison" role="group" aria-label="${escapeHtml(group.title)} tier comparison">${tiers}</div><a class="packet-explorer__cta" href="${portalUrl}" data-portal-link>Explore this packet in the portal <span aria-hidden="true">→</span></a></div></details></article>`;
+    return `<article id="${cardId}" class="packet-card" data-packet-card><details class="packet-card__details"><summary><span class="packet-card__summary"><span class="icon-badge" aria-hidden="true">${escapeHtml(group.number)}</span><span><span class="packet-card__category">${escapeHtml(group.category)}</span><h3>${escapeHtml(group.title)}</h3><p>${escapeHtml(group.description)}</p></span></span><span class="packet-card__prompt"><span>View all tiers</span><span aria-hidden="true">↓</span></span></summary><div class="packet-card__body"><p class="packet-card__all-tiers">Every tier is shown side by side when space allows. On smaller screens, the same details reflow into one readable column.</p><div class="packet-tier-comparison" role="group" aria-label="${escapeHtml(group.title)} tier comparison">${tiers}</div><a class="packet-explorer__cta" href="${portalUrl}" data-portal-link>Explore this packet in the portal <span aria-hidden="true">→</span></a></div></details><a class="packet-card__tutorial" href="/tutorials.html#${tutorial.anchor}">Watch Packet ${escapeHtml(group.number)} tutorial <span aria-hidden="true">→</span></a></article>`;
   }).join("")}</div>`;
 }

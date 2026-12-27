@@ -1,5 +1,6 @@
-import { packetExplorerHtml } from "./packet-catalogue.mjs";
+import { packetExplorerHtml, packetGroups } from "./packet-catalogue.mjs";
 import { advertisingPlacementHtml } from "./advertising-placement.mjs";
+import { tutorialChannel, tutorialVideos, videoUrl } from "./tutorial-videos.mjs";
 
 /**
  * The approved ReadyPackets logo is a supplied icon, wordmark, rule, and
@@ -27,10 +28,35 @@ export const nav = [
   ["index.html", "Home"],
   ["process.html", "The process"],
   ["solutions.html", "What we build"],
+  ["tutorials.html", "Tutorials"],
   ["faq.html", "FAQ"],
   ["about.html", "About"],
   ["contact.html", "Contact"],
 ];
+
+function escapeHtml(value) {
+  return String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
+}
+
+function tutorialThumbnailHtml(video, label) {
+  const preview = video.preview === "text"
+    ? `<span class="tutorial-thumbnail__poster" aria-hidden="true"><span>ReadyPackets Tutorial</span><strong>Packet 07</strong><span>The All-In<br>Master Bundle</span></span>`
+    : `<img src="/assets/tutorials/${video.id}.jpg" width="480" height="360" loading="lazy" decoding="async" alt="">`;
+  return `<a class="tutorial-thumbnail" href="${videoUrl(video)}" target="_blank" rel="noopener noreferrer" data-watch-link><span class="sr-only">${escapeHtml(label)} — </span>${preview}<span class="tutorial-thumbnail__watch"><span aria-hidden="true">▶</span> Watch on YouTube <span class="sr-only">(opens in a new tab)</span></span><span class="tutorial-thumbnail__duration"> ${video.duration}</span></a>`;
+}
+
+function tutorialPageHtml() {
+  const overview = tutorialVideos[0];
+  const cards = packetGroups.map((group) => {
+    const video = tutorialVideos.find((item) => item.packetNumber === group.number);
+    if (!video) throw new Error(`Missing tutorial for packet ${group.number}`);
+    return `<article id="${video.anchor}" class="tutorial-card" aria-labelledby="${video.anchor}-title" data-tutorial-packet="${group.number}">${tutorialThumbnailHtml(video, `${video.title} — ${group.title}`)}<div class="tutorial-card__body"><p class="eyebrow">${video.title} · ${video.duration}</p><h3 id="${video.anchor}-title">${escapeHtml(group.title)}</h3><p>${escapeHtml(group.description)}</p><a class="tutorial-packet-link" href="/solutions.html#solutions-packet-${group.slug}">Explore Packet ${group.number} offerings <span aria-hidden="true">→</span></a></div></article>`;
+  }).join("");
+  return `<section class="hero"><div class="wrap hero-grid"><div><p class="pill">ReadyPackets Tutorials</p><h1>A clearer view of every packet.</h1><p class="lead">Watch the company overview, then find the video for the packet you are exploring. All eight videos link directly to our official YouTube channel.</p><div class="button-row"><a class="button button--gold" href="#company-overview">Start with the overview</a><a class="button button--light" href="${tutorialChannel}" target="_blank" rel="noopener noreferrer">Visit our YouTube channel <span class="sr-only">(opens in a new tab)</span><span aria-hidden="true">↗</span></a></div></div><aside class="hero-card"><h2>Watch. Compare. Choose your next step.</h2><p>Each numbered video is matched to the same numbered packet in our catalogue.</p><p>Video thumbnails are hosted on this website. YouTube opens only when you follow a watch or channel link.</p></aside></div></section>
+    <section class="section section--soft"><div class="wrap"><nav class="tutorial-jump-links" aria-label="Browse tutorials"><a href="#company-overview">Company overview</a>${packetGroups.map((group) => `<a href="#packet-${group.number}">Packet ${group.number}</a>`).join("")}</nav><article id="company-overview" class="tutorial-overview" aria-labelledby="overview-title">${tutorialThumbnailHtml(overview, overview.title)}<div><p class="eyebrow">Start here · ${overview.duration}</p><h2 id="overview-title">Company Overview</h2><p class="lead">Meet ReadyPackets before exploring the individual packet offerings.</p><p>Use the packet videos below alongside the current catalogue to find a starting point for your business.</p><a class="button button--outline" href="/about.html">About ReadyPackets</a></div></article></div></section>
+    <section class="section" aria-labelledby="packet-tutorials-title"><div class="wrap"><div class="section-heading"><p class="eyebrow">Find your packet</p><h2 id="packet-tutorials-title">Seven packets. A video for each.</h2><p class="lead">Each card links the official packet video to its corresponding Product Matrix v4.0 offerings. For current tiers, scope, and timelines, follow the offering link.</p></div><div class="tutorial-grid">${cards}</div><p class="tutorial-library-note">This library includes all eight channel videos available on December 27, 2026. For new uploads, visit the <a href="${tutorialChannel}" target="_blank" rel="noopener noreferrer">ReadyPackets YouTube channel<span class="sr-only"> (opens in a new tab)</span></a>.</p></div></section>
+    <section class="section section--soft"><div class="wrap callout"><h2>Ready to choose a starting point?</h2><p>Compare the packet offerings, then continue in My Portal when you are ready.</p><div class="button-row"><a class="button button--gold" href="/solutions.html">Compare packet offerings</a><a class="button button--light" href="${site.portalUrl}" data-portal-link>My Portal <span aria-hidden="true">→</span></a></div></div></section>`;
+}
 
 export const pages = {
   "index.html": {
@@ -181,9 +207,15 @@ export const pages = {
     body: `
       <section class="hero"><div class="wrap hero-grid"><div><p class="pill">About ReadyPackets</p><h1>Preparation is a competitive advantage.</h1><p class="lead">ReadyPackets exists for the period between “I know this can work” and “I can show someone how it works.” We bring structure to the information, decisions, and materials that help a business move forward.</p></div>${approvedBrandLockupHtml("dark", { className: "brand--hero-approved" })}</div></section>
       <section class="section"><div class="wrap split-grid"><div><p class="eyebrow">Our approach</p><h2>Useful structure, not generic paperwork.</h2><p class="lead">The best business materials do not sound impressive only on the page. They clarify what a business is doing, why it matters, who it serves, and what needs to happen next.</p></div><div class="story-panel"><h3>What we value</h3><ul class="feature-list"><li>Plain language before unnecessary jargon</li><li>Purpose before volume</li><li>Clear assumptions before polished claims</li><li>Documentation that supports the next decision</li><li>Respect for the founder’s time and context</li></ul></div></div></section>
-      <section class="section section--soft"><div class="wrap"><div class="section-heading section-heading--center"><p class="eyebrow">A prepared path forward</p><h2>Bring the inputs together. Prepare the output for use.</h2><p class="lead">ReadyPackets reflects the work: distinct inputs become an organized, prepared result. The goal is not to make a business look finished before it is. It is to make the next stage easier to see and act on.</p></div><div class="brand-showcase">${approvedBrandLockupHtml("light", { className: "brand--showcase-approved" })}</div></div></section>
+      <section class="section section--soft"><div class="wrap"><div class="section-heading section-heading--center"><p class="eyebrow">A prepared path forward</p><h2>Bring the inputs together. Prepare the output for use.</h2><p class="lead">ReadyPackets reflects the work: distinct inputs become an organized, prepared result. The goal is not to make a business look finished before it is. It is to make the next stage easier to see and act on.</p></div><div class="brand-showcase">${approvedBrandLockupHtml("light", { className: "brand--showcase-approved" })}${approvedBrandLockupHtml("dark", { className: "brand--showcase-approved" })}</div></div></section>
       <section class="section"><div class="wrap callout"><h2>Bring the business into clearer view.</h2><p>When the time is right, begin in the ReadyPackets portal and choose a focused starting point.</p><div class="button-row"><a class="button button--gold" href="${site.portalUrl}" data-portal-link>Start your packet <span aria-hidden="true">→</span></a></div></div></section>
     `,
+  },
+  "tutorials.html": {
+    title: "ReadyPackets Tutorials | Company overview and Packet 1–7 videos",
+    description: "Watch all eight official ReadyPackets YouTube videos: the company overview and Packet 1–7, mapped to the matching business packet offerings.",
+    tutorials: true,
+    body: tutorialPageHtml(),
   },
   "contact.html": {
     title: "Contact ReadyPackets | General questions and portal access",

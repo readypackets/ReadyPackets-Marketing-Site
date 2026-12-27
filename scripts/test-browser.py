@@ -12,9 +12,12 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
 CSP = re.search(r'Header always set Content-Security-Policy "([^"]+)"', (DIST / ".htaccess").read_text())[1]
-PAGES = ["/", "/process.html", "/solutions.html", "/faq.html", "/about.html", "/contact.html", "/privacy.html", "/accessibility.html", "/terms/", "/refunds/", "/missing/deep/page"]
+PAGES = ["/", "/process.html", "/solutions.html", "/tutorials.html", "/faq.html", "/about.html", "/contact.html", "/privacy.html", "/accessibility.html", "/terms/", "/refunds/", "/missing/deep/page"]
 KEY = "rp_website_consent_v3"
 results = []
+WIDTHS = [320, 390, 640, 768, 1024, 1101, 1280, 1440]
+SCREENSHOTS = ROOT / "docs" / "screenshots" / "2026-12-27"
+SCREENSHOTS.mkdir(parents=True, exist_ok=True)
 
 
 class Handler(SimpleHTTPRequestHandler):
@@ -170,7 +173,89 @@ with sync_playwright() as p:
         assert page.get_by_text("Operational Resilience & Exception-Response Playbook", exact=True).count() == 1
     check("keyboard offering details do not close their parent; packet exclusivity remains", packet_disclosures)
 
-    for width in [320, 390, 768, 1024, 1440]:
+    def tutorials():
+        before = len(external)
+        page.goto(base + "/tutorials.html", wait_until="networkidle")
+        assert len(external) == before, external[before:]
+        assert page.locator(".tutorial-thumbnail").count() == 8
+        assert page.locator("[data-tutorial-packet]").count() == 7
+        assert page.locator("iframe, video").count() == 0
+        for image in page.locator(".tutorial-thumbnail img").all():
+            image.scroll_into_view_if_needed()
+            page.wait_for_function("img => img.complete && img.naturalWidth > 0", arg=image.element_handle())
+            assert image.get_attribute("src").startswith("/assets/tutorials/")
+        assert len(external) == before, external[before:]
+        for number in range(1, 8):
+            page.goto(base + f"/tutorials.html#packet-{number:02d}", wait_until="networkidle")
+            card = page.locator(f'[data-tutorial-packet="{number:02d}"]')
+            href = card.locator(".tutorial-thumbnail").get_attribute("href")
+            assert href.startswith("https://www.youtube.com/watch?v=")
+            assert card.locator(".tutorial-thumbnail").get_attribute("rel") == "noopener noreferrer"
+            link = card.locator(".tutorial-packet-link")
+            destination = link.get_attribute("href")
+            link.focus()
+            page.keyboard.press("Enter")
+            page.wait_for_url(base + destination)
+            assert page.locator(f"#{destination.split('#')[1]} > details").get_attribute("open") is not None
+            assert page.locator(".packet-card__details[open]").count() == 1
+            reverse = page.locator(".packet-card__details[open]").locator("..").locator(".packet-card__tutorial")
+            reverse.click()
+            page.wait_for_url(base + f"/tutorials.html#packet-{number:02d}")
+        assert len(external) == before, external[before:]
+    check("eight local previews and seven keyboard-operated reciprocal packet links; no YouTube request", tutorials)
+
+    def navigation():
+        for width in [390, 1440]:
+            page.set_viewport_size({"width": width, "height": 900})
+            page.goto(base + "/about.html", wait_until="networkidle")
+            if width == 390:
+                page.locator("[data-menu-toggle]").focus()
+                page.keyboard.press("Enter")
+                assert page.locator("[data-menu-toggle]").get_attribute("aria-expanded") == "true"
+            page.locator('#site-navigation a[href="/tutorials.html"]').focus()
+            page.keyboard.press("Enter")
+            page.wait_for_url(base + "/tutorials.html")
+            assert page.locator('#site-navigation a[aria-current="page"]').inner_text() == "Tutorials"
+            assert page.locator('.footer a[href="/tutorials.html"]').is_visible()
+    check("desktop/mobile Tutorials navigation, current-page state and footer", navigation)
+
+    def logo_geometry():
+        for width in [320, 640, 1280, 1440]:
+            page.set_viewport_size({"width": width, "height": 900})
+            page.goto(base + "/about.html", wait_until="networkidle")
+            for os_mode in ["light", "dark"]:
+                page.emulate_media(color_scheme=os_mode)
+                page.wait_for_timeout(50)
+                for mode in ["system", "light", "dark"]:
+                    page.evaluate("mode => READYPACKETS_WEBSITE_THEME.setPreference(mode)", mode)
+                    expected = os_mode if mode == "system" else mode
+                    assert page.locator(f".brand-showcase .brand-mark--{expected}").is_visible()
+                    other = "dark" if expected == "light" else "light"
+                    assert not page.locator(f".brand-showcase .brand-mark--{other}").is_visible()
+                    assert page.locator(".hero .brand-mark--dark").is_visible()
+                    geometry = page.locator(".brand-header-lockup img:visible").evaluate_all("images => images.map(img => ({src:img.src,w:img.getBoundingClientRect().width,h:img.getBoundingClientRect().height,nw:img.naturalWidth,nh:img.naturalHeight}))")
+                    for image in geometry:
+                        assert image["w"] > 0 and image["h"] > 0 and image["nw"] > 0, image
+                        assert abs((image["w"] / image["h"]) / (image["nw"] / image["nh"]) - 1) < .02, image
+                    assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1")
+        page.emulate_media(color_scheme="light")
+    check("About/header/footer/hero native logo proportions in Light/Dark/System at 320–1440px (200%/400% equivalent reflow)", logo_geometry)
+
+    def screenshots():
+        for path, name in [("/about.html", "about"), ("/tutorials.html", "tutorials")]:
+            for width, mode in [(1440, "light"), (1440, "dark"), (390, "light"), (390, "dark")]:
+                page.set_viewport_size({"width": width, "height": 1000})
+                page.goto(base + path, wait_until="networkidle")
+                page.evaluate("mode => READYPACKETS_WEBSITE_THEME.setPreference(mode)", mode)
+                page.wait_for_timeout(200)
+                for image in page.locator("img[loading=lazy]").all():
+                    image.scroll_into_view_if_needed()
+                    page.wait_for_function("img => img.complete && img.naturalWidth > 0", arg=image.element_handle())
+                page.evaluate("window.scrollTo(0, 0)")
+                page.screenshot(path=str(SCREENSHOTS / f"{name}-{width}-{mode}.png"), full_page=True)
+    check("desktop/mobile About and Tutorials screenshots in both themes", screenshots)
+
+    for width in WIDTHS:
         def reflow(width=width):
             page.set_viewport_size({"width": width, "height": 900})
             for path in PAGES:
@@ -184,8 +269,8 @@ with sync_playwright() as p:
                 assert page.locator('script[data-google-container="GTM-KBV88BVM"]').count() == 1
                 assert page.locator("#analytics-preference").count() == 1
                 assert page.locator("#rp-google-tag-manager").count() == 0
-            print(f"  All 11 pages checked at {width}px", flush=True)
-        check(f"11-page responsive reflow at {width}px", reflow)
+            print(f"  All {len(PAGES)} routes checked at {width}px", flush=True)
+        check(f"{len(PAGES)}-route responsive reflow at {width}px", reflow)
 
     def themes():
         page.goto(base + "/solutions.html", wait_until="networkidle")
@@ -221,8 +306,23 @@ with sync_playwright() as p:
         assert not errors, errors
     check("returning Analytics visitor loads Google once on every page including 404", consented_all_pages)
 
+    def no_javascript():
+        static = browser.new_context(java_script_enabled=False, viewport={"width": 390, "height": 900})
+        static.route("**/*", lambda route: route.continue_() if route.request.url.startswith(base) else route.abort())
+        view = static.new_page()
+        view.goto(base + "/tutorials.html", wait_until="networkidle")
+        assert view.locator(".tutorial-thumbnail").count() == 8
+        assert view.locator(".tutorial-packet-link").count() == 7
+        assert view.locator("h1").is_visible()
+        view.goto(base + "/solutions.html", wait_until="networkidle")
+        view.locator(".packet-card__details > summary").first.click()
+        assert view.locator(".packet-card__details[open]").count() == 1
+        assert view.locator(".packet-card__tutorial").count() == 7
+        static.close()
+    check("all tutorial content and native packet disclosures work without JavaScript", no_javascript)
+
     browser.close()
     server.shutdown()
-    output = ROOT / "docs" / "BROWSER_VALIDATION_2026-12-19.json"
-    output.write_text(json.dumps({"tests": results, "passed": len(results), "pages": len(PAGES), "widths": [320, 390, 768, 1024, 1440], "external_requests": "All intercepted/mocked; no provider telemetry", "javascript_csp_errors": errors}, indent=2) + "\n")
+    output = ROOT / "docs" / "BROWSER_VALIDATION_2026-12-27.json"
+    output.write_text(json.dumps({"tests": results, "passed": len(results), "pages": len(PAGES), "widths": WIDTHS, "external_requests": "All intercepted/mocked; no provider telemetry. No YouTube/thumbnail provider request before explicit navigation.", "javascript_csp_errors": errors, "screenshots": str(SCREENSHOTS.relative_to(ROOT))}, indent=2) + "\n")
     print(f"Passed {len(results)} browser scenarios; evidence: {output}", flush=True)

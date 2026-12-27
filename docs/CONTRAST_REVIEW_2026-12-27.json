@@ -1,0 +1,41 @@
+{
+  "method": "Conservative simultaneous maximum-opacity hero gradient blending, and brightest callout/poster background endpoints. Decorative aria-hidden symbols are supported by visible text labels. Not a legal accessibility certification.",
+  "results": [
+    {
+      "element": "hero headings",
+      "ratio": 7.333,
+      "minimum": 3,
+      "passes": true
+    },
+    {
+      "element": "hero lead (84% white)",
+      "ratio": 5.754,
+      "minimum": 4.5,
+      "passes": true
+    },
+    {
+      "element": "callout body (82% white)",
+      "ratio": 10.743,
+      "minimum": 4.5,
+      "passes": true
+    },
+    {
+      "element": "poster white",
+      "ratio": 7.531,
+      "minimum": 4.5,
+      "passes": true
+    },
+    {
+      "element": "poster gold",
+      "ratio": 4.392,
+      "minimum": 3,
+      "passes": true
+    },
+    {
+      "element": "poster mint label",
+      "ratio": 6.627,
+      "minimum": 4.5,
+      "passes": true
+    }
+  ]
+}

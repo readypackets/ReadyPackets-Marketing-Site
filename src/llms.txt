@@ -7,6 +7,7 @@
 - Website: https://www.readypackets.com/
 - Process: https://www.readypackets.com/process.html
 - Packet offerings: https://www.readypackets.com/solutions.html
+- Tutorials: https://www.readypackets.com/tutorials.html
 - FAQ: https://www.readypackets.com/faq.html
 - Accessibility: https://www.readypackets.com/accessibility.html
 - Privacy & cookies: https://www.readypackets.com/privacy.html
@@ -19,7 +20,11 @@ ReadyPackets helps organize business information into purposeful packets for fou
 
 ## Packet information
 
-The public packet explorer presents eight matrix-approved offerings with their tiers, timelines, outcomes, and included offerings. It intentionally does not display prices, discounts, payment terms, or price-derived claims. Service availability, scope, timing, and commercial terms are confirmed through the applicable portal order process or written agreement.
+The public packet explorer presents seven Product Matrix v4.0 packet groups with 19 tiers and 115 included offering descriptions. It intentionally does not display prices, discounts, payment terms, or price-derived claims. Service availability, scope, timing, and commercial terms are confirmed through the applicable portal order process or written agreement.
+
+## Video tutorials
+
+The Tutorials page lists all eight official channel videos available on December 27, 2026: Company Overview and Packet 1 through Packet 7. Each numbered video maps to the same numbered packet offering. Local thumbnails and explicit YouTube links avoid loading the provider before a visitor chooses to leave the site. The page is a dated catalogue, not automatic synchronization. The official channel is https://www.youtube.com/@ReadyPackets.
 
 ## Important boundaries
 
