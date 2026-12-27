@@ -1,0 +1,372 @@
+{
+  "checkedAt": "2026-12-27T18:49:17.222321+00:00",
+  "origin": "https://www.readypackets.com",
+  "scope": "Real public embedded-player requests, keyboard play/close, mobile/desktop light/dark, unchanged privacy preferences; native media samples distinguish playback from iframe load.",
+  "actualProviderViewingRequestsMade": true,
+  "optionalWebsiteAnalyticsExecuted": false,
+  "results": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "controlsPassed": true,
+      "noInitialYouTubeRequest": true,
+      "analyticsNotExecuted": true,
+      "consentStorageUnchanged": true,
+      "observations": [
+        {
+          "videoId": "8yhyoRTAix8",
+          "iframeDimensions": {
+            "x": 128,
+            "y": 920.4375,
+            "width": 568,
+            "height": 319.5
+          },
+          "realProviderRequest": true,
+          "actualTutorialPlaybackVerified": false,
+          "mediaSamples": [
+            {
+              "time": 0,
+              "paused": true,
+              "readyState": 0,
+              "videoId": "8yhyoRTAix8",
+              "adShowing": false
+            },
+            {
+              "time": 0,
+              "paused": true,
+              "readyState": 0,
+              "videoId": "8yhyoRTAix8",
+              "adShowing": false
+            }
+          ],
+          "providerMessage": "Sign in to confirm",
+          "providerBotChallenge": true
+        },
+        {
+          "videoId": "Rf2ccqA9Hck",
+          "iframeDimensions": {
+            "x": 129,
+            "y": 1183.609375,
+            "width": 377.734375,
+            "height": 212.46875
+          },
+          "realProviderRequest": true,
+          "actualTutorialPlaybackVerified": false,
+          "mediaSamples": [
+            {
+              "time": 0,
+              "paused": true,
+              "readyState": 0,
+              "videoId": "Rf2ccqA9Hck",
+              "adShowing": false
+            },
+            {
+              "time": 0,
+              "paused": true,
+              "readyState": 0,
+              "videoId": "Rf2ccqA9Hck",
+              "adShowing": false
+            }
+          ],
+          "providerMessage": "Sign in to confirm",
+          "providerBotChallenge": true
+        },
+        {
+          "videoId": "Q2rzpBO6wDo",
+          "iframeDimensions": {
+            "x": 531.125,
+            "y": 255.609375,
+            "width": 377.734375,
+            "height": 212.46875
+          },
+          "realProviderRequest": true,
+          "actualTutorialPlaybackVerified": false,
+          "mediaSamples": [
+            {
+              "time": 0,
+              "paused": true,
+              "readyState": 0,
+              "videoId": "Q2rzpBO6wDo",
+              "adShowing": false
+            },
+            {
+              "time": 0,
+              "paused": true,
+              "readyState": 0,
+              "videoId": "Q2rzpBO6wDo",
+              "adShowing": false
+            }
+          ],
+          "providerMessage": "Sign in to confirm",
+          "providerBotChallenge": true
+        },
+        {
+          "videoId": "q25nVYmujYM",
+          "iframeDimensions": {
+            "x": 933.25,
+            "y": 255.609375,
+            "width": 377.75,
+            "height": 212.484375
+          },
+          "realProviderRequest": true,
+          "actualTutorialPlaybackVerified": false,
+          "mediaSamples": [
+            {
+              "time": 0,
+              "paused": true,
+              "readyState": 0,
+              "videoId": "q25nVYmujYM",
+              "adShowing": false
+            },
+            {
+              "time": 0,
+              "paused": true,
+              "readyState": 0,
+              "videoId": "q25nVYmujYM",
+              "adShowing": false
+            }
+          ],
+          "providerMessage": "Sign in to confirm",
+          "providerBotChallenge": true
+        },
+        {
+          "videoId": "neanF-Gpc4w",
+          "iframeDimensions": {
+            "x": 129,
+            "y": 865.65625,
+            "width": 377.734375,
+            "height": 212.46875
+          },
+          "realProviderRequest": true,
+          "actualTutorialPlaybackVerified": false,
+          "mediaSamples": [
+            {
+              "time": 0,
+              "paused": true,
+              "readyState": 0,
+              "videoId": "neanF-Gpc4w",
+              "adShowing": false
+            },
+            {
+              "time": 0,
+              "paused": true,
+              "readyState": 0,
+              "videoId": "neanF-Gpc4w",
+              "adShowing": false
+            }
+          ],
+          "providerMessage": "Sign in to confirm",
+          "providerBotChallenge": true
+        },
+        {
+          "videoId": "o0x4x9Ym_3U",
+          "iframeDimensions": {
+            "x": 531.125,
+            "y": 254.65625,
+            "width": 377.734375,
+            "height": 212.46875
+          },
+          "realProviderRequest": true,
+          "actualTutorialPlaybackVerified": false,
+          "mediaSamples": [
+            {
+              "time": 0,
+              "paused": true,
+              "readyState": 0,
+              "videoId": "o0x4x9Ym_3U",
+              "adShowing": false
+            },
+            {
+              "time": 0,
+              "paused": true,
+              "readyState": 0,
+              "videoId": "o0x4x9Ym_3U",
+              "adShowing": false
+            }
+          ],
+          "providerMessage": "Sign in to confirm",
+          "providerBotChallenge": true
+        },
+        {
+          "videoId": "HdivkKw4N6I",
+          "iframeDimensions": {
+            "x": 933.25,
+            "y": 254.65625,
+            "width": 377.75,
+            "height": 212.484375
+          },
+          "realProviderRequest": true,
+          "actualTutorialPlaybackVerified": false,
+          "mediaSamples": [
+            {
+              "time": 0,
+              "paused": true,
+              "readyState": 0,
+              "videoId": "HdivkKw4N6I",
+              "adShowing": false
+            },
+            {
+              "time": 0,
+              "paused": true,
+              "readyState": 0,
+              "videoId": "HdivkKw4N6I",
+              "adShowing": false
+            }
+          ],
+          "providerMessage": "Sign in to confirm",
+          "providerBotChallenge": true
+        },
+        {
+          "videoId": "G4ihEgnN81A",
+          "iframeDimensions": {
+            "x": 129,
+            "y": 902.28125,
+            "width": 377.734375,
+            "height": 212.46875
+          },
+          "realProviderRequest": true,
+          "actualTutorialPlaybackVerified": false,
+          "mediaSamples": [
+            {
+              "time": 0,
+              "paused": true,
+              "readyState": 0,
+              "videoId": "G4ihEgnN81A",
+              "adShowing": false
+            },
+            {
+              "time": 0,
+              "paused": true,
+              "readyState": 0,
+              "videoId": "G4ihEgnN81A",
+              "adShowing": false
+            }
+          ],
+          "providerMessage": "Sign in to confirm",
+          "providerBotChallenge": true
+        }
+      ],
+      "screenshot": "docs/screenshots/2026-12-27-embedded/live-tutorials-1440-light.png"
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "controlsPassed": true,
+      "noInitialYouTubeRequest": true,
+      "analyticsNotExecuted": true,
+      "consentStorageUnchanged": true,
+      "observations": [
+        {
+          "videoId": "8yhyoRTAix8",
+          "iframeDimensions": {
+            "x": 16,
+            "y": 1305.234375,
+            "width": 358,
+            "height": 201.375
+          },
+          "realProviderRequest": true,
+          "actualTutorialPlaybackVerified": false,
+          "mediaSamples": [
+            {
+              "time": 0,
+              "paused": true,
+              "readyState": 0,
+              "videoId": "8yhyoRTAix8",
+              "adShowing": false
+            },
+            {
+              "time": 0,
+              "paused": true,
+              "readyState": 0,
+              "videoId": "8yhyoRTAix8",
+              "adShowing": false
+            }
+          ],
+          "providerMessage": "Sign in to confirm",
+          "providerBotChallenge": true
+        }
+      ],
+      "screenshot": "docs/screenshots/2026-12-27-embedded/live-tutorials-390-light.png"
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "controlsPassed": true,
+      "noInitialYouTubeRequest": true,
+      "analyticsNotExecuted": true,
+      "consentStorageUnchanged": true,
+      "observations": [
+        {
+          "videoId": "8yhyoRTAix8",
+          "iframeDimensions": {
+            "x": 128,
+            "y": 920.4375,
+            "width": 568,
+            "height": 319.5
+          },
+          "realProviderRequest": true,
+          "actualTutorialPlaybackVerified": false,
+          "mediaSamples": [
+            {
+              "time": 0,
+              "paused": true,
+              "readyState": 0,
+              "videoId": "8yhyoRTAix8",
+              "adShowing": false
+            },
+            {
+              "time": 0,
+              "paused": true,
+              "readyState": 0,
+              "videoId": "8yhyoRTAix8",
+              "adShowing": false
+            }
+          ],
+          "providerMessage": "Sign in to confirm",
+          "providerBotChallenge": true
+        }
+      ],
+      "screenshot": "docs/screenshots/2026-12-27-embedded/live-tutorials-1440-dark.png"
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "controlsPassed": true,
+      "noInitialYouTubeRequest": true,
+      "analyticsNotExecuted": true,
+      "consentStorageUnchanged": true,
+      "observations": [
+        {
+          "videoId": "8yhyoRTAix8",
+          "iframeDimensions": {
+            "x": 16,
+            "y": 1305.234375,
+            "width": 358,
+            "height": 201.375
+          },
+          "realProviderRequest": true,
+          "actualTutorialPlaybackVerified": false,
+          "mediaSamples": [
+            {
+              "time": 0,
+              "paused": true,
+              "readyState": 0,
+              "videoId": "8yhyoRTAix8",
+              "adShowing": false
+            },
+            {
+              "time": 0,
+              "paused": true,
+              "readyState": 0,
+              "videoId": "8yhyoRTAix8",
+              "adShowing": false
+            }
+          ],
+          "providerMessage": "Sign in to confirm",
+          "providerBotChallenge": true
+        }
+      ],
+      "screenshot": "docs/screenshots/2026-12-27-embedded/live-tutorials-390-dark.png"
+    }
+  ]
+}

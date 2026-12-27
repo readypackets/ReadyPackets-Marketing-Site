@@ -40,7 +40,7 @@ function consentHtml() {
 
 function pageSchema(page) {
   const graph = [
-    { "@context": "https://schema.org", "@type": "Organization", "@id": `${site.url}/#organization`, name: site.name, url: site.url, logo: `${site.url}/assets/brand/readypackets-approved-header-icon-light.png`, description: site.description, address: { "@type": "PostalAddress", streetAddress: site.address[0], addressLocality: "Lanham", addressRegion: "MD", postalCode: "20706", addressCountry: "US" } },
+    { "@context": "https://schema.org", "@type": "Organization", "@id": `${site.url}/#organization`, name: site.name, url: site.url, sameAs: ["https://www.youtube.com/@ReadyPackets"], logo: `${site.url}/assets/brand/readypackets-approved-header-icon-light.png`, description: site.description, address: { "@type": "PostalAddress", streetAddress: site.address[0], addressLocality: "Lanham", addressRegion: "MD", postalCode: "20706", addressCountry: "US" } },
     { "@context": "https://schema.org", "@type": "WebSite", "@id": `${site.url}/#website`, name: site.name, url: site.url, publisher: { "@id": `${site.url}/#organization` }, inLanguage: "en-US" },
   ];
   if (page.faq) graph.push({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqsForSchema.map(([question, answer]) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) });
@@ -76,9 +76,12 @@ function render(filename, page) {
   <meta property="og:description" content="${page.description}">
   <meta property="og:url" content="${canonical}">
   <meta property="og:image" content="${site.url}/assets/brand/readypackets-approved-header-icon-light.png">
+  <meta property="og:image:alt" content="ReadyPackets approved brand icon">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${page.title}">
   <meta name="twitter:description" content="${page.description}">
+  <meta name="twitter:image" content="${site.url}/assets/brand/readypackets-approved-header-icon-light.png">
+  <meta name="twitter:image:alt" content="ReadyPackets approved brand icon">
   <title>${page.title}</title>
   <script src="/assets/js/theme.js"></script>
   <link rel="stylesheet" href="/assets/css/site.css">

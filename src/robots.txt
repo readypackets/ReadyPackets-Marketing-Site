@@ -1,6 +1,19 @@
 # ReadyPackets website
 User-agent: *
 Allow: /
+Content-Signal: search=yes,ai-input=yes,ai-train=no
+
+# Public search discovery and user-directed answer-engine retrieval.
+# These do not grant access to the separately authenticated portal.
+User-agent: Googlebot
+User-agent: bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
 
 # The authenticated portal is intentionally on separate origins and is not part
 # of this static website deployment.

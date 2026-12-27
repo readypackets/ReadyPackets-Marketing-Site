@@ -281,6 +281,10 @@ assert.match(headers, /frame-src https:\/\/www\.youtube-nocookie\.com /);
 assert.match(headers, /X-Frame-Options "DENY"/);
 assert.match(headers, /frame-ancestors 'none'/);
 assert.ok(!headers.includes("https://*.youtube"));
+assert.ok(headers.includes(`Header always set Permissions-Policy 'accelerometer=(), autoplay=("https://www.youtube-nocookie.com"), camera=(), geolocation=(), microphone=(), payment=(), usb=()'`), "Media policy must not emit escaped origin quotes on LiteSpeed");
+assert.match(tutorialsHtml, /name="twitter:image" content="https:\/\/www\.readypackets\.com\/assets\/brand\/readypackets-approved-header-icon-light\.png/);
+assert.match(tutorialsHtml, /property="og:image:alt"/);
+assert.ok(tutorialsHtml.includes('"sameAs":["https://www.youtube.com/@ReadyPackets"]'));
 assert.equal((tutorialsHtml.match(/data-watch-link><span class="sr-only">/g) || []).length, 8, "Watch links must use native text with a descriptive video title");
 for (const video of tutorialVideos) {
   assert.ok(tutorialsHtml.includes(`id="${video.anchor}"`));

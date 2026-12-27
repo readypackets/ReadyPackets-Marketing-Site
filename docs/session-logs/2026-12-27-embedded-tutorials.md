@@ -61,3 +61,37 @@ The static archive passed ZIP integrity. SHA-256 of the tested archive: `7c9b1a0
 Publication progress response, verbatim:
 
 > The browser tests and eight automated accessibility scans passed. I’m publishing the update now, then checking the live page and security headers. YouTube showed a bot-check screen during the automated playback probe, so I can verify the website controls but not claim every video played successfully from this environment.
+
+### Additional user guidance — 13:46 US Eastern
+
+User, verbatim:
+
+> please make sure that the site remains 100% responsive for all devices as well as ada compliant and maximized for SEO, AEO, GEO so all search engines, as well AI chat and AI agents can find the site
+
+Assistant acknowledgement, verbatim:
+
+> Got it. I’ll preserve the responsive layouts and WCAG 2.2 AA accessibility target, and verify the live SEO/AEO/GEO discovery files and crawlable content. I can test these controls, but cannot guarantee legal ADA compliance or inclusion by every search engine and AI service.
+
+Existing regression coverage already exercises all 12 routes at 320, 390, 640, 768, 1024, 1101, 1280 and 1440 pixels, plus all eight activated players across those widths in Light/Dark. The eight automated accessibility scans passed; human assistive-technology and third-party player/caption review remain appropriate. Static HTML, distinct canonical titles/descriptions, semantic headings, structured data, Open Graph/Twitter previews, unrestricted public robots, eleven-page sitemap, `llms.txt` and `ai.txt` are retained. Live raw-HTML/search-and-AI-crawler checks follow.
+
+### First publication and live-host findings
+
+Initial implementation `a6636b9084b08da5326ed964d4ea701b22562a1e` passed both exact-commit GitHub workflows and its generated deployment marker. Live HTML served revision `d59c509c1647`; four clean desktop/mobile Light/Dark browser cases passed native keyboard activation/close/unload and preserved privacy preferences. All eight real desktop player probes encountered YouTube's sign-in/bot challenge, so **none are recorded as proven actual playback**. These observations are in `docs/LIVE_EMBEDDED_BROWSER_CHECK_2026-12-27.json`.
+
+The live header check correctly stopped acceptance: LiteSpeed preserved literal backslashes around the quoted autoplay origin in the emitted Permissions-Policy. The original local test normalized Apache escape syntax and could not reveal this host-specific serialization difference. The correction uses a single-quoted directive value containing unescaped double-quoted origin text; the test parser now supports both outer quoting forms, and a static guard prevents regression. Camera/microphone/etc denials, exact frame host and parent anti-framing controls are unchanged. Fresh public-header validation is required before claiming the correction live.
+
+The first raw robots check also stopped: Cloudflare prepends managed training-crawler Disallow groups, despite the first-party wildcard Allow rule. It would be false to call every bot permitted. Updated source explicitly allows public search/user-retrieval crawler names and adds `search=yes,ai-input=yes,ai-train=no` intent, keeping training opt-out and the portal's separate authenticated boundary. Verified official Cloudflare and OpenAI guidance distinguishes Search/Agent access from Training. Account-side edge policy remains separate; simple User-Agent probes are not genuine crawler/IP or index-inclusion proof.
+
+The metadata follow-up also adds the existing approved PNG as explicit Twitter image/alternative text, Open Graph image alternative text, and the verified official YouTube channel as Organization `sameAs`. No new logo, fabricated claim or runtime dependency is introduced. Updated SEO guidance documents static content, tutorial schema, responsiveness evidence, raster previews, search/training distinctions and operator Search Console/Bing submission recommendations.
+
+Live-check progress response, verbatim:
+
+> The live check found a hosting issue: LiteSpeed is preserving backslashes in the new media-permissions header. I’m correcting that before final acceptance. I also confirmed Cloudflare adds rules that block AI-training crawlers; I’ll distinguish those from search and answer-engine discovery rather than claim all bots have access.
+
+A temporary release-verifier bug initially counted `data-video-player` together with `data-video-play`; it was corrected to match the complete play-button attribute. This was a verification-script defect, not a website defect. No source retry or host-security weakening was performed for that counting issue.
+
+### Corrected-source acceptance
+
+The header/metadata/discovery follow-up passed a fresh `npm run package`, all **10 dedicated embedded scenarios / 128 active geometry combinations**, and **eight accessibility scans with zero automated violations**. A separate read-only source reviewer found no blocker and confirmed no training opt-in, broadened CSP, runtime dependency or portal exposure. Previous 24-scenario all-route/browser results remain applicable to the unchanged visual/browser code; the modified header parser was tested afresh. Archive SHA-256: `3c520f0ce7f8c06bc296146146e8e110df560585f35559a119c7b47453bbb88d`.
+
+The corrected public header, metadata, robots rules and real desktop/mobile controls must be checked after this source publication. No Cloudflare settings, bot-training permission, provider account or portal data is changed. The existing real-player bot-challenge limitation remains explicit.

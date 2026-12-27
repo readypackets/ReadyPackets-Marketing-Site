@@ -50,7 +50,7 @@ def apache_headers():
     text = (DIST / ".htaccess").read_text()
     headers = {}
     # Conditional headers (e.g. staging noindex/HSTS) are not fabricated locally.
-    for name, value in re.findall(r'^\s*Header\s+always\s+set\s+([\w-]+)\s+"((?:\\.|[^"\\])*)"\s*$', text, re.M):
+    for name, quote, value in re.findall(r'''^\s*Header\s+always\s+set\s+([\w-]+)\s+(['"])(.*?)\2\s*$''', text, re.M):
         assert name.lower() not in {key.lower() for key in headers}, f"Duplicate unconditional header: {name}"
         headers[name] = value.replace(r'\"', '"').replace(r'\\', '\\')
     for required in ["Content-Security-Policy", "Permissions-Policy", "Referrer-Policy"]:
