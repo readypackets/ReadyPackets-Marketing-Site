@@ -82,3 +82,27 @@ Final exact source commit, workflow results, generated deployment-branch marker 
 Final source passed all **24 browser scenarios**, all **eight automated WCAG scans** (zero reported violations), the **12 consent regression scenarios**, and static validation for **11 normal pages plus custom 404 / 36 required artifacts**. Eight viewport widths and coordinated Light/Dark/System modes are covered. Conservative gradient contrast calculations pass; screenshots were regenerated from the final source. ZIP integrity passed. Final local archive SHA-256: `ebd85d173f50e974d4b405b5ffdcadb0353e282de588e2b2bff28279298a8a7a`.
 
 6. “All final checks passed: 24 browser scenarios, eight automated accessibility scans, and the static build/package validation. I’m pushing the code and records to the marketing repository now, then checking both GitHub workflows and the live About and Tutorials pages.”
+
+### GitHub and live publication acceptance
+
+Implementation commit **`83ad86fa3a96f0eceae19cfc04674d6fd8482b54`** was normally pushed to `main`. Both exact-commit GitHub workflows completed successfully. The generated `hostinger-static` branch marker independently equals the implementation commit. Source CI/deploy evidence is `docs/GITHUB_IMPLEMENTATION_VALIDATION_2026-12-27.json`.
+
+The existing hosting path now serves the new release. All **12 public routes** have the correct asset revision `d66a96e484bf`, tutorial discovery, expected normal/custom-404 statuses, Google/consent coverage and retained security headers. Home/Solutions have seven reciprocal tutorial links and 115 offering disclosures each. Tutorials has all eight watch links and seven mapped packet cards. About has coordinated light/dark showcase markup. The **11 checked live assets** (CSS, three first-party JavaScript files and seven JPEGs) byte-match the tested local artifact. Sitemap, llms and ai discovery files include Tutorials. Evidence: `docs/LIVE_MARKETING_CHECK_2026-12-27.json`.
+
+A clean live Chromium context passed **eight desktop/mobile Light/Dark cases** for About/Tutorials. The About icon preserves native proportions on production, both pages reflow, and the tutorial navigation is present. No YouTube, remote thumbnail, Google container or Clarity request occurred before optional consent/navigation. External traffic was blocked rather than sending telemetry. Evidence: `docs/LIVE_BROWSER_CHECK_2026-12-27.json`.
+
+No direct hosting settings, DNS, TLS, portal/VPS, customer data, workflow demo or screenshot gallery change was performed. This final documentation-only publication saves the deployment evidence; it does not alter website runtime assets.
+
+7. “Both GitHub workflows passed, and the live website is serving the update. I verified About and Tutorials in desktop/mobile light and dark modes, plus all 12 routes and the deployed asset bytes. I’m saving that deployment evidence to GitHub; the demos and screenshot galleries remain unchanged.”
+
+## Final user delivery
+
+Both updates are live: the About logo now scales correctly in light/dark modes, and Tutorials contains all eight official YouTube videos with Packet 1–7 mappings, navigation and reciprocal offering links. All 24 browser scenarios and eight automated accessibility scans passed. Existing demos and screenshot galleries are unchanged. Code, application context, session prompts/responses and verified release evidence are published to the marketing GitHub repository; the dated session record is provided as the change record.
+
+### Final response text
+
+Both updates are live: [About](https://www.readypackets.com/about.html) has the corrected light/dark logo, and [Tutorials](https://www.readypackets.com/tutorials.html) includes the company overview and all seven packet videos, with packet mappings and navigation links.
+
+Code, application context and session records are on [GitHub](https://github.com/readypackets/ReadyPackets-Marketing-Site); see the [change record](/home/ubuntu/readypackets-marketing-update-20261219/docs/session-logs/2026-12-27-about-logo-tutorials.md).
+
+All 24 browser tests and eight automated accessibility scans passed; demos and screenshot galleries are unchanged.

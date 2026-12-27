@@ -1,0 +1,55 @@
+{
+  "checkedAt": "2026-12-27T18:07:13.126916+00:00",
+  "cases": [
+    {
+      "route": "/about.html",
+      "width": 390,
+      "theme": "light",
+      "passed": true
+    },
+    {
+      "route": "/about.html",
+      "width": 390,
+      "theme": "dark",
+      "passed": true
+    },
+    {
+      "route": "/about.html",
+      "width": 1440,
+      "theme": "light",
+      "passed": true
+    },
+    {
+      "route": "/about.html",
+      "width": 1440,
+      "theme": "dark",
+      "passed": true
+    },
+    {
+      "route": "/tutorials.html",
+      "width": 390,
+      "theme": "light",
+      "passed": true
+    },
+    {
+      "route": "/tutorials.html",
+      "width": 390,
+      "theme": "dark",
+      "passed": true
+    },
+    {
+      "route": "/tutorials.html",
+      "width": 1440,
+      "theme": "light",
+      "passed": true
+    },
+    {
+      "route": "/tutorials.html",
+      "width": 1440,
+      "theme": "dark",
+      "passed": true
+    }
+  ],
+  "externalRequests": [],
+  "providerTelemetrySent": false
+}

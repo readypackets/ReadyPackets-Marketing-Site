@@ -1,0 +1,214 @@
+{
+  "checkedAt": "2026-12-27T18:06:35.228083+00:00",
+  "sourceCommit": "83ad86fa3a96f0eceae19cfc04674d6fd8482b54",
+  "assetRevision": "d66a96e484bf",
+  "pages": [
+    {
+      "path": "/",
+      "status": 200,
+      "assetRevision": "d66a96e484bf",
+      "tutorialDiscovery": true,
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "strict-origin-when-cross-origin"
+      }
+    },
+    {
+      "path": "/process.html",
+      "status": 200,
+      "assetRevision": "d66a96e484bf",
+      "tutorialDiscovery": true,
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "strict-origin-when-cross-origin"
+      }
+    },
+    {
+      "path": "/solutions.html",
+      "status": 200,
+      "assetRevision": "d66a96e484bf",
+      "tutorialDiscovery": true,
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "strict-origin-when-cross-origin"
+      }
+    },
+    {
+      "path": "/tutorials.html",
+      "status": 200,
+      "assetRevision": "d66a96e484bf",
+      "tutorialDiscovery": true,
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "strict-origin-when-cross-origin"
+      }
+    },
+    {
+      "path": "/faq.html",
+      "status": 200,
+      "assetRevision": "d66a96e484bf",
+      "tutorialDiscovery": true,
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "strict-origin-when-cross-origin"
+      }
+    },
+    {
+      "path": "/about.html",
+      "status": 200,
+      "assetRevision": "d66a96e484bf",
+      "tutorialDiscovery": true,
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "strict-origin-when-cross-origin"
+      }
+    },
+    {
+      "path": "/contact.html",
+      "status": 200,
+      "assetRevision": "d66a96e484bf",
+      "tutorialDiscovery": true,
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "strict-origin-when-cross-origin"
+      }
+    },
+    {
+      "path": "/privacy.html",
+      "status": 200,
+      "assetRevision": "d66a96e484bf",
+      "tutorialDiscovery": true,
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "strict-origin-when-cross-origin"
+      }
+    },
+    {
+      "path": "/accessibility.html",
+      "status": 200,
+      "assetRevision": "d66a96e484bf",
+      "tutorialDiscovery": true,
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "strict-origin-when-cross-origin"
+      }
+    },
+    {
+      "path": "/terms/",
+      "status": 200,
+      "assetRevision": "d66a96e484bf",
+      "tutorialDiscovery": true,
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "strict-origin-when-cross-origin"
+      }
+    },
+    {
+      "path": "/refunds/",
+      "status": 200,
+      "assetRevision": "d66a96e484bf",
+      "tutorialDiscovery": true,
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "strict-origin-when-cross-origin"
+      }
+    },
+    {
+      "path": "/missing/deep/page",
+      "status": 404,
+      "assetRevision": "d66a96e484bf",
+      "tutorialDiscovery": true,
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "strict-origin-when-cross-origin"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/css/site.css",
+      "status": 200,
+      "byteMatchesTestedArtifact": true,
+      "sha256": "56244c3e32dcc9f5daf242686f0d8802681040c3263b596f7368b566bd031a95"
+    },
+    {
+      "path": "assets/js/site.js",
+      "status": 200,
+      "byteMatchesTestedArtifact": true,
+      "sha256": "23de94c07ac72c711a837921faf47df70c206bd36ef4e941a245c85ea998a6e3"
+    },
+    {
+      "path": "assets/js/theme.js",
+      "status": 200,
+      "byteMatchesTestedArtifact": true,
+      "sha256": "d69084890ab1a8353208f4b8c8d30359c98a172e8ca5f34614533d8de79b190c"
+    },
+    {
+      "path": "assets/js/google-analytics.js",
+      "status": 200,
+      "byteMatchesTestedArtifact": true,
+      "sha256": "e4ca3cb894ff5efcbafac5f58c2a90d286920f1650ac5508477abc58c387aff3"
+    },
+    {
+      "path": "assets/tutorials/8yhyoRTAix8.jpg",
+      "status": 200,
+      "byteMatchesTestedArtifact": true,
+      "sha256": "174c836d9e2a1f38e59787bc981f6f6e58272f8c819cfa7d7b00f0f440aee58f"
+    },
+    {
+      "path": "assets/tutorials/Q2rzpBO6wDo.jpg",
+      "status": 200,
+      "byteMatchesTestedArtifact": true,
+      "sha256": "dc90f148e4155f6b2ea221f03c99936f47f747252728885b3a4126dd5cf4d8e8"
+    },
+    {
+      "path": "assets/tutorials/Rf2ccqA9Hck.jpg",
+      "status": 200,
+      "byteMatchesTestedArtifact": true,
+      "sha256": "2fe86952949b0399f3923f2874f11ae06a96b0a8c885bda4809a939b49be2d2f"
+    },
+    {
+      "path": "assets/tutorials/q25nVYmujYM.jpg",
+      "status": 200,
+      "byteMatchesTestedArtifact": true,
+      "sha256": "50f38ac4f3c8eca6b22e3f5a19705131427dc81205d576181dfc7cc2e3adcf36"
+    },
+    {
+      "path": "assets/tutorials/neanF-Gpc4w.jpg",
+      "status": 200,
+      "byteMatchesTestedArtifact": true,
+      "sha256": "0113805f6379ed571d66003bd31a0fe9c78e8c318572afd5379a9e480df2b32f"
+    },
+    {
+      "path": "assets/tutorials/o0x4x9Ym_3U.jpg",
+      "status": 200,
+      "byteMatchesTestedArtifact": true,
+      "sha256": "c7a54deffe37ac7299834e4cb983afa6af90ecef5f6050311dc3d77be64210e4"
+    },
+    {
+      "path": "assets/tutorials/HdivkKw4N6I.jpg",
+      "status": 200,
+      "byteMatchesTestedArtifact": true,
+      "sha256": "6ec915b80da82ea77c4819ae2b7269dda84855ef435e5800742cfd160a38a014"
+    }
+  ],
+  "discoveryFiles": [
+    "sitemap.xml",
+    "llms.txt",
+    "ai.txt"
+  ],
+  "providerTelemetrySent": false,
+  "hostingSettingsChanged": false
+}
