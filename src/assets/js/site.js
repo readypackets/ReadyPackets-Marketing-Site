@@ -327,11 +327,77 @@
     requestAnimationFrame(() => card.scrollIntoView({ block: "start" }));
   }
 
+  function configureTutorialVideos() {
+    // Reviewed channel inventory only. Never accept a URL, query string or arbitrary ID.
+    const videoIds = new Set(["8yhyoRTAix8", "Rf2ccqA9Hck", "Q2rzpBO6wDo", "q25nVYmujYM", "neanF-Gpc4w", "o0x4x9Ym_3U", "HdivkKw4N6I", "G4ihEgnN81A"]);
+    let active = null;
+    $$('[data-tutorial-video]').forEach((wrapper) => {
+      const play = $('[data-video-play]', wrapper);
+      const close = $('[data-video-close]', wrapper);
+      const host = $('[data-video-player]', wrapper);
+      const status = $('[data-video-status]', wrapper);
+      const watch = $('[data-watch-link]', wrapper);
+      const id = wrapper.dataset.videoId;
+      const title = wrapper.dataset.videoTitle;
+      const watchUrl = `https://www.youtube.com/watch?v=${id}`;
+      if (!play || !close || !host || !status || !watch || !title || !videoIds.has(id) || watch.getAttribute("href") !== watchUrl) return;
+
+      const unload = (restoreFocus = false) => {
+        host.replaceChildren(); // Removing the browsing context stops its player runtime.
+        host.hidden = true;
+        close.hidden = true;
+        play.hidden = false;
+        play.setAttribute("aria-expanded", "false");
+        status.hidden = true;
+        status.textContent = "";
+        if (active === unload) active = null;
+        if (restoreFocus) play.focus();
+      };
+      play.hidden = false; // Without JavaScript, the separate native watch link still works.
+      close.addEventListener("click", () => unload(true));
+      play.addEventListener("click", () => {
+        if (wrapper.dataset.videoId !== id || watch.getAttribute("href") !== watchUrl) {
+          status.hidden = false;
+          status.textContent = "The embedded player is unavailable. Please use Watch on YouTube.";
+          return;
+        }
+        active?.();
+        const frame = document.createElement("iframe");
+        frame.title = `${title} — YouTube video player`;
+        frame.className = "tutorial-player__frame";
+        frame.referrerPolicy = "strict-origin-when-cross-origin";
+        frame.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture";
+        frame.allowFullscreen = true;
+        frame.setAttribute("sandbox", "allow-scripts allow-same-origin allow-presentation");
+        frame.addEventListener("load", () => {
+          if (active !== unload) return;
+          // Cross-origin load is not evidence that the video is playable or playing.
+          status.textContent = "Use the player’s controls. If playback is unavailable, choose Watch on YouTube.";
+        }, { once: true });
+        frame.addEventListener("error", () => {
+          if (active === unload) status.textContent = "YouTube could not load. Please use Watch on YouTube.";
+        }, { once: true });
+        frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&playsinline=1&rel=0&cc_load_policy=1`;
+        active = unload;
+        host.replaceChildren(frame);
+        host.hidden = false;
+        play.hidden = true;
+        play.setAttribute("aria-expanded", "true");
+        close.hidden = false;
+        status.hidden = false;
+        status.textContent = "Loading YouTube. If playback does not start, use the player’s Play button or Watch on YouTube.";
+        close.focus();
+      });
+    });
+    window.addEventListener("pagehide", () => active?.());
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     configureMobileNavigation();
     configureConsent();
     markExternalPortalLinks();
     configurePacketExplorers();
+    configureTutorialVideos();
     openLinkedPacket();
     window.addEventListener("hashchange", openLinkedPacket);
   });

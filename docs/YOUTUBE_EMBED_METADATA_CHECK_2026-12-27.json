@@ -1,0 +1,69 @@
+{
+  "scope": "Read-only embed HTML with marketing-origin Referer; not playback proof",
+  "results": [
+    {
+      "id": "8yhyoRTAix8",
+      "httpStatus": 200,
+      "playabilityStatus": {},
+      "metadataFound": false,
+      "embeddingPageReturned": true,
+      "actualPlaybackVerified": false
+    },
+    {
+      "id": "Rf2ccqA9Hck",
+      "httpStatus": 200,
+      "playabilityStatus": {},
+      "metadataFound": false,
+      "embeddingPageReturned": true,
+      "actualPlaybackVerified": false
+    },
+    {
+      "id": "Q2rzpBO6wDo",
+      "httpStatus": 200,
+      "playabilityStatus": {},
+      "metadataFound": false,
+      "embeddingPageReturned": true,
+      "actualPlaybackVerified": false
+    },
+    {
+      "id": "q25nVYmujYM",
+      "httpStatus": 200,
+      "playabilityStatus": {},
+      "metadataFound": false,
+      "embeddingPageReturned": true,
+      "actualPlaybackVerified": false
+    },
+    {
+      "id": "neanF-Gpc4w",
+      "httpStatus": 200,
+      "playabilityStatus": {},
+      "metadataFound": false,
+      "embeddingPageReturned": true,
+      "actualPlaybackVerified": false
+    },
+    {
+      "id": "o0x4x9Ym_3U",
+      "httpStatus": 200,
+      "playabilityStatus": {},
+      "metadataFound": false,
+      "embeddingPageReturned": true,
+      "actualPlaybackVerified": false
+    },
+    {
+      "id": "HdivkKw4N6I",
+      "httpStatus": 200,
+      "playabilityStatus": {},
+      "metadataFound": false,
+      "embeddingPageReturned": true,
+      "actualPlaybackVerified": false
+    },
+    {
+      "id": "G4ihEgnN81A",
+      "httpStatus": 200,
+      "playabilityStatus": {},
+      "metadataFound": false,
+      "embeddingPageReturned": true,
+      "actualPlaybackVerified": false
+    }
+  ]
+}

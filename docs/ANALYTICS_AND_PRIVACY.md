@@ -51,6 +51,14 @@ Never commit provider management/API tokens, portal settings, passwords, private
 
 `scripts/test-browser.py` is an optional development-only Chromium/Playwright regression runner. It serves the static artifact with the actual CSP and mocks all external provider responses. Playwright is not a website runtime/build dependency. Mocked tests demonstrate website loading/privacy behavior, not actual Google Analytics processing.
 
+## Explicit tutorial playback — December 27, 2026
+
+The Tutorials page loads no YouTube iframe, SDK, preconnect or remote thumbnail until the viewer chooses **Play here**. That choice loads only the selected privacy-enhanced player and requests playback; it never grants Analytics or Advertising consent or writes a new persistent video preference. Existing analytics preferences retain their independent meaning. **Close video** removes the iframe browsing context, and activating another video unloads the previous player. An already-sent provider request is not reversed or deleted. Permanent native **Watch on YouTube** links work even without JavaScript or when the player is blocked.
+
+The public notice and tutorial introduction explain provider connection/viewing processing before activation. Privacy-enhanced mode does not promise anonymous, cookie-free or processing-free playback. The iframe sends the origin-only referrer required by YouTube. Browser autoplay restrictions, video embedding settings, age/region restrictions, caption availability and provider failures remain outside the site's guarantee. Deterministic tests mock the child frame; actual public player observations are recorded separately and do not execute the website's optional analytics providers.
+
+Official behavior sources checked December 27: [YouTube embedding/privacy-enhanced mode and required HTTP Referer](https://support.google.com/youtube/answer/171780?hl=en), [player parameters and minimum viewport](https://developers.google.com/youtube/player_parameters), and [player errors 101/150/153](https://developers.google.com/youtube/iframe_api_reference). No provider account setting is changed by this update.
+
 ## Sources verified December 19, 2026
 
 - [Google: Install a web container](https://support.google.com/tagmanager/answer/14847097?hl=en) — current supplied snippet form and high-in-head placement.

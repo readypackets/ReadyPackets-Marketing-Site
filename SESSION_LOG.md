@@ -510,3 +510,13 @@ Authoritative evidence: `docs/GITHUB_IMPLEMENTATION_VALIDATION_2026-12-19.json` 
 **Implementation:** Preserve the approved component PNGs; fix standalone icon automatic height and scoped proportions; switch About's full light/dark composition correctly; retain dark heroes. Add Company Overview and Packet 1–7 with seven reciprocal catalogue links, shared navigation/footer/404 discovery, canonical metadata, CollectionPage/ItemList schema, sitemap and AI-readable guidance. Host seven JPEG previews locally and use a neutral Packet 7 poster to avoid its promotional discount claim. No iframe, provider SDK/API, runtime dependency, OAuth, pre-consent YouTube call or CSP weakening. Portal, demos and screenshot galleries remain unchanged.
 
 **Full current prompt, assistant responses, decisions, defects, evidence and publication record:** `docs/session-logs/2026-12-27-about-logo-tutorials.md`. Application continuity is updated under `context/APPLICATION_CONTEXT.md`. Official channel/oEmbed evidence and browser/accessibility/logo/contrast validation records are stored under `docs/` with the same date. GitHub source/deploy-branch/live outcomes are recorded separately after verification.
+
+---
+
+## 2026-12-27 — Embedded tutorial playback follow-up
+
+**User request:** “can you fix the videos so that they can play embedded inside website as well as link to the Youtube page”.
+
+**Implementation:** All eight tutorials retain direct YouTube links and gain explicitly activated privacy-enhanced inline players. Local previews remain provider-free before activation; only one player loads at a time; Close video unloads it and restores focus. Fixed reviewed IDs/matching watch links, descriptive titles, native controls, narrow media permissions/sandbox and origin-only referrer are applied. CSP allows only the exact child-frame host and scopes autoplay to it, preserving parent anti-framing and strict script/style rules. Video activation does not change Analytics/Advertising consent. Privacy, README, machine-readable guidance and separate application context are updated. Portal, demos/galleries, approved logo fix, price-free Packet7 preview and packet mappings are preserved.
+
+**Full prompt/responses/results:** `docs/session-logs/2026-12-27-embedded-tutorials.md`. Dedicated browser/accessibility/GitHub/live evidence is stored separately from the original About/Tutorials release. Initial static/package/syntax/whitespace checks passed; further acceptance is recorded in the dedicated session only after verification.

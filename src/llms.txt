@@ -24,7 +24,7 @@ The public packet explorer presents seven Product Matrix v4.0 packet groups with
 
 ## Video tutorials
 
-The Tutorials page lists all eight official channel videos available on December 27, 2026: Company Overview and Packet 1 through Packet 7. Each numbered video maps to the same numbered packet offering. Local thumbnails and explicit YouTube links avoid loading the provider before a visitor chooses to leave the site. The page is a dated catalogue, not automatic synchronization. The official channel is https://www.youtube.com/@ReadyPackets.
+The Tutorials page lists all eight official channel videos available on December 27, 2026: Company Overview and Packet 1 through Packet 7. Each numbered video maps to the same numbered packet offering. Local previews remain first-party until the visitor chooses Play here, which loads a privacy-enhanced YouTube player inside the page without changing website Analytics preferences. Close video unloads it; direct Watch on YouTube links remain available for every video, including without JavaScript. The page is a dated catalogue, not automatic synchronization. The official channel is https://www.youtube.com/@ReadyPackets.
 
 ## Important boundaries
 

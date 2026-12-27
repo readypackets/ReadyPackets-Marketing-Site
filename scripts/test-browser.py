@@ -16,7 +16,7 @@ PAGES = ["/", "/process.html", "/solutions.html", "/tutorials.html", "/faq.html"
 KEY = "rp_website_consent_v3"
 results = []
 WIDTHS = [320, 390, 640, 768, 1024, 1101, 1280, 1440]
-SCREENSHOTS = ROOT / "docs" / "screenshots" / "2026-12-27"
+SCREENSHOTS = ROOT / "docs" / "screenshots" / "2026-12-27-embedded"
 SCREENSHOTS.mkdir(parents=True, exist_ok=True)
 
 
@@ -188,9 +188,9 @@ with sync_playwright() as p:
         for number in range(1, 8):
             page.goto(base + f"/tutorials.html#packet-{number:02d}", wait_until="networkidle")
             card = page.locator(f'[data-tutorial-packet="{number:02d}"]')
-            href = card.locator(".tutorial-thumbnail").get_attribute("href")
+            href = card.locator("[data-watch-link]").get_attribute("href")
             assert href.startswith("https://www.youtube.com/watch?v=")
-            assert card.locator(".tutorial-thumbnail").get_attribute("rel") == "noopener noreferrer"
+            assert card.locator("[data-watch-link]").get_attribute("rel") == "noopener noreferrer"
             link = card.locator(".tutorial-packet-link")
             destination = link.get_attribute("href")
             link.focus()
@@ -323,6 +323,6 @@ with sync_playwright() as p:
 
     browser.close()
     server.shutdown()
-    output = ROOT / "docs" / "BROWSER_VALIDATION_2026-12-27.json"
+    output = ROOT / "docs" / "BROWSER_EMBEDDED_VALIDATION_2026-12-27.json"
     output.write_text(json.dumps({"tests": results, "passed": len(results), "pages": len(PAGES), "widths": WIDTHS, "external_requests": "All intercepted/mocked; no provider telemetry. No YouTube/thumbnail provider request before explicit navigation.", "javascript_csp_errors": errors, "screenshots": str(SCREENSHOTS.relative_to(ROOT))}, indent=2) + "\n")
     print(f"Passed {len(results)} browser scenarios; evidence: {output}", flush=True)
