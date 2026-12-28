@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-12-28T23:19:52Z",
+  "url": "https://www.readypackets.com/",
+  "method": "Fresh external public webpage text extraction",
+  "status": "success",
+  "extractedFields": {
+    "heading": "Company Overview",
+    "duration": "3:23",
+    "companyIntroduction": "Get to know ReadyPackets and the purpose behind a professionally prepared business packet.",
+    "description": "We help founders organize their ideas and source materials into clear business documentation, operating frameworks, and launch-ready materials.",
+    "privacyDisclosure": "Playing a video does not turn on this website’s optional Analytics.",
+    "tutorialsLink": "https://www.readypackets.com/tutorials.html",
+    "watchLink": "https://www.youtube.com/watch?v=8yhyoRTAix8"
+  },
+  "genuineCrawlerIpVerified": false,
+  "searchEngineIndexingVerified": false,
+  "rankingGuaranteed": false,
+  "providerPlaybackVerified": false,
+  "cloudflareSettingsChanged": false
+}

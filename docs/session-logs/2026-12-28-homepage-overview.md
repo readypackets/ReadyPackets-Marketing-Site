@@ -53,3 +53,29 @@ Independent read-only source review approved the scoped diff without reproducibl
 **Assistant response:** “Yes—if you mean a subtle animation around the Company Overview section, a gentle reveal or play-button hover effect could work well. I’d avoid an autoplaying video background and keep the overview click-to-play, with reduced-motion support. I’m finishing the tested homepage update first; no new animation is being added in this release.”
 
 The follow-up asks for advice rather than instructing new media generation. No animation style, new footage, paid generation, autoplay behavior or player redesign is assumed. Any future animation should be optional, respect reduced motion, retain accessible written content and avoid unsolicited provider loading. Existing hover/motion preferences remain intact.
+
+### Implementation publication and external extraction
+
+Source implementation `90b2a1211b5f0f3ec8f05d94439148986ca79662` was committed and pushed normally to `main`. Both exact-commit workflows completed successfully, and `hostinger-static` contains that exact source marker. New homepage, privacy and AI-guide content reached the live host. No manual deployment-branch or hosting/DNS change was made.
+
+The first live verifier run stopped on its Unicode disclosure assertion. Diagnosis found a checker-decoding issue: the host sends `Content-Type: text/html` without a charset, so Python requests assumed ISO-8859-1, while the page explicitly declares UTF-8 and the raw UTF-8 bytes contain the exact expected disclosure. The read-only verifier now decodes text as declared UTF-8; it does not alter response bytes, policy strings, security headers or the website. Corrected live checks and real browser observations are recorded after completion.
+
+A fresh external public text extraction of `https://www.readypackets.com/` succeeded on December 28. It read the Company Overview heading, 3:23 duration, written company introduction, explicit provider/privacy disclosure, all-tutorials link and exact official native watch URL. This demonstrates extractable public content, not a search-engine indexing or ranking result. No real verified crawler-IP or account-side Search Console/Bing check was performed.
+
+### Final live acceptance
+
+The corrected verifier passed all twelve live routes, eleven exact-byte first-party assets and four discovery files. The homepage contains the new static introduction, correct video ID/watch link, canonical and WebPage section schema; the privacy notice and AI guide contain the new scope. Actual live CSP, scoped autoplay policy, anti-framing, referrer and no-sniff controls passed without normalization or weakening. All current packet offerings, approved artwork and existing Tutorials mappings remain present. The unchanged browser asset revision is `d59c509c1647`; new HTML checks independently establish the homepage update.
+
+Four clean real browser cases (390/1440 px, Light/Dark) passed homepage Play here, exact frame/title/referrer, keyboard Close/unload/refocus, reflow, no provider before choice and unchanged essential-only preference. Website Analytics was never activated. All four YouTube frames presented a sign-in/bot challenge; actual media playback was not observed. No challenge bypass, login, provider-account change or claim that every visitor cannot play was made.
+
+Evidence: `docs/GITHUB_HOMEPAGE_PUBLICATION_2026-12-28.json`, `docs/LIVE_HOMEPAGE_MARKETING_CHECK_2026-12-28.json`, `docs/LIVE_HOMEPAGE_BROWSER_CHECK_2026-12-28.json`, `docs/HOMEPAGE_AI_EXTRACTION_2026-12-28.json` and four live screenshots under `docs/screenshots/2026-12-28-homepage/`. A closing source-record commit saves this evidence and the verifier-only UTF-8 correction; it does not change the generated website. Its exact workflows and source marker are checked before completion, with the closing receipt retained outside the repository to avoid a self-referential evidence-commit loop.
+
+**Live progress response:** “The updated homepage is live, and both GitHub workflows passed. Live desktop/mobile checks confirmed the player controls, close/unload behavior and unchanged privacy choices. YouTube challenged the test browser to confirm it wasn’t a bot, so those checks verified the site controls—not actual video playback.”
+
+## Delivered response
+
+Yes—a subtle, reduced-motion-aware section animation would make sense; I’d avoid an autoplaying background.
+
+The Company Overview is now live on the [homepage](https://www.readypackets.com/#company-overview), and the code is [published to GitHub](https://github.com/readypackets/ReadyPackets-Marketing-Site).
+
+Responsive and keyboard tests passed, with no automated accessibility violations; YouTube’s sandbox bot check prevented actual playback confirmation, as documented in the [change and session record](2026-12-28-homepage-overview.md).

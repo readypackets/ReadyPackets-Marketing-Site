@@ -39,7 +39,11 @@ def save(name, content):
 
 
 def get(path):
-    return requests.get(ORIGIN + path, headers=HEADERS, timeout=35)
+    response = requests.get(ORIGIN + path, headers=HEADERS, timeout=35)
+    # Static documents declare UTF-8; requests otherwise assumes Latin-1 for text/html.
+    # Response bytes and actual security-header strings remain unmodified.
+    response.encoding = 'utf-8'
+    return response
 
 
 end = time.monotonic() + 480

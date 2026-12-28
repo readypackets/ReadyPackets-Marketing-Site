@@ -1,0 +1,100 @@
+{
+  "checkedAt": "2026-12-28T23:21:12.145462+00:00",
+  "origin": "https://www.readypackets.com",
+  "cases": [
+    {
+      "width": 390,
+      "theme": "light",
+      "controlsPassed": true,
+      "noProviderBeforeChoice": true,
+      "consentUnchanged": true,
+      "closeUnloadsAndRefocuses": true,
+      "provider": {
+        "challenge": true,
+        "playbackObserved": false,
+        "bodyExcerpt": "Sign in to confirm you\u2019re not a bot\nThis helps protect our community\nSign in\nLearn more",
+        "media": [
+          {
+            "paused": true,
+            "currentTime": 0,
+            "readyState": 0,
+            "error": null
+          }
+        ],
+        "inspectionError": null
+      },
+      "screenshot": "docs/screenshots/2026-12-28-homepage/live-homepage-390-light.png"
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "controlsPassed": true,
+      "noProviderBeforeChoice": true,
+      "consentUnchanged": true,
+      "closeUnloadsAndRefocuses": true,
+      "provider": {
+        "challenge": true,
+        "playbackObserved": false,
+        "bodyExcerpt": "Sign in to confirm you\u2019re not a bot\nThis helps protect our community\nSign in\nLearn more",
+        "media": [
+          {
+            "paused": true,
+            "currentTime": 0,
+            "readyState": 0,
+            "error": null
+          }
+        ],
+        "inspectionError": null
+      },
+      "screenshot": "docs/screenshots/2026-12-28-homepage/live-homepage-390-dark.png"
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "controlsPassed": true,
+      "noProviderBeforeChoice": true,
+      "consentUnchanged": true,
+      "closeUnloadsAndRefocuses": true,
+      "provider": {
+        "challenge": true,
+        "playbackObserved": false,
+        "bodyExcerpt": "Sign in to confirm you\u2019re not a bot\nThis helps protect our community\nSign in\nLearn more",
+        "media": [
+          {
+            "paused": true,
+            "currentTime": 0,
+            "readyState": 0,
+            "error": null
+          }
+        ],
+        "inspectionError": null
+      },
+      "screenshot": "docs/screenshots/2026-12-28-homepage/live-homepage-1440-light.png"
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "controlsPassed": true,
+      "noProviderBeforeChoice": true,
+      "consentUnchanged": true,
+      "closeUnloadsAndRefocuses": true,
+      "provider": {
+        "challenge": true,
+        "playbackObserved": false,
+        "bodyExcerpt": "Sign in to confirm you\u2019re not a bot\nThis helps protect our community\nSign in\nLearn more",
+        "media": [
+          {
+            "paused": true,
+            "currentTime": 0,
+            "readyState": 0,
+            "error": null
+          }
+        ],
+        "inspectionError": null
+      },
+      "screenshot": "docs/screenshots/2026-12-28-homepage/live-homepage-1440-dark.png"
+    }
+  ],
+  "providerPlaybackIsSeparateFromControls": true,
+  "optionalAnalyticsNeverActivated": true
+}

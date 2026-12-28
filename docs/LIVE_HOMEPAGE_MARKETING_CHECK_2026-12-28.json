@@ -1,0 +1,216 @@
+{
+  "checkedAt": "2026-12-28T23:20:36.967030+00:00",
+  "sourceCommit": "90b2a1211b5f0f3ec8f05d94439148986ca79662",
+  "assetRevision": "d59c509c1647",
+  "pages": [
+    {
+      "path": "/",
+      "status": 200,
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; frame-src https://www.youtube-nocookie.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content",
+        "Permissions-Policy": "accelerometer=(), autoplay=(\"https://www.youtube-nocookie.com\"), camera=(), geolocation=(), microphone=(), payment=(), usb=()",
+        "X-Frame-Options": "DENY",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "X-Content-Type-Options": "nosniff"
+      }
+    },
+    {
+      "path": "/process.html",
+      "status": 200,
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; frame-src https://www.youtube-nocookie.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content",
+        "Permissions-Policy": "accelerometer=(), autoplay=(\"https://www.youtube-nocookie.com\"), camera=(), geolocation=(), microphone=(), payment=(), usb=()",
+        "X-Frame-Options": "DENY",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "X-Content-Type-Options": "nosniff"
+      }
+    },
+    {
+      "path": "/solutions.html",
+      "status": 200,
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; frame-src https://www.youtube-nocookie.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content",
+        "Permissions-Policy": "accelerometer=(), autoplay=(\"https://www.youtube-nocookie.com\"), camera=(), geolocation=(), microphone=(), payment=(), usb=()",
+        "X-Frame-Options": "DENY",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "X-Content-Type-Options": "nosniff"
+      }
+    },
+    {
+      "path": "/tutorials.html",
+      "status": 200,
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; frame-src https://www.youtube-nocookie.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content",
+        "Permissions-Policy": "accelerometer=(), autoplay=(\"https://www.youtube-nocookie.com\"), camera=(), geolocation=(), microphone=(), payment=(), usb=()",
+        "X-Frame-Options": "DENY",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "X-Content-Type-Options": "nosniff"
+      }
+    },
+    {
+      "path": "/faq.html",
+      "status": 200,
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; frame-src https://www.youtube-nocookie.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content",
+        "Permissions-Policy": "accelerometer=(), autoplay=(\"https://www.youtube-nocookie.com\"), camera=(), geolocation=(), microphone=(), payment=(), usb=()",
+        "X-Frame-Options": "DENY",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "X-Content-Type-Options": "nosniff"
+      }
+    },
+    {
+      "path": "/about.html",
+      "status": 200,
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; frame-src https://www.youtube-nocookie.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content",
+        "Permissions-Policy": "accelerometer=(), autoplay=(\"https://www.youtube-nocookie.com\"), camera=(), geolocation=(), microphone=(), payment=(), usb=()",
+        "X-Frame-Options": "DENY",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "X-Content-Type-Options": "nosniff"
+      }
+    },
+    {
+      "path": "/contact.html",
+      "status": 200,
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; frame-src https://www.youtube-nocookie.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content",
+        "Permissions-Policy": "accelerometer=(), autoplay=(\"https://www.youtube-nocookie.com\"), camera=(), geolocation=(), microphone=(), payment=(), usb=()",
+        "X-Frame-Options": "DENY",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "X-Content-Type-Options": "nosniff"
+      }
+    },
+    {
+      "path": "/privacy.html",
+      "status": 200,
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; frame-src https://www.youtube-nocookie.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content",
+        "Permissions-Policy": "accelerometer=(), autoplay=(\"https://www.youtube-nocookie.com\"), camera=(), geolocation=(), microphone=(), payment=(), usb=()",
+        "X-Frame-Options": "DENY",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "X-Content-Type-Options": "nosniff"
+      }
+    },
+    {
+      "path": "/accessibility.html",
+      "status": 200,
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; frame-src https://www.youtube-nocookie.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content",
+        "Permissions-Policy": "accelerometer=(), autoplay=(\"https://www.youtube-nocookie.com\"), camera=(), geolocation=(), microphone=(), payment=(), usb=()",
+        "X-Frame-Options": "DENY",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "X-Content-Type-Options": "nosniff"
+      }
+    },
+    {
+      "path": "/terms/",
+      "status": 200,
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; frame-src https://www.youtube-nocookie.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content",
+        "Permissions-Policy": "accelerometer=(), autoplay=(\"https://www.youtube-nocookie.com\"), camera=(), geolocation=(), microphone=(), payment=(), usb=()",
+        "X-Frame-Options": "DENY",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "X-Content-Type-Options": "nosniff"
+      }
+    },
+    {
+      "path": "/refunds/",
+      "status": 200,
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; frame-src https://www.youtube-nocookie.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content",
+        "Permissions-Policy": "accelerometer=(), autoplay=(\"https://www.youtube-nocookie.com\"), camera=(), geolocation=(), microphone=(), payment=(), usb=()",
+        "X-Frame-Options": "DENY",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "X-Content-Type-Options": "nosniff"
+      }
+    },
+    {
+      "path": "/missing/deep/page",
+      "status": 404,
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; frame-src https://www.youtube-nocookie.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content",
+        "Permissions-Policy": "accelerometer=(), autoplay=(\"https://www.youtube-nocookie.com\"), camera=(), geolocation=(), microphone=(), payment=(), usb=()",
+        "X-Frame-Options": "DENY",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "X-Content-Type-Options": "nosniff"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/css/site.css",
+      "byteMatchesTestedArtifact": true,
+      "sha256": "ad82b5d5bcc21fdcdcf370079a60b8c5af89eaa742ec500dc971d09d58a9d3ad"
+    },
+    {
+      "path": "assets/js/site.js",
+      "byteMatchesTestedArtifact": true,
+      "sha256": "d7d1b76f114da71d2500aa18e084febd21b72947e5f0f7fb4b5612181dd4a635"
+    },
+    {
+      "path": "assets/js/theme.js",
+      "byteMatchesTestedArtifact": true,
+      "sha256": "d69084890ab1a8353208f4b8c8d30359c98a172e8ca5f34614533d8de79b190c"
+    },
+    {
+      "path": "assets/js/google-analytics.js",
+      "byteMatchesTestedArtifact": true,
+      "sha256": "e4ca3cb894ff5efcbafac5f58c2a90d286920f1650ac5508477abc58c387aff3"
+    },
+    {
+      "path": "assets/tutorials/8yhyoRTAix8.jpg",
+      "byteMatchesTestedArtifact": true,
+      "sha256": "174c836d9e2a1f38e59787bc981f6f6e58272f8c819cfa7d7b00f0f440aee58f"
+    },
+    {
+      "path": "assets/tutorials/Q2rzpBO6wDo.jpg",
+      "byteMatchesTestedArtifact": true,
+      "sha256": "dc90f148e4155f6b2ea221f03c99936f47f747252728885b3a4126dd5cf4d8e8"
+    },
+    {
+      "path": "assets/tutorials/Rf2ccqA9Hck.jpg",
+      "byteMatchesTestedArtifact": true,
+      "sha256": "2fe86952949b0399f3923f2874f11ae06a96b0a8c885bda4809a939b49be2d2f"
+    },
+    {
+      "path": "assets/tutorials/q25nVYmujYM.jpg",
+      "byteMatchesTestedArtifact": true,
+      "sha256": "50f38ac4f3c8eca6b22e3f5a19705131427dc81205d576181dfc7cc2e3adcf36"
+    },
+    {
+      "path": "assets/tutorials/neanF-Gpc4w.jpg",
+      "byteMatchesTestedArtifact": true,
+      "sha256": "0113805f6379ed571d66003bd31a0fe9c78e8c318572afd5379a9e480df2b32f"
+    },
+    {
+      "path": "assets/tutorials/o0x4x9Ym_3U.jpg",
+      "byteMatchesTestedArtifact": true,
+      "sha256": "c7a54deffe37ac7299834e4cb983afa6af90ecef5f6050311dc3d77be64210e4"
+    },
+    {
+      "path": "assets/tutorials/HdivkKw4N6I.jpg",
+      "byteMatchesTestedArtifact": true,
+      "sha256": "6ec915b80da82ea77c4819ae2b7269dda84855ef435e5800742cfd160a38a014"
+    }
+  ],
+  "discoveryFiles": [
+    {
+      "path": "sitemap.xml",
+      "status": 200
+    },
+    {
+      "path": "llms.txt",
+      "status": 200
+    },
+    {
+      "path": "ai.txt",
+      "status": 200
+    },
+    {
+      "path": "robots.txt",
+      "status": 200
+    }
+  ],
+  "providerPlaybackVerifiedByThisScript": false,
+  "hostingSettingsChanged": false
+}
