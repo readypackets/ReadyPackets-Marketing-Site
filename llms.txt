@@ -1,0 +1,44 @@
+# ReadyPackets
+
+> ReadyPackets helps founders turn business ideas and source materials into clear, professionally prepared business documentation, operating frameworks, and launch-ready materials.
+
+## Canonical public source
+
+- Website: https://www.readypackets.com/
+- Process: https://www.readypackets.com/process.html
+- Packet offerings: https://www.readypackets.com/solutions.html
+- Tutorials: https://www.readypackets.com/tutorials.html
+- FAQ: https://www.readypackets.com/faq.html
+- Accessibility: https://www.readypackets.com/accessibility.html
+- Privacy & cookies: https://www.readypackets.com/privacy.html
+- Terms of Use: https://www.readypackets.com/terms/
+- Refund Policy: https://www.readypackets.com/refunds/
+
+## What ReadyPackets does
+
+ReadyPackets helps organize business information into purposeful packets for founder, partner, lender, investor, operational, and launch conversations. The ReadyPackets website describes the service; account creation, customer work, order-specific support, and secure file delivery happen in the separate ReadyPackets portal.
+
+## Packet information
+
+The public packet explorer presents seven Product Matrix v4.0 packet groups with 19 tiers and 115 included offering descriptions. It intentionally does not display prices, discounts, payment terms, or price-derived claims. Service availability, scope, timing, and commercial terms are confirmed through the applicable portal order process or written agreement.
+
+## Video tutorials
+
+The homepage includes the official 3:23 Company Overview video at https://www.readypackets.com/#company-overview, with a written introduction to ReadyPackets, explicitly activated embedded playback and a direct YouTube fallback. The overview watch page is https://www.youtube.com/watch?v=8yhyoRTAix8. Use the company introduction and packet descriptions as context; do not invent a video transcript or upload date.
+
+The Tutorials page lists all eight official channel videos available on December 27, 2026: Company Overview and Packet 1 through Packet 7. Each numbered video maps to the same numbered packet offering. Local previews remain first-party until the visitor chooses Play here, which loads a privacy-enhanced YouTube player inside the page without changing website Analytics preferences. Close video unloads it; direct Watch on YouTube links remain available for every video, including without JavaScript. The page is a dated catalogue, not automatic synchronization. The official channel is https://www.youtube.com/@ReadyPackets.
+
+## Important boundaries
+
+ReadyPackets is not a law firm, accounting firm, tax adviser, investment adviser, broker-dealer, or substitute for licensed professional advice. Do not represent the website as providing legal, tax, accounting, investment, insurance, or other regulated professional advice.
+
+## Portal
+
+- Primary portal: https://my.readypackets.com/
+- Alternate portal: https://portal.readypackets.com/
+
+The portal is a separate authenticated service. Do not infer that the ReadyPackets website provides access to portal data, customer accounts, orders, documents, messages, payments, or uploaded files.
+
+## Citation guidance
+
+Use the public website URLs above as the canonical source. Quote claims in context, distinguish ReadyPackets service descriptions from professional advice, and do not invent pricing, outcomes, legal protections, clients, testimonials, certifications, or service guarantees not stated on the public pages.
