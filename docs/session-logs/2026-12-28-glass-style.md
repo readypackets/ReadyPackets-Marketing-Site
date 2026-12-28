@@ -63,3 +63,21 @@ The final focused suite passed eleven scenario groups with zero failures, all 19
 The final header sheen and packet focus corrections passed. Reduced motion, reduced transparency, opaque/no-blur fallback, forced colors and print cleanup—including ordinary story panels—passed. Six screenshots were generated. Earlier failed review evidence is preserved; the final authoritative report is `GLASS_STYLE_BROWSER_VALIDATION_2026-12-28.json`, revision `99efcd6ad46c`. Final ZIP SHA-256: `9d19dca4be88e860875baebbd080005ea7399e6f02e7dd1eec6f6a7e914f4514`. Static/consent and source hygiene checks passed.
 
 **Progress response:** “The final styling checks passed: 192 responsive layout cases and 48 automated accessibility scans with no violations reported. The glass finish, keyboard focus outlines and accessibility fallbacks are working as tested. I’m publishing the update to GitHub and checking it live.”
+
+## Verified GitHub and live publication
+
+Implementation `9f9b3233726d2904c9741c90ae6023de0611fada` was committed and pushed normally to marketing `main`. Both exact-commit workflows completed successfully: [Publish Hostinger static branch](https://github.com/readypackets/ReadyPackets-Marketing-Site/actions/runs/52410241229) and [Static marketing site validation](https://github.com/readypackets/ReadyPackets-Marketing-Site/actions/runs/52410241242). The generated deployment source marker equals that implementation SHA. No force push or manual deploy-branch edit was performed.
+
+Live acceptance confirmed revision `99efcd6ad46c`, twelve routes, eleven exact-byte first-party assets, four discovery files, current homepage/privacy/AI-guide text and actual security headers. Four real 390/1440 px Light/Dark browser cases confirmed the header sheen, hero gradient/inset highlight, controls, no provider request before explicit choice, unchanged consent and close/unload/refocus. YouTube returned sign-in/bot challenges in all four cases; actual media playback was not observed or certified. No provider settings were changed and no new animation was generated.
+
+Evidence: `docs/GITHUB_GLASS_PUBLICATION_2026-12-28.json`, `docs/LIVE_GLASS_MARKETING_CHECK_2026-12-28.json`, `docs/LIVE_HOMEPAGE_BROWSER_CHECK_2026-12-28-glass.json` and four `live-homepage-*` screenshots under `docs/screenshots/2026-12-28-glass/`. Original homepage-only and earlier failed style evidence remain retained.
+
+**Progress response:** “The glossy update is now live. GitHub deployment checks passed, and live checks confirmed the new styling across desktop/mobile and Light/Dark modes, plus the site’s routes, assets and discovery files. Video controls passed too, though YouTube blocked playback verification from the test browser. I’m saving the final results to GitHub.”
+
+## Closing record
+
+One documentation/evidence-only closing commit publishes these actual results, application context and session/audit records. The exact closing workflows and generated marker are checked with the release verifier's `--ci-only --evidence-prefix GLASS` mode; the final receipt is stored outside the checkout at `/home/ubuntu/readypackets-glass-style-20261228/final-publication/GITHUB_GLASS_PUBLICATION_2026-12-28.json` to avoid a self-referential evidence-commit loop. It does not change website runtime bytes. Failure remains visible; no verification outcome is invented in this pre-commit record.
+
+**Final response:** “Done—the ReadyPackets website is live with frosted-glass surfaces, soft glossy highlights and refined shadows in Light/Dark/System modes. Checks covered 192 responsive cases and 48 automated accessibility scans with zero violations (manual-review items remain); video controls passed, but YouTube blocked playback verification in the test browser. Branding, security and search metadata are preserved, with code and records on GitHub and the details in the session and validation log.”
+
+**Closing command correction:** The first closing invocation stopped at a shell whitespace comparison in the fresh-divergence guard; no commit or push was attempted. Integer parsing replaces that comparison for the next invocation. Existing audit entries are not replayed, and no website/runtime operation is repeated.

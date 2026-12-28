@@ -1,0 +1,124 @@
+{
+  "checkedAt": "2026-12-28T23:41:41.858480+00:00",
+  "origin": "https://www.readypackets.com",
+  "cases": [
+    {
+      "width": 390,
+      "theme": "light",
+      "controlsPassed": true,
+      "noProviderBeforeChoice": true,
+      "consentUnchanged": true,
+      "closeUnloadsAndRefocuses": true,
+      "style": {
+        "revision": "https://www.readypackets.com/assets/css/site.css?v=99efcd6ad46c",
+        "headerGradient": "linear-gradient(120deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0))",
+        "cardGradient": "linear-gradient(135deg, rgba(197, 251, 244, 0.1), rgba(255, 255, 255, 0.016))",
+        "cardShadow": "rgba(0, 0, 0, 0.24) 0px 24px 64px 0px, rgba(197, 251, 244, 0.24) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.2) 0px -1px 0px 0px inset"
+      },
+      "provider": {
+        "challenge": true,
+        "playbackObserved": false,
+        "bodyExcerpt": "Sign in to confirm you\u2019re not a bot\nThis helps protect our community\nSign in\nLearn more",
+        "media": [
+          {
+            "paused": true,
+            "currentTime": 0,
+            "readyState": 0,
+            "error": null
+          }
+        ],
+        "inspectionError": null
+      },
+      "screenshot": "docs/screenshots/2026-12-28-glass/live-homepage-390-light.png"
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "controlsPassed": true,
+      "noProviderBeforeChoice": true,
+      "consentUnchanged": true,
+      "closeUnloadsAndRefocuses": true,
+      "style": {
+        "revision": "https://www.readypackets.com/assets/css/site.css?v=99efcd6ad46c",
+        "headerGradient": "linear-gradient(120deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0))",
+        "cardGradient": "linear-gradient(135deg, rgba(197, 251, 244, 0.1), rgba(255, 255, 255, 0.016))",
+        "cardShadow": "rgba(0, 0, 0, 0.24) 0px 24px 64px 0px, rgba(197, 251, 244, 0.24) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.2) 0px -1px 0px 0px inset"
+      },
+      "provider": {
+        "challenge": true,
+        "playbackObserved": false,
+        "bodyExcerpt": "Sign in to confirm you\u2019re not a bot\nThis helps protect our community\nSign in\nLearn more",
+        "media": [
+          {
+            "paused": true,
+            "currentTime": 0,
+            "readyState": 0,
+            "error": null
+          }
+        ],
+        "inspectionError": null
+      },
+      "screenshot": "docs/screenshots/2026-12-28-glass/live-homepage-390-dark.png"
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "controlsPassed": true,
+      "noProviderBeforeChoice": true,
+      "consentUnchanged": true,
+      "closeUnloadsAndRefocuses": true,
+      "style": {
+        "revision": "https://www.readypackets.com/assets/css/site.css?v=99efcd6ad46c",
+        "headerGradient": "linear-gradient(120deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0))",
+        "cardGradient": "linear-gradient(135deg, rgba(197, 251, 244, 0.1), rgba(255, 255, 255, 0.016))",
+        "cardShadow": "rgba(0, 0, 0, 0.24) 0px 24px 64px 0px, rgba(197, 251, 244, 0.24) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.2) 0px -1px 0px 0px inset"
+      },
+      "provider": {
+        "challenge": true,
+        "playbackObserved": false,
+        "bodyExcerpt": "Sign in to confirm you\u2019re not a bot\nThis helps protect our community\nSign in\nLearn more",
+        "media": [
+          {
+            "paused": true,
+            "currentTime": 0,
+            "readyState": 0,
+            "error": null
+          }
+        ],
+        "inspectionError": null
+      },
+      "screenshot": "docs/screenshots/2026-12-28-glass/live-homepage-1440-light.png"
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "controlsPassed": true,
+      "noProviderBeforeChoice": true,
+      "consentUnchanged": true,
+      "closeUnloadsAndRefocuses": true,
+      "style": {
+        "revision": "https://www.readypackets.com/assets/css/site.css?v=99efcd6ad46c",
+        "headerGradient": "linear-gradient(120deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0))",
+        "cardGradient": "linear-gradient(135deg, rgba(197, 251, 244, 0.1), rgba(255, 255, 255, 0.016))",
+        "cardShadow": "rgba(0, 0, 0, 0.24) 0px 24px 64px 0px, rgba(197, 251, 244, 0.24) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.2) 0px -1px 0px 0px inset"
+      },
+      "provider": {
+        "challenge": true,
+        "playbackObserved": false,
+        "bodyExcerpt": "Sign in to confirm you\u2019re not a bot\nThis helps protect our community\nSign in\nLearn more",
+        "media": [
+          {
+            "paused": true,
+            "currentTime": 0,
+            "readyState": 0,
+            "error": null
+          }
+        ],
+        "inspectionError": null
+      },
+      "screenshot": "docs/screenshots/2026-12-28-glass/live-homepage-1440-dark.png"
+    }
+  ],
+  "providerPlaybackIsSeparateFromControls": true,
+  "optionalAnalyticsNeverActivated": true
+}

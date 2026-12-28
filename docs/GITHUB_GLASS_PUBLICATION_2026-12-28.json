@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-28T23:40:35.341371+00:00",
+  "sourceCommit": "9f9b3233726d2904c9741c90ae6023de0611fada",
+  "runs": [
+    {
+      "conclusion": "success",
+      "databaseId": 52410241229,
+      "headSha": "9f9b3233726d2904c9741c90ae6023de0611fada",
+      "name": "Publish Hostinger static branch",
+      "status": "completed",
+      "url": "https://github.com/readypackets/ReadyPackets-Marketing-Site/actions/runs/52410241229"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 52410241242,
+      "headSha": "9f9b3233726d2904c9741c90ae6023de0611fada",
+      "name": "Static marketing site validation",
+      "status": "completed",
+      "url": "https://github.com/readypackets/ReadyPackets-Marketing-Site/actions/runs/52410241242"
+    }
+  ],
+  "deployBranchSourceMarker": "9f9b3233726d2904c9741c90ae6023de0611fada"
+}
