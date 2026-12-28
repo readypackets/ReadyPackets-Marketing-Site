@@ -19,6 +19,7 @@ All public customer-entry calls to action use the primary portal root (`https://
 - Tutorials page with all eight official channel videos verified December 27, 2026: Company Overview and Packet 1–7, mapped to the seven current packet offerings; local previews, user-activated privacy-enhanced embedded playback and retained direct YouTube links
 - Semantic HTML, responsive CSS, keyboard-first navigation, reduced-motion support, and WCAG 2.2 AA design/test target
 - System-first Light/Dark/System icon control with local-only explicit preference storage
+- CSS-only glass-and-gloss surfaces, soft edge highlights and layered shadows in both themes; opaque no-blur fallback, reduced-transparency and forced-color handling; no new image, font, script or hosted dependency
 - Indexable server-rendered-in-build HTML—no JavaScript required for core content
 - Canonical tags, Open Graph/Twitter metadata, Organization/WebSite/FAQ schema, XML sitemap, `robots.txt`, `llms.txt`, and `ai.txt`
 - Consent-first Google Tag Manager (`GTM-KBV88BVM`) on every page including 404, plus Microsoft Clarity; no provider request before fresh Analytics consent, while PostHog remains unconfigured. GA4 reporting requires a published Google Analytics destination in the container

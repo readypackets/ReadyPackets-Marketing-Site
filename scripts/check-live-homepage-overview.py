@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Read-only live homepage controls/provider observations; no login or analytics activation."""
+import argparse
 import json
+import re
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -8,8 +10,12 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://www.readypackets.com'
-OUTPUT = ROOT / 'docs/LIVE_HOMEPAGE_BROWSER_CHECK_2026-12-28.json'
-SHOTS = ROOT / 'docs/screenshots/2026-12-28-homepage'
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--glass', action='store_true', help='Verify styled surfaces and preserve earlier homepage evidence.')
+args = parser.parse_args()
+OUTPUT = ROOT / ('docs/LIVE_HOMEPAGE_BROWSER_CHECK_2026-12-28-glass.json' if args.glass else 'docs/LIVE_HOMEPAGE_BROWSER_CHECK_2026-12-28.json')
+SHOTS = ROOT / ('docs/screenshots/2026-12-28-glass' if args.glass else 'docs/screenshots/2026-12-28-homepage')
+revision = re.search(r'site.css\?v=([a-f0-9]{12})', (ROOT / 'dist/index.html').read_text())[1]
 SHOTS.mkdir(parents=True, exist_ok=True)
 results = []
 
@@ -48,6 +54,14 @@ with sync_playwright() as p:
                 assert not any('youtube' in url or 'ytimg' in url for url in requests)
                 assert not optional
                 assert section.locator('[data-watch-link]').get_attribute('href') == 'https://www.youtube.com/watch?v=8yhyoRTAix8'
+                styles = page.evaluate("""() => ({revision: document.querySelector('link[href*="site.css"]').href,
+                    headerGradient: getComputedStyle(document.querySelector('.header')).backgroundImage,
+                    cardGradient: getComputedStyle(document.querySelector('.hero-card')).backgroundImage,
+                    cardShadow: getComputedStyle(document.querySelector('.hero-card')).boxShadow})""")
+                if args.glass:
+                    assert f'site.css?v={revision}' in styles['revision']
+                    assert 'linear-gradient' in styles['headerGradient'] and 'linear-gradient' in styles['cardGradient']
+                    assert 'inset' in styles['cardShadow']
                 consent_before = page.evaluate("localStorage.getItem('rp_website_consent_v3')")
                 play.focus()
                 page.keyboard.press('Enter')
@@ -85,6 +99,7 @@ with sync_playwright() as p:
                 results.append({'width': width, 'theme': mode, 'controlsPassed': True,
                                 'noProviderBeforeChoice': True, 'consentUnchanged': True,
                                 'closeUnloadsAndRefocuses': True,
+                                'style': styles,
                                 'provider': {'challenge': challenge, 'playbackObserved': playing,
                                              'bodyExcerpt': text, 'media': media, 'inspectionError': error},
                                 'screenshot': str(shot.relative_to(ROOT))})

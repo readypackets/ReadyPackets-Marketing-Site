@@ -1,0 +1,141 @@
+{
+  "checkedAt": "2026-12-28T23:38:09.482704+00:00",
+  "method": "CSS-source conservative alpha compositing bounds; real light/dark card underlying surfaces; extreme header underlays",
+  "checks": [
+    {
+      "name": "Light glass card text #354454",
+      "foreground": "#354454",
+      "backgroundRGB": [
+        240.42000000000002,
+        247.18,
+        247.23999999999998
+      ],
+      "ratio": 9.206981686280908,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "name": "Light glass card text #5b6876",
+      "foreground": "#5b6876",
+      "backgroundRGB": [
+        240.42000000000002,
+        247.18,
+        247.23999999999998
+      ],
+      "ratio": 5.260235164213349,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "name": "Light glass card text #1a7a6e",
+      "foreground": "#1a7a6e",
+      "backgroundRGB": [
+        240.42000000000002,
+        247.18,
+        247.23999999999998
+      ],
+      "ratio": 4.784767272753962,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "name": "Dark glass card text #d2dee3",
+      "foreground": "#d2dee3",
+      "backgroundRGB": [
+        33.56,
+        56.28,
+        71.2
+      ],
+      "ratio": 8.847178784749161,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "name": "Dark glass card text #adc1c8",
+      "foreground": "#adc1c8",
+      "backgroundRGB": [
+        33.56,
+        56.28,
+        71.2
+      ],
+      "ratio": 6.499665476139924,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "name": "Dark glass card text #6bdbc8",
+      "foreground": "#6bdbc8",
+      "backgroundRGB": [
+        33.56,
+        56.28,
+        71.2
+      ],
+      "ratio": 7.2820953350086,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "name": "Light header teal over darkest underlying content",
+      "foreground": "#1a7a6e",
+      "backgroundRGB": [
+        239.7,
+        239.7,
+        239.7
+      ],
+      "ratio": 4.534534887919473,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "name": "Dark header body over brightest underlying content including peak sheen",
+      "foreground": "#d2dee3",
+      "backgroundRGB": [
+        46.72200000000001,
+        61.086000000000006,
+        72.75675000000001
+      ],
+      "ratio": 8.118047659311506,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "name": "Light filled/outline-hover text",
+      "foreground": "#ffffff",
+      "backgroundRGB": [
+        26,
+        122,
+        110
+      ],
+      "ratio": 5.181483088759648,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "name": "Dark filled/outline-hover text",
+      "foreground": "#0d1b2a",
+      "backgroundRGB": [
+        107,
+        219,
+        200
+      ],
+      "ratio": 10.429543068541713,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "name": "Hero watch link conservative gradient overlap",
+      "foreground": "#ffffff",
+      "backgroundRGB": [
+        52.192,
+        100.96000000000001,
+        95.31200000000001
+      ],
+      "ratio": 6.617643966515274,
+      "minimum": 4.5,
+      "passed": true
+    }
+  ],
+  "allPassed": true,
+  "notLegalCertification": true,
+  "assetRevision": "99efcd6ad46c"
+}

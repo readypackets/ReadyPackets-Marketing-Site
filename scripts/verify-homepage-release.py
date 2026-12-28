@@ -25,6 +25,7 @@ parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('sha')
 parser.add_argument('--ci-only', action='store_true')
 parser.add_argument('--output-dir', type=Path, default=ROOT / 'docs')
+parser.add_argument('--evidence-prefix', choices=['HOMEPAGE', 'GLASS'], default='HOMEPAGE')
 args = parser.parse_args()
 assert re.fullmatch(r'[a-f0-9]{40}', args.sha)
 args.output_dir.mkdir(parents=True, exist_ok=True)
@@ -63,7 +64,7 @@ while True:
 marker_data = json.loads(gh('api', f'repos/{REPO}/contents/.readypackets-source-commit?ref=hostinger-static'))
 marker = base64.b64decode(marker_data['content']).decode().strip()
 assert marker == args.sha, f'Generated deployment branch points to {marker}'
-save('GITHUB_HOMEPAGE_PUBLICATION_2026-12-28.json', {
+save(f'GITHUB_{args.evidence_prefix}_PUBLICATION_2026-12-28.json', {
     'checkedAt': datetime.now(timezone.utc).isoformat(), 'sourceCommit': args.sha,
     'runs': relevant, 'deployBranchSourceMarker': marker})
 print('Exact CI and generated deployment marker passed.', flush=True)
@@ -82,6 +83,7 @@ while True:
     ready = ready and home.text.count('data-tutorial-video ') == 1
     ready = ready and 'Home page Company Overview' in privacy.text
     ready = ready and ORIGIN + '/#company-overview' in llms.text
+    ready = ready and f'/assets/css/site.css?v={revision}' in home.text
     print('Live homepage: ' + ('updated HTML/privacy/AI guide found' if ready else 'waiting for new content'), flush=True)
     if ready:
         break
@@ -160,7 +162,7 @@ for file in ['sitemap.xml', 'llms.txt', 'ai.txt', 'robots.txt']:
         assert 'OAI-SearchBot' in r.text and 'ChatGPT-User' in r.text
         assert 'search=yes,ai-input=yes,ai-train=no' in r.text
     discovery.append({'path': file, 'status': r.status_code})
-save('LIVE_HOMEPAGE_MARKETING_CHECK_2026-12-28.json', {
+save(f'LIVE_{args.evidence_prefix}_MARKETING_CHECK_2026-12-28.json', {
     'checkedAt': datetime.now(timezone.utc).isoformat(), 'sourceCommit': args.sha,
     'assetRevision': revision, 'pages': pages, 'assets': assets, 'discoveryFiles': discovery,
     'providerPlaybackVerifiedByThisScript': False, 'hostingSettingsChanged': False})

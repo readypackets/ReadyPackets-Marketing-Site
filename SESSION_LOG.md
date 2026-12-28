@@ -536,3 +536,15 @@ Authoritative evidence: `docs/GITHUB_IMPLEMENTATION_VALIDATION_2026-12-19.json` 
 **Full current-request prompts/responses/results:** `docs/session-logs/2026-12-28-homepage-overview.md` and correlated privacy-safe `2026-12-28-homepage-overview-audit.jsonl`. Exact-commit GitHub/generated branch and live homepage checks are recorded after publication, separately from mocked controls and actual YouTube playback.
 
 **Verified homepage publication:** Implementation `90b2a1211b5f0f3ec8f05d94439148986ca79662` passed both exact workflows and the `hostinger-static` source marker. Twelve live routes, eleven byte-matching assets, four discovery files and new homepage/privacy/AI text passed. Four live desktop/mobile Light/Dark cases passed playback controls, close/unload/refocus, reflow and unchanged essential-only consent. YouTube's test-browser bot challenge prevented actual playback observation; no bypass was attempted. Fresh external public extraction read the introduction, 3:23 duration and official watch link. The read-only verifier was corrected for the site's declared UTF-8 text after requests assumed Latin-1; response bytes and headers were unchanged. A closing evidence commit saves these outcomes without changing the generated website.
+
+---
+
+## 2026-12-28 — Glass-and-gloss website finish
+
+**User request:** “can you give the site a glossy and glassy feel”
+
+**Response:** Accepted a restrained CSS-only finish with high-opacity glass surfaces, highlights, layered shadows, readable controls, approved brand colors, responsiveness and reduced-motion support. No new video animation or autoplay is inferred from the earlier advice-only question.
+
+**Implementation:** Added coordinated Light/Dark/System surface tokens, glass gradients and tinted edges to the header, hero card, story/benefit/packet/tutorial/FAQ panels and callouts. Feature-detected blur has opaque fallback; reduced transparency removes translucency/blur; forced colors remove decoration; existing reduced-motion behavior remains. Dark filled-button text uses navy against the light teal fill for contrast. No HTML content, grid/font/brand geometry, video/consent behavior, metadata, crawler policy, security header or site runtime dependency changes. Portal, demos and galleries remain unchanged.
+
+**Initial validation:** Package/static checks, twelve Google consent regressions, syntax and whitespace passed. Eleven conservative CSS-source text-contrast checks passed for light/dark glass surfaces, extreme header underlays, filled/hover buttons and the hero watch link. Independent review, focused accessibility/responsive checks, historical regressions and exact publication are recorded when completed. Full prompt/responses/results are in `docs/session-logs/2026-12-28-glass-style.md` and its privacy-safe correlated JSONL audit. Prior homepage records are preserved.

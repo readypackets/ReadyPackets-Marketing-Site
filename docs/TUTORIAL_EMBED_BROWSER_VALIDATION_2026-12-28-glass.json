@@ -1,0 +1,5466 @@
+{
+  "generated_at": "2026-12-28T23:30:10.721799+00:00",
+  "scope": "Actual dist documents, CSS, JS, Apache CSP/Permissions-Policy; mocked provider-only responses; all eight official videos; activation, fallback, consent, no-JS and eight-width Light/Dark reflow.",
+  "real_playback_verified": false,
+  "limitations": "Mock iframe HTML validates integration only. Native iframe load does not prove real playback; embedding availability, real controls/captions and third-party accessibility require separate manual verification.",
+  "passed": 10,
+  "tests": [
+    {
+      "name": "actual CSP permits only the exact embed origin; no new broad/unsafe exemptions; autoplay narrowly delegated",
+      "passed": true
+    },
+    {
+      "name": "eight verified DOM mappings, seven local images plus Packet 07 poster, accessible controls and no unsolicited provider loads",
+      "passed": true
+    },
+    {
+      "name": "all eight explicit keyboard activations map to correct privacy-enhanced iframe; one active player; close/refocus and reopen",
+      "passed": true
+    },
+    {
+      "name": "saved/rejected/new Analytics choices never activate YouTube or recreate a closed player",
+      "passed": true
+    },
+    {
+      "name": "malformed, URL-shaped, unknown and mismatched verified IDs plus arbitrary watch origin are refused before requests",
+      "passed": true
+    },
+    {
+      "name": "aborted provider load retains visible conditional playback status and direct YouTube fallback; close still works",
+      "passed": true
+    },
+    {
+      "name": "all eight activated players remain 16:9/minimum 200px, contained and overflow-free at eight widths in Light/Dark",
+      "passed": true
+    },
+    {
+      "name": "static HTML hides unusable play/close controls; all eight retained direct YouTube links work without JavaScript",
+      "passed": true
+    },
+    {
+      "name": "browser enforces exact frame-src against ordinary YouTube, unrelated hosts and deceptive provider lookalike",
+      "passed": true
+    },
+    {
+      "name": "no SDK, unexpected external requests, live telemetry, JavaScript errors or unplanned CSP violations",
+      "passed": true
+    }
+  ],
+  "failure": null,
+  "widths": [
+    320,
+    390,
+    640,
+    768,
+    1024,
+    1101,
+    1280,
+    1440
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "headers": {
+    "X-Content-Type-Options": "nosniff",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "X-Frame-Options": "DENY",
+    "Permissions-Policy": "accelerometer=(), autoplay=(\"https://www.youtube-nocookie.com\"), camera=(), geolocation=(), microphone=(), payment=(), usb=()",
+    "Cross-Origin-Opener-Policy": "same-origin",
+    "Cross-Origin-Resource-Policy": "same-origin",
+    "X-Permitted-Cross-Domain-Policies": "none",
+    "Content-Security-Policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://*.googleadservices.com; style-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.clarity.ms https://*.posthog.com https://pagead2.googlesyndication.com; frame-src https://www.youtube-nocookie.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com; font-src 'self'; manifest-src 'self'; upgrade-insecure-requests; block-all-mixed-content"
+  },
+  "mappings": [
+    {
+      "anchor": "company-overview",
+      "video_id": "8yhyoRTAix8",
+      "title": "Company Overview",
+      "watch_url": "https://www.youtube.com/watch?v=8yhyoRTAix8",
+      "player_id": "tutorial-player-company-overview"
+    },
+    {
+      "anchor": "packet-01",
+      "video_id": "Rf2ccqA9Hck",
+      "title": "Packet 1 \u2014 Idea & IP Protection",
+      "watch_url": "https://www.youtube.com/watch?v=Rf2ccqA9Hck",
+      "player_id": "tutorial-player-packet-01"
+    },
+    {
+      "anchor": "packet-02",
+      "video_id": "Q2rzpBO6wDo",
+      "title": "Packet 2 \u2014 Business Foundation",
+      "watch_url": "https://www.youtube.com/watch?v=Q2rzpBO6wDo",
+      "player_id": "tutorial-player-packet-02"
+    },
+    {
+      "anchor": "packet-03",
+      "video_id": "q25nVYmujYM",
+      "title": "Packet 3 \u2014 Business Plans",
+      "watch_url": "https://www.youtube.com/watch?v=q25nVYmujYM",
+      "player_id": "tutorial-player-packet-03"
+    },
+    {
+      "anchor": "packet-04",
+      "video_id": "neanF-Gpc4w",
+      "title": "Packet 4 \u2014 Operating Design",
+      "watch_url": "https://www.youtube.com/watch?v=neanF-Gpc4w",
+      "player_id": "tutorial-player-packet-04"
+    },
+    {
+      "anchor": "packet-05",
+      "video_id": "o0x4x9Ym_3U",
+      "title": "Packet 5 \u2014 Execution & Partnerships",
+      "watch_url": "https://www.youtube.com/watch?v=o0x4x9Ym_3U",
+      "player_id": "tutorial-player-packet-05"
+    },
+    {
+      "anchor": "packet-06",
+      "video_id": "HdivkKw4N6I",
+      "title": "Packet 6 \u2014 Launch & Revenue Ready",
+      "watch_url": "https://www.youtube.com/watch?v=HdivkKw4N6I",
+      "player_id": "tutorial-player-packet-06"
+    },
+    {
+      "anchor": "packet-07",
+      "video_id": "G4ihEgnN81A",
+      "title": "Packet 7 \u2014 The All-In (Master Bundle)",
+      "watch_url": "https://www.youtube.com/watch?v=G4ihEgnN81A",
+      "player_id": "tutorial-player-packet-07"
+    }
+  ],
+  "activated_geometry": [
+    {
+      "width": 320,
+      "theme": "light",
+      "anchor": "company-overview",
+      "host": {
+        "x": 16,
+        "y": 267.265625,
+        "width": 288,
+        "height": 200
+      },
+      "iframe": {
+        "x": 16,
+        "y": 267.265625,
+        "width": 288,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "anchor": "packet-01",
+      "host": {
+        "x": 17,
+        "y": 267.671875,
+        "width": 286,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.671875,
+        "width": 286,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "anchor": "packet-02",
+      "host": {
+        "x": 17,
+        "y": 267.671875,
+        "width": 286,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.671875,
+        "width": 286,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "anchor": "packet-03",
+      "host": {
+        "x": 17,
+        "y": 268.078125,
+        "width": 286,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 268.078125,
+        "width": 286,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "anchor": "packet-04",
+      "host": {
+        "x": 17,
+        "y": 267.484375,
+        "width": 286,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.484375,
+        "width": 286,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "anchor": "packet-05",
+      "host": {
+        "x": 17,
+        "y": 267.890625,
+        "width": 286,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.890625,
+        "width": 286,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "anchor": "packet-06",
+      "host": {
+        "x": 17,
+        "y": 267.875,
+        "width": 286,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.875,
+        "width": 286,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "anchor": "packet-07",
+      "host": {
+        "x": 17,
+        "y": 267.265625,
+        "width": 286,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.265625,
+        "width": 286,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "anchor": "company-overview",
+      "host": {
+        "x": 16,
+        "y": 267.265625,
+        "width": 288,
+        "height": 200
+      },
+      "iframe": {
+        "x": 16,
+        "y": 267.265625,
+        "width": 288,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "anchor": "packet-01",
+      "host": {
+        "x": 17,
+        "y": 267.671875,
+        "width": 286,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.671875,
+        "width": 286,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "anchor": "packet-02",
+      "host": {
+        "x": 17,
+        "y": 267.671875,
+        "width": 286,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.671875,
+        "width": 286,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "anchor": "packet-03",
+      "host": {
+        "x": 17,
+        "y": 268.078125,
+        "width": 286,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 268.078125,
+        "width": 286,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "anchor": "packet-04",
+      "host": {
+        "x": 17,
+        "y": 267.484375,
+        "width": 286,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.484375,
+        "width": 286,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "anchor": "packet-05",
+      "host": {
+        "x": 17,
+        "y": 267.890625,
+        "width": 286,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.890625,
+        "width": 286,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "anchor": "packet-06",
+      "host": {
+        "x": 17,
+        "y": 267.875,
+        "width": 286,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.875,
+        "width": 286,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "anchor": "packet-07",
+      "host": {
+        "x": 17,
+        "y": 267.265625,
+        "width": 286,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.265625,
+        "width": 286,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "anchor": "company-overview",
+      "host": {
+        "x": 16,
+        "y": 266.234375,
+        "width": 358,
+        "height": 201.375
+      },
+      "iframe": {
+        "x": 16,
+        "y": 266.234375,
+        "width": 358,
+        "height": 201.375
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "anchor": "packet-01",
+      "host": {
+        "x": 17,
+        "y": 267.015625,
+        "width": 356,
+        "height": 200.25
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.015625,
+        "width": 356,
+        "height": 200.25
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "anchor": "packet-02",
+      "host": {
+        "x": 17,
+        "y": 267.34375,
+        "width": 356,
+        "height": 200.25
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.34375,
+        "width": 356,
+        "height": 200.25
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "anchor": "packet-03",
+      "host": {
+        "x": 17,
+        "y": 267.078125,
+        "width": 356,
+        "height": 200.25
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.078125,
+        "width": 356,
+        "height": 200.25
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "anchor": "packet-04",
+      "host": {
+        "x": 17,
+        "y": 267.8125,
+        "width": 356,
+        "height": 200.25
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.8125,
+        "width": 356,
+        "height": 200.25
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "anchor": "packet-05",
+      "host": {
+        "x": 17,
+        "y": 267.140625,
+        "width": 356,
+        "height": 200.25
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.140625,
+        "width": 356,
+        "height": 200.25
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "anchor": "packet-06",
+      "host": {
+        "x": 17,
+        "y": 267.46875,
+        "width": 356,
+        "height": 200.25
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.46875,
+        "width": 356,
+        "height": 200.25
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "anchor": "packet-07",
+      "host": {
+        "x": 17,
+        "y": 267.796875,
+        "width": 356,
+        "height": 200.25
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.796875,
+        "width": 356,
+        "height": 200.25
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "anchor": "company-overview",
+      "host": {
+        "x": 16,
+        "y": 266.234375,
+        "width": 358,
+        "height": 201.375
+      },
+      "iframe": {
+        "x": 16,
+        "y": 266.234375,
+        "width": 358,
+        "height": 201.375
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "anchor": "packet-01",
+      "host": {
+        "x": 17,
+        "y": 267.015625,
+        "width": 356,
+        "height": 200.25
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.015625,
+        "width": 356,
+        "height": 200.25
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "anchor": "packet-02",
+      "host": {
+        "x": 17,
+        "y": 267.34375,
+        "width": 356,
+        "height": 200.25
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.34375,
+        "width": 356,
+        "height": 200.25
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "anchor": "packet-03",
+      "host": {
+        "x": 17,
+        "y": 267.078125,
+        "width": 356,
+        "height": 200.25
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.078125,
+        "width": 356,
+        "height": 200.25
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "anchor": "packet-04",
+      "host": {
+        "x": 17,
+        "y": 267.8125,
+        "width": 356,
+        "height": 200.25
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.8125,
+        "width": 356,
+        "height": 200.25
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "anchor": "packet-05",
+      "host": {
+        "x": 17,
+        "y": 267.140625,
+        "width": 356,
+        "height": 200.25
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.140625,
+        "width": 356,
+        "height": 200.25
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "anchor": "packet-06",
+      "host": {
+        "x": 17,
+        "y": 267.46875,
+        "width": 356,
+        "height": 200.25
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.46875,
+        "width": 356,
+        "height": 200.25
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "anchor": "packet-07",
+      "host": {
+        "x": 17,
+        "y": 267.796875,
+        "width": 356,
+        "height": 200.25
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.796875,
+        "width": 356,
+        "height": 200.25
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 640,
+      "theme": "light",
+      "anchor": "company-overview",
+      "host": {
+        "x": 16,
+        "y": 125.109375,
+        "width": 608,
+        "height": 342
+      },
+      "iframe": {
+        "x": 16,
+        "y": 125.109375,
+        "width": 608,
+        "height": 342
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 640,
+      "theme": "light",
+      "anchor": "packet-01",
+      "host": {
+        "x": 17,
+        "y": 267.265625,
+        "width": 290.796875,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.265625,
+        "width": 290.796875,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 640,
+      "theme": "light",
+      "anchor": "packet-02",
+      "host": {
+        "x": 332.1875,
+        "y": 267.265625,
+        "width": 290.8125,
+        "height": 200
+      },
+      "iframe": {
+        "x": 332.1875,
+        "y": 267.265625,
+        "width": 290.8125,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 640,
+      "theme": "light",
+      "anchor": "packet-03",
+      "host": {
+        "x": 17,
+        "y": 267.28125,
+        "width": 290.796875,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.28125,
+        "width": 290.796875,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 640,
+      "theme": "light",
+      "anchor": "packet-04",
+      "host": {
+        "x": 332.1875,
+        "y": 267.28125,
+        "width": 290.8125,
+        "height": 200
+      },
+      "iframe": {
+        "x": 332.1875,
+        "y": 267.28125,
+        "width": 290.8125,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 640,
+      "theme": "light",
+      "anchor": "packet-05",
+      "host": {
+        "x": 17,
+        "y": 267.71875,
+        "width": 290.796875,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.71875,
+        "width": 290.796875,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 640,
+      "theme": "light",
+      "anchor": "packet-06",
+      "host": {
+        "x": 332.1875,
+        "y": 267.71875,
+        "width": 290.8125,
+        "height": 200
+      },
+      "iframe": {
+        "x": 332.1875,
+        "y": 267.71875,
+        "width": 290.8125,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 640,
+      "theme": "light",
+      "anchor": "packet-07",
+      "host": {
+        "x": 17,
+        "y": 267.71875,
+        "width": 290.796875,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.71875,
+        "width": 290.796875,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 640,
+      "theme": "dark",
+      "anchor": "company-overview",
+      "host": {
+        "x": 16,
+        "y": 125.109375,
+        "width": 608,
+        "height": 342
+      },
+      "iframe": {
+        "x": 16,
+        "y": 125.109375,
+        "width": 608,
+        "height": 342
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 640,
+      "theme": "dark",
+      "anchor": "packet-01",
+      "host": {
+        "x": 17,
+        "y": 267.265625,
+        "width": 290.796875,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.265625,
+        "width": 290.796875,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 640,
+      "theme": "dark",
+      "anchor": "packet-02",
+      "host": {
+        "x": 332.1875,
+        "y": 267.265625,
+        "width": 290.8125,
+        "height": 200
+      },
+      "iframe": {
+        "x": 332.1875,
+        "y": 267.265625,
+        "width": 290.8125,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 640,
+      "theme": "dark",
+      "anchor": "packet-03",
+      "host": {
+        "x": 17,
+        "y": 267.28125,
+        "width": 290.796875,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.28125,
+        "width": 290.796875,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 640,
+      "theme": "dark",
+      "anchor": "packet-04",
+      "host": {
+        "x": 332.1875,
+        "y": 267.28125,
+        "width": 290.8125,
+        "height": 200
+      },
+      "iframe": {
+        "x": 332.1875,
+        "y": 267.28125,
+        "width": 290.8125,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 640,
+      "theme": "dark",
+      "anchor": "packet-05",
+      "host": {
+        "x": 17,
+        "y": 267.71875,
+        "width": 290.796875,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.71875,
+        "width": 290.796875,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 640,
+      "theme": "dark",
+      "anchor": "packet-06",
+      "host": {
+        "x": 332.1875,
+        "y": 267.71875,
+        "width": 290.8125,
+        "height": 200
+      },
+      "iframe": {
+        "x": 332.1875,
+        "y": 267.71875,
+        "width": 290.8125,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 640,
+      "theme": "dark",
+      "anchor": "packet-07",
+      "host": {
+        "x": 17,
+        "y": 267.71875,
+        "width": 290.796875,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.71875,
+        "width": 290.796875,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "anchor": "company-overview",
+      "host": {
+        "x": 16,
+        "y": 53.359375,
+        "width": 736,
+        "height": 414
+      },
+      "iframe": {
+        "x": 16,
+        "y": 53.359375,
+        "width": 736,
+        "height": 414
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "anchor": "packet-01",
+      "host": {
+        "x": 17,
+        "y": 267.359375,
+        "width": 354.796875,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.359375,
+        "width": 354.796875,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "anchor": "packet-02",
+      "host": {
+        "x": 396.1875,
+        "y": 267.359375,
+        "width": 354.8125,
+        "height": 200
+      },
+      "iframe": {
+        "x": 396.1875,
+        "y": 267.359375,
+        "width": 354.8125,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "anchor": "packet-03",
+      "host": {
+        "x": 17,
+        "y": 267.78125,
+        "width": 354.796875,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.78125,
+        "width": 354.796875,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "anchor": "packet-04",
+      "host": {
+        "x": 396.1875,
+        "y": 267.78125,
+        "width": 354.8125,
+        "height": 200
+      },
+      "iframe": {
+        "x": 396.1875,
+        "y": 267.78125,
+        "width": 354.8125,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "anchor": "packet-05",
+      "host": {
+        "x": 17,
+        "y": 267.21875,
+        "width": 354.796875,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.21875,
+        "width": 354.796875,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "anchor": "packet-06",
+      "host": {
+        "x": 396.1875,
+        "y": 267.21875,
+        "width": 354.8125,
+        "height": 200
+      },
+      "iframe": {
+        "x": 396.1875,
+        "y": 267.21875,
+        "width": 354.8125,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "anchor": "packet-07",
+      "host": {
+        "x": 17,
+        "y": 267.65625,
+        "width": 354.796875,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.65625,
+        "width": 354.796875,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "anchor": "company-overview",
+      "host": {
+        "x": 16,
+        "y": 53.359375,
+        "width": 736,
+        "height": 414
+      },
+      "iframe": {
+        "x": 16,
+        "y": 53.359375,
+        "width": 736,
+        "height": 414
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "anchor": "packet-01",
+      "host": {
+        "x": 17,
+        "y": 267.359375,
+        "width": 354.796875,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.359375,
+        "width": 354.796875,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "anchor": "packet-02",
+      "host": {
+        "x": 396.1875,
+        "y": 267.359375,
+        "width": 354.8125,
+        "height": 200
+      },
+      "iframe": {
+        "x": 396.1875,
+        "y": 267.359375,
+        "width": 354.8125,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "anchor": "packet-03",
+      "host": {
+        "x": 17,
+        "y": 267.78125,
+        "width": 354.796875,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.78125,
+        "width": 354.796875,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "anchor": "packet-04",
+      "host": {
+        "x": 396.1875,
+        "y": 267.78125,
+        "width": 354.8125,
+        "height": 200
+      },
+      "iframe": {
+        "x": 396.1875,
+        "y": 267.78125,
+        "width": 354.8125,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "anchor": "packet-05",
+      "host": {
+        "x": 17,
+        "y": 267.21875,
+        "width": 354.796875,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.21875,
+        "width": 354.796875,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "anchor": "packet-06",
+      "host": {
+        "x": 396.1875,
+        "y": 267.21875,
+        "width": 354.8125,
+        "height": 200
+      },
+      "iframe": {
+        "x": 396.1875,
+        "y": 267.21875,
+        "width": 354.8125,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "anchor": "packet-07",
+      "host": {
+        "x": 17,
+        "y": 267.65625,
+        "width": 354.796875,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.65625,
+        "width": 354.796875,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1024,
+      "theme": "light",
+      "anchor": "company-overview",
+      "host": {
+        "x": 16,
+        "y": 199.828125,
+        "width": 475.515625,
+        "height": 267.46875
+      },
+      "iframe": {
+        "x": 16,
+        "y": 199.828125,
+        "width": 475.515625,
+        "height": 267.46875
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1024,
+      "theme": "light",
+      "anchor": "packet-01",
+      "host": {
+        "x": 17,
+        "y": 267.25,
+        "width": 313.734375,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.25,
+        "width": 313.734375,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1024,
+      "theme": "light",
+      "anchor": "packet-02",
+      "host": {
+        "x": 355.125,
+        "y": 267.25,
+        "width": 313.734375,
+        "height": 200
+      },
+      "iframe": {
+        "x": 355.125,
+        "y": 267.25,
+        "width": 313.734375,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1024,
+      "theme": "light",
+      "anchor": "packet-03",
+      "host": {
+        "x": 693.25,
+        "y": 267.25,
+        "width": 313.75,
+        "height": 200
+      },
+      "iframe": {
+        "x": 693.25,
+        "y": 267.25,
+        "width": 313.75,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1024,
+      "theme": "light",
+      "anchor": "packet-04",
+      "host": {
+        "x": 17,
+        "y": 267.875,
+        "width": 313.734375,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.875,
+        "width": 313.734375,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1024,
+      "theme": "light",
+      "anchor": "packet-05",
+      "host": {
+        "x": 355.125,
+        "y": 267.875,
+        "width": 313.734375,
+        "height": 200
+      },
+      "iframe": {
+        "x": 355.125,
+        "y": 267.875,
+        "width": 313.734375,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1024,
+      "theme": "light",
+      "anchor": "packet-06",
+      "host": {
+        "x": 693.25,
+        "y": 267.875,
+        "width": 313.75,
+        "height": 200
+      },
+      "iframe": {
+        "x": 693.25,
+        "y": 267.875,
+        "width": 313.75,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1024,
+      "theme": "light",
+      "anchor": "packet-07",
+      "host": {
+        "x": 17,
+        "y": 268.078125,
+        "width": 313.734375,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 268.078125,
+        "width": 313.734375,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1024,
+      "theme": "dark",
+      "anchor": "company-overview",
+      "host": {
+        "x": 16,
+        "y": 199.828125,
+        "width": 475.515625,
+        "height": 267.46875
+      },
+      "iframe": {
+        "x": 16,
+        "y": 199.828125,
+        "width": 475.515625,
+        "height": 267.46875
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1024,
+      "theme": "dark",
+      "anchor": "packet-01",
+      "host": {
+        "x": 17,
+        "y": 267.25,
+        "width": 313.734375,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.25,
+        "width": 313.734375,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1024,
+      "theme": "dark",
+      "anchor": "packet-02",
+      "host": {
+        "x": 355.125,
+        "y": 267.25,
+        "width": 313.734375,
+        "height": 200
+      },
+      "iframe": {
+        "x": 355.125,
+        "y": 267.25,
+        "width": 313.734375,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1024,
+      "theme": "dark",
+      "anchor": "packet-03",
+      "host": {
+        "x": 693.25,
+        "y": 267.25,
+        "width": 313.75,
+        "height": 200
+      },
+      "iframe": {
+        "x": 693.25,
+        "y": 267.25,
+        "width": 313.75,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1024,
+      "theme": "dark",
+      "anchor": "packet-04",
+      "host": {
+        "x": 17,
+        "y": 267.875,
+        "width": 313.734375,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.875,
+        "width": 313.734375,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1024,
+      "theme": "dark",
+      "anchor": "packet-05",
+      "host": {
+        "x": 355.125,
+        "y": 267.875,
+        "width": 313.734375,
+        "height": 200
+      },
+      "iframe": {
+        "x": 355.125,
+        "y": 267.875,
+        "width": 313.734375,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1024,
+      "theme": "dark",
+      "anchor": "packet-06",
+      "host": {
+        "x": 693.25,
+        "y": 267.875,
+        "width": 313.75,
+        "height": 200
+      },
+      "iframe": {
+        "x": 693.25,
+        "y": 267.875,
+        "width": 313.75,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1024,
+      "theme": "dark",
+      "anchor": "packet-07",
+      "host": {
+        "x": 17,
+        "y": 268.078125,
+        "width": 313.734375,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 268.078125,
+        "width": 313.734375,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1101,
+      "theme": "light",
+      "anchor": "company-overview",
+      "host": {
+        "x": 16,
+        "y": 178.953125,
+        "width": 512.484375,
+        "height": 288.265625
+      },
+      "iframe": {
+        "x": 16,
+        "y": 178.953125,
+        "width": 512.484375,
+        "height": 288.265625
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1101,
+      "theme": "light",
+      "anchor": "packet-01",
+      "host": {
+        "x": 17,
+        "y": 267.453125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.453125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1101,
+      "theme": "light",
+      "anchor": "packet-02",
+      "host": {
+        "x": 380.796875,
+        "y": 267.453125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "iframe": {
+        "x": 380.796875,
+        "y": 267.453125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1101,
+      "theme": "light",
+      "anchor": "packet-03",
+      "host": {
+        "x": 744.59375,
+        "y": 267.453125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "iframe": {
+        "x": 744.59375,
+        "y": 267.453125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1101,
+      "theme": "light",
+      "anchor": "packet-04",
+      "host": {
+        "x": 17,
+        "y": 267.328125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.328125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1101,
+      "theme": "light",
+      "anchor": "packet-05",
+      "host": {
+        "x": 380.796875,
+        "y": 267.328125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "iframe": {
+        "x": 380.796875,
+        "y": 267.328125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1101,
+      "theme": "light",
+      "anchor": "packet-06",
+      "host": {
+        "x": 744.59375,
+        "y": 267.328125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "iframe": {
+        "x": 744.59375,
+        "y": 267.328125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1101,
+      "theme": "light",
+      "anchor": "packet-07",
+      "host": {
+        "x": 17,
+        "y": 267.203125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.203125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1101,
+      "theme": "dark",
+      "anchor": "company-overview",
+      "host": {
+        "x": 16,
+        "y": 178.953125,
+        "width": 512.484375,
+        "height": 288.265625
+      },
+      "iframe": {
+        "x": 16,
+        "y": 178.953125,
+        "width": 512.484375,
+        "height": 288.265625
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1101,
+      "theme": "dark",
+      "anchor": "packet-01",
+      "host": {
+        "x": 17,
+        "y": 267.453125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.453125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1101,
+      "theme": "dark",
+      "anchor": "packet-02",
+      "host": {
+        "x": 380.796875,
+        "y": 267.453125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "iframe": {
+        "x": 380.796875,
+        "y": 267.453125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1101,
+      "theme": "dark",
+      "anchor": "packet-03",
+      "host": {
+        "x": 744.59375,
+        "y": 267.453125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "iframe": {
+        "x": 744.59375,
+        "y": 267.453125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1101,
+      "theme": "dark",
+      "anchor": "packet-04",
+      "host": {
+        "x": 17,
+        "y": 267.328125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.328125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1101,
+      "theme": "dark",
+      "anchor": "packet-05",
+      "host": {
+        "x": 380.796875,
+        "y": 267.328125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "iframe": {
+        "x": 380.796875,
+        "y": 267.328125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1101,
+      "theme": "dark",
+      "anchor": "packet-06",
+      "host": {
+        "x": 744.59375,
+        "y": 267.328125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "iframe": {
+        "x": 744.59375,
+        "y": 267.328125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1101,
+      "theme": "dark",
+      "anchor": "packet-07",
+      "host": {
+        "x": 17,
+        "y": 267.203125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "iframe": {
+        "x": 17,
+        "y": 267.203125,
+        "width": 339.40625,
+        "height": 200
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "anchor": "company-overview",
+      "host": {
+        "x": 48,
+        "y": 148.234375,
+        "width": 568,
+        "height": 319.5
+      },
+      "iframe": {
+        "x": 48,
+        "y": 148.234375,
+        "width": 568,
+        "height": 319.5
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "anchor": "packet-01",
+      "host": {
+        "x": 49,
+        "y": 255.328125,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "iframe": {
+        "x": 49,
+        "y": 255.328125,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "anchor": "packet-02",
+      "host": {
+        "x": 451.125,
+        "y": 255.328125,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "iframe": {
+        "x": 451.125,
+        "y": 255.328125,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "anchor": "packet-03",
+      "host": {
+        "x": 853.25,
+        "y": 255.328125,
+        "width": 377.75,
+        "height": 212.484375
+      },
+      "iframe": {
+        "x": 853.25,
+        "y": 255.328125,
+        "width": 377.75,
+        "height": 212.484375
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "anchor": "packet-04",
+      "host": {
+        "x": 49,
+        "y": 255.375,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "iframe": {
+        "x": 49,
+        "y": 255.375,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "anchor": "packet-05",
+      "host": {
+        "x": 451.125,
+        "y": 255.375,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "iframe": {
+        "x": 451.125,
+        "y": 255.375,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "anchor": "packet-06",
+      "host": {
+        "x": 853.25,
+        "y": 255.375,
+        "width": 377.75,
+        "height": 212.484375
+      },
+      "iframe": {
+        "x": 853.25,
+        "y": 255.375,
+        "width": 377.75,
+        "height": 212.484375
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "anchor": "packet-07",
+      "host": {
+        "x": 49,
+        "y": 255,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "iframe": {
+        "x": 49,
+        "y": 255,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "anchor": "company-overview",
+      "host": {
+        "x": 48,
+        "y": 148.234375,
+        "width": 568,
+        "height": 319.5
+      },
+      "iframe": {
+        "x": 48,
+        "y": 148.234375,
+        "width": 568,
+        "height": 319.5
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "anchor": "packet-01",
+      "host": {
+        "x": 49,
+        "y": 255.328125,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "iframe": {
+        "x": 49,
+        "y": 255.328125,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "anchor": "packet-02",
+      "host": {
+        "x": 451.125,
+        "y": 255.328125,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "iframe": {
+        "x": 451.125,
+        "y": 255.328125,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "anchor": "packet-03",
+      "host": {
+        "x": 853.25,
+        "y": 255.328125,
+        "width": 377.75,
+        "height": 212.484375
+      },
+      "iframe": {
+        "x": 853.25,
+        "y": 255.328125,
+        "width": 377.75,
+        "height": 212.484375
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "anchor": "packet-04",
+      "host": {
+        "x": 49,
+        "y": 255.375,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "iframe": {
+        "x": 49,
+        "y": 255.375,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "anchor": "packet-05",
+      "host": {
+        "x": 451.125,
+        "y": 255.375,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "iframe": {
+        "x": 451.125,
+        "y": 255.375,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "anchor": "packet-06",
+      "host": {
+        "x": 853.25,
+        "y": 255.375,
+        "width": 377.75,
+        "height": 212.484375
+      },
+      "iframe": {
+        "x": 853.25,
+        "y": 255.375,
+        "width": 377.75,
+        "height": 212.484375
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "anchor": "packet-07",
+      "host": {
+        "x": 49,
+        "y": 255,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "iframe": {
+        "x": 49,
+        "y": 255,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "anchor": "company-overview",
+      "host": {
+        "x": 128,
+        "y": 148.4375,
+        "width": 568,
+        "height": 319.5
+      },
+      "iframe": {
+        "x": 128,
+        "y": 148.4375,
+        "width": 568,
+        "height": 319.5
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "anchor": "packet-01",
+      "host": {
+        "x": 129,
+        "y": 257.609375,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "iframe": {
+        "x": 129,
+        "y": 257.609375,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "anchor": "packet-02",
+      "host": {
+        "x": 531.125,
+        "y": 255.609375,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "iframe": {
+        "x": 531.125,
+        "y": 255.609375,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "anchor": "packet-03",
+      "host": {
+        "x": 933.25,
+        "y": 255.609375,
+        "width": 377.75,
+        "height": 212.484375
+      },
+      "iframe": {
+        "x": 933.25,
+        "y": 255.609375,
+        "width": 377.75,
+        "height": 212.484375
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "anchor": "packet-04",
+      "host": {
+        "x": 129,
+        "y": 255.65625,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "iframe": {
+        "x": 129,
+        "y": 254.65625,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "anchor": "packet-05",
+      "host": {
+        "x": 531.125,
+        "y": 254.65625,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "iframe": {
+        "x": 531.125,
+        "y": 254.65625,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "anchor": "packet-06",
+      "host": {
+        "x": 933.25,
+        "y": 254.65625,
+        "width": 377.75,
+        "height": 212.484375
+      },
+      "iframe": {
+        "x": 933.25,
+        "y": 254.65625,
+        "width": 377.75,
+        "height": 212.484375
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "anchor": "packet-07",
+      "host": {
+        "x": 129,
+        "y": 255.28125,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "iframe": {
+        "x": 129,
+        "y": 255.28125,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "anchor": "company-overview",
+      "host": {
+        "x": 128,
+        "y": 148.4375,
+        "width": 568,
+        "height": 319.5
+      },
+      "iframe": {
+        "x": 128,
+        "y": 148.4375,
+        "width": 568,
+        "height": 319.5
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "anchor": "packet-01",
+      "host": {
+        "x": 129,
+        "y": 259.609375,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "iframe": {
+        "x": 129,
+        "y": 259.609375,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "anchor": "packet-02",
+      "host": {
+        "x": 531.125,
+        "y": 255.609375,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "iframe": {
+        "x": 531.125,
+        "y": 255.609375,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "anchor": "packet-03",
+      "host": {
+        "x": 933.25,
+        "y": 255.609375,
+        "width": 377.75,
+        "height": 212.484375
+      },
+      "iframe": {
+        "x": 933.25,
+        "y": 255.609375,
+        "width": 377.75,
+        "height": 212.484375
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "anchor": "packet-04",
+      "host": {
+        "x": 129,
+        "y": 254.65625,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "iframe": {
+        "x": 129,
+        "y": 254.65625,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "anchor": "packet-05",
+      "host": {
+        "x": 531.125,
+        "y": 254.65625,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "iframe": {
+        "x": 531.125,
+        "y": 254.65625,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "anchor": "packet-06",
+      "host": {
+        "x": 933.25,
+        "y": 254.65625,
+        "width": 377.75,
+        "height": 212.484375
+      },
+      "iframe": {
+        "x": 933.25,
+        "y": 254.65625,
+        "width": 377.75,
+        "height": 212.484375
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "anchor": "packet-07",
+      "host": {
+        "x": 129,
+        "y": 255.28125,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "iframe": {
+        "x": 129,
+        "y": 255.28125,
+        "width": 377.734375,
+        "height": 212.46875
+      },
+      "computed": {
+        "aspectRatio": "16 / 9",
+        "minHeight": "200px"
+      }
+    }
+  ],
+  "external_requests": [
+    {
+      "scenario": "all-eight-keyboard",
+      "url": "https://www.youtube-nocookie.com/embed/8yhyoRTAix8?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "all-eight-keyboard",
+      "url": "https://www.youtube-nocookie.com/embed/Rf2ccqA9Hck?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "all-eight-keyboard",
+      "url": "https://www.youtube-nocookie.com/embed/Q2rzpBO6wDo?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "all-eight-keyboard",
+      "url": "https://www.youtube-nocookie.com/embed/q25nVYmujYM?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "all-eight-keyboard",
+      "url": "https://www.youtube-nocookie.com/embed/neanF-Gpc4w?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "all-eight-keyboard",
+      "url": "https://www.youtube-nocookie.com/embed/o0x4x9Ym_3U?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "all-eight-keyboard",
+      "url": "https://www.youtube-nocookie.com/embed/HdivkKw4N6I?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "all-eight-keyboard",
+      "url": "https://www.youtube-nocookie.com/embed/G4ihEgnN81A?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "all-eight-keyboard",
+      "url": "https://www.youtube-nocookie.com/embed/8yhyoRTAix8?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "saved-analytics-True",
+      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-KBV88BVM",
+      "resource_type": "script",
+      "method": "GET",
+      "headers": {
+        "accept": "*/*",
+        "referer": "http://127.0.0.1:44279/",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "consented-analytics-script",
+      "mock": "inert JavaScript; no live telemetry"
+    },
+    {
+      "scenario": "saved-analytics-True",
+      "url": "https://www.clarity.ms/tag/z1tfowyskv",
+      "resource_type": "script",
+      "method": "GET",
+      "headers": {
+        "accept": "*/*",
+        "referer": "http://127.0.0.1:44279/",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "consented-analytics-script",
+      "mock": "inert JavaScript; no live telemetry"
+    },
+    {
+      "scenario": "saved-analytics-True",
+      "url": "https://www.youtube-nocookie.com/embed/Rf2ccqA9Hck?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "saved-analytics-True",
+      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-KBV88BVM",
+      "resource_type": "script",
+      "method": "GET",
+      "headers": {
+        "accept": "*/*",
+        "referer": "http://127.0.0.1:44279/",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "consented-analytics-script",
+      "mock": "inert JavaScript; no live telemetry"
+    },
+    {
+      "scenario": "saved-analytics-True",
+      "url": "https://www.clarity.ms/tag/z1tfowyskv",
+      "resource_type": "script",
+      "method": "GET",
+      "headers": {
+        "accept": "*/*",
+        "referer": "http://127.0.0.1:44279/",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "consented-analytics-script",
+      "mock": "inert JavaScript; no live telemetry"
+    },
+    {
+      "scenario": "new-analytics-choice",
+      "url": "https://www.clarity.ms/tag/z1tfowyskv",
+      "resource_type": "script",
+      "method": "GET",
+      "headers": {
+        "accept": "*/*",
+        "referer": "http://127.0.0.1:44279/",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "consented-analytics-script",
+      "mock": "inert JavaScript; no live telemetry"
+    },
+    {
+      "scenario": "new-analytics-choice",
+      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-KBV88BVM",
+      "resource_type": "script",
+      "method": "GET",
+      "headers": {
+        "accept": "*/*",
+        "referer": "http://127.0.0.1:44279/",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "consented-analytics-script",
+      "mock": "inert JavaScript; no live telemetry"
+    },
+    {
+      "scenario": "tampered-video-id",
+      "url": "https://www.youtube-nocookie.com/embed/8yhyoRTAix8?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "unavailable-provider",
+      "url": "https://www.youtube-nocookie.com/embed/8yhyoRTAix8?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "aborted to simulate unavailable embed"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/8yhyoRTAix8?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Rf2ccqA9Hck?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Q2rzpBO6wDo?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/q25nVYmujYM?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/neanF-Gpc4w?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/o0x4x9Ym_3U?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/HdivkKw4N6I?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/G4ihEgnN81A?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/8yhyoRTAix8?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Rf2ccqA9Hck?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Q2rzpBO6wDo?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/q25nVYmujYM?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/neanF-Gpc4w?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/o0x4x9Ym_3U?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/HdivkKw4N6I?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/G4ihEgnN81A?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/8yhyoRTAix8?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Rf2ccqA9Hck?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Q2rzpBO6wDo?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/q25nVYmujYM?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/neanF-Gpc4w?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/o0x4x9Ym_3U?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/HdivkKw4N6I?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/G4ihEgnN81A?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/8yhyoRTAix8?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Rf2ccqA9Hck?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Q2rzpBO6wDo?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/q25nVYmujYM?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/neanF-Gpc4w?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/o0x4x9Ym_3U?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/HdivkKw4N6I?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/G4ihEgnN81A?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/8yhyoRTAix8?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Rf2ccqA9Hck?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Q2rzpBO6wDo?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/q25nVYmujYM?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/neanF-Gpc4w?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/o0x4x9Ym_3U?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/HdivkKw4N6I?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/G4ihEgnN81A?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/8yhyoRTAix8?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Rf2ccqA9Hck?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Q2rzpBO6wDo?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/q25nVYmujYM?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/neanF-Gpc4w?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/o0x4x9Ym_3U?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/HdivkKw4N6I?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/G4ihEgnN81A?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/8yhyoRTAix8?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Rf2ccqA9Hck?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Q2rzpBO6wDo?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/q25nVYmujYM?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/neanF-Gpc4w?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/o0x4x9Ym_3U?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/HdivkKw4N6I?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/G4ihEgnN81A?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/8yhyoRTAix8?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Rf2ccqA9Hck?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Q2rzpBO6wDo?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/q25nVYmujYM?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/neanF-Gpc4w?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/o0x4x9Ym_3U?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/HdivkKw4N6I?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/G4ihEgnN81A?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/8yhyoRTAix8?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Rf2ccqA9Hck?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Q2rzpBO6wDo?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/q25nVYmujYM?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/neanF-Gpc4w?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/o0x4x9Ym_3U?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/HdivkKw4N6I?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/G4ihEgnN81A?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/8yhyoRTAix8?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Rf2ccqA9Hck?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Q2rzpBO6wDo?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/q25nVYmujYM?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/neanF-Gpc4w?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/o0x4x9Ym_3U?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/HdivkKw4N6I?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/G4ihEgnN81A?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/8yhyoRTAix8?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Rf2ccqA9Hck?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Q2rzpBO6wDo?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/q25nVYmujYM?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/neanF-Gpc4w?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/o0x4x9Ym_3U?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/HdivkKw4N6I?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/G4ihEgnN81A?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/8yhyoRTAix8?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Rf2ccqA9Hck?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Q2rzpBO6wDo?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/q25nVYmujYM?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/neanF-Gpc4w?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/o0x4x9Ym_3U?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/HdivkKw4N6I?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/G4ihEgnN81A?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/8yhyoRTAix8?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Rf2ccqA9Hck?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Q2rzpBO6wDo?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/q25nVYmujYM?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/neanF-Gpc4w?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/o0x4x9Ym_3U?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/HdivkKw4N6I?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/G4ihEgnN81A?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/8yhyoRTAix8?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Rf2ccqA9Hck?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Q2rzpBO6wDo?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/q25nVYmujYM?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/neanF-Gpc4w?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/o0x4x9Ym_3U?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/HdivkKw4N6I?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/G4ihEgnN81A?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/8yhyoRTAix8?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Rf2ccqA9Hck?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Q2rzpBO6wDo?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/q25nVYmujYM?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/neanF-Gpc4w?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/o0x4x9Ym_3U?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/HdivkKw4N6I?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/G4ihEgnN81A?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/8yhyoRTAix8?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Rf2ccqA9Hck?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/Q2rzpBO6wDo?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/q25nVYmujYM?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/neanF-Gpc4w?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/o0x4x9Ym_3U?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/HdivkKw4N6I?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "activated-responsive",
+      "url": "https://www.youtube-nocookie.com/embed/G4ihEgnN81A?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    },
+    {
+      "scenario": "no-javascript",
+      "url": "https://www.youtube.com/watch?v=8yhyoRTAix8",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "watch",
+      "mock": "direct-link destination HTML"
+    },
+    {
+      "scenario": "no-javascript",
+      "url": "https://www.youtube.com/watch?v=Rf2ccqA9Hck",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "watch",
+      "mock": "direct-link destination HTML"
+    },
+    {
+      "scenario": "no-javascript",
+      "url": "https://www.youtube.com/watch?v=Q2rzpBO6wDo",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "watch",
+      "mock": "direct-link destination HTML"
+    },
+    {
+      "scenario": "no-javascript",
+      "url": "https://www.youtube.com/watch?v=q25nVYmujYM",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "watch",
+      "mock": "direct-link destination HTML"
+    },
+    {
+      "scenario": "no-javascript",
+      "url": "https://www.youtube.com/watch?v=neanF-Gpc4w",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "watch",
+      "mock": "direct-link destination HTML"
+    },
+    {
+      "scenario": "no-javascript",
+      "url": "https://www.youtube.com/watch?v=o0x4x9Ym_3U",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "watch",
+      "mock": "direct-link destination HTML"
+    },
+    {
+      "scenario": "no-javascript",
+      "url": "https://www.youtube.com/watch?v=HdivkKw4N6I",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "watch",
+      "mock": "direct-link destination HTML"
+    },
+    {
+      "scenario": "no-javascript",
+      "url": "https://www.youtube.com/watch?v=G4ihEgnN81A",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "watch",
+      "mock": "direct-link destination HTML"
+    },
+    {
+      "scenario": "negative-csp-probes",
+      "url": "https://www.youtube-nocookie.com/embed/8yhyoRTAix8?autoplay=1&playsinline=1&rel=0&cc_load_policy=1",
+      "resource_type": "document",
+      "method": "GET",
+      "headers": {
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "referer": "http://127.0.0.1:44279/",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+        "sec-ch-ua": "\"Not:A-Brand\";v=\"8\", \"Chromium\";v=\"156\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Linux\""
+      },
+      "kind": "embed",
+      "mock": "labeled HTML, not real playback"
+    }
+  ],
+  "javascript_csp_errors": [
+    {
+      "scenario": "negative-csp-probes",
+      "kind": "csp",
+      "expected": true,
+      "message": "Framing 'https://www.youtube.com/' violates the following Content Security Policy directive: \"frame-src https://www.youtube-nocookie.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com\". The request has been blocked.\n"
+    },
+    {
+      "scenario": "negative-csp-probes",
+      "kind": "csp",
+      "expected": true,
+      "message": "Framing 'https://player.example.test/' violates the following Content Security Policy directive: \"frame-src https://www.youtube-nocookie.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com\". The request has been blocked.\n"
+    },
+    {
+      "scenario": "negative-csp-probes",
+      "kind": "csp",
+      "expected": true,
+      "message": "Framing 'https://www.youtube-nocookie.com.attacker.test/' violates the following Content Security Policy directive: \"frame-src https://www.youtube-nocookie.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://pagead2.googlesyndication.com\". The request has been blocked.\n"
+    }
+  ],
+  "telemetry": "All external requests intercepted and mocked or aborted; no live provider telemetry."
+}
