@@ -44,6 +44,14 @@ function pageSchema(page) {
     { "@context": "https://schema.org", "@type": "WebSite", "@id": `${site.url}/#website`, name: site.name, url: site.url, publisher: { "@id": `${site.url}/#organization` }, inLanguage: "en-US" },
   ];
   if (page.faq) graph.push({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqsForSchema.map(([question, answer]) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) });
+  if (page.companyOverview) graph.push({
+    "@context": "https://schema.org", "@type": "WebPage", "@id": `${site.url}/#webpage`,
+    url: `${site.url}/`, name: page.title, description: page.description, inLanguage: "en-US",
+    isPartOf: { "@id": `${site.url}/#website` }, about: { "@id": `${site.url}/#organization` },
+    hasPart: { "@type": "WebPageElement", "@id": `${site.url}/#company-overview`, name: "Company Overview",
+      description: "An introduction to ReadyPackets and its professionally prepared business packets.",
+      about: { "@type": "CreativeWork", name: tutorialVideos[0].title, url: videoUrl(tutorialVideos[0]), creator: { "@id": `${site.url}/#organization` } } },
+  });
   if (page.tutorials) graph.push({
     "@context": "https://schema.org", "@type": "CollectionPage", "@id": `${site.url}/tutorials.html#webpage`,
     url: `${site.url}/tutorials.html`, name: "ReadyPackets Tutorials", description: page.description,

@@ -13,7 +13,7 @@ All public customer-entry calls to action use the primary portal root (`https://
 
 ## What ships
 
-- Story-led landing page with an explanation of the ReadyPackets process
+- Story-led landing page with an explanation of the ReadyPackets process and the official Company Overview video directly below the hero; click-to-load playback and a direct YouTube fallback
 - Public pages for process, solution areas, FAQ, about, contact, privacy/cookies, accessibility, Terms of Use, and Refund Policy
 - An accessible, price-free packet explorer for seven approved offerings and all 19 associated tiers; opening a packet expands the full-width responsive comparison with every tier, timeline, outcome, and included offering/expandable source description from Product Matrix v4.0
 - Tutorials page with all eight official channel videos verified December 27, 2026: Company Overview and Packet 1–7, mapped to the seven current packet offerings; local previews, user-activated privacy-enhanced embedded playback and retained direct YouTube links
@@ -59,6 +59,8 @@ The optional development browser regression runner is `python3 scripts/test-brow
 Packet 7 uses a neutral first-party HTML/CSS preview because its official thumbnail contains a discount claim. The public site remains price-free, and the official video link is unchanged. The other seven previews are locally hosted official JPEG thumbnails. Automated About/Tutorials accessibility checks run with `python3 scripts/test-accessibility.py --axe-script /path/to/trusted/axe.min.js`; the scanner is development-only and never copied to `dist/`.
 
 `python3 scripts/test-tutorial-embeds.py` adds deterministic mocked-provider playback-control/privacy checks. Those tests prove website activation, unloading and URL/permission behavior, not actual YouTube playback or future provider availability. Release evidence distinguishes mocked controls from real live-player observations.
+
+The homepage reuses the same reviewed Company Overview video/helper and player behavior. Its hero link targets `/#company-overview`; the responsive section includes company context, the 3:23 duration, all-tutorials link and embedded-video privacy disclosure. Homepage WebPage/WebPageElement schema references the verified overview without invented upload dates or video-rich-result promises. `python3 scripts/test-homepage-overview.py` checks homepage playback controls, eight-width Light/Dark reflow and trusted development-only accessibility scans. No new website runtime dependency or security-header change is needed.
 
 ## Configuration
 

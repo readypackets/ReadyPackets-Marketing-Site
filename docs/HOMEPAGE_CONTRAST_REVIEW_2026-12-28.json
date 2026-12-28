@@ -1,0 +1,35 @@
+{
+  "checkedAt": "2026-12-28T23:17:16.746292+00:00",
+  "scope": "New Watch Company Overview hero link; CSS source review and conservative full-gradient overlap upper bound, not raster sampling",
+  "foregroundRGB": [
+    255,
+    255,
+    255
+  ],
+  "heroBaseRGB": [
+    13,
+    27,
+    42
+  ],
+  "conservativeMaximumBackgroundRGB": [
+    49.312000000000005,
+    94.624,
+    86.096
+  ],
+  "defaultContrastLowerBound": 7.265920090066883,
+  "hoverForegroundRGB": [
+    13,
+    27,
+    42
+  ],
+  "hoverBackgroundRGB": [
+    255,
+    255,
+    255
+  ],
+  "hoverContrast": 17.393900941155273,
+  "normalTextAAMinimum": 4.5,
+  "passed": true,
+  "axeIncompletePreserved": true,
+  "legalCertification": false
+}

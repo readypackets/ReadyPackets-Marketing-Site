@@ -59,6 +59,10 @@ The public notice and tutorial introduction explain provider connection/viewing 
 
 Official behavior sources checked December 27: [YouTube embedding/privacy-enhanced mode and required HTTP Referer](https://support.google.com/youtube/answer/171780?hl=en), [player parameters and minimum viewport](https://developers.google.com/youtube/player_parameters), and [player errors 101/150/153](https://developers.google.com/youtube/iframe_api_reference). No provider account setting is changed by this update.
 
+## Homepage Company Overview — December 28, 2026
+
+The home page now uses the same player for the official 3:23 Company Overview video. The introduction appears immediately after the hero, uses a first-party preview and includes a disclosure before Play here. The persistent external watch link and Close video behavior are unchanged. No consent version, analytics identifier, frame origin, autoplay delegation or provider SDK changes. The privacy notice now covers both Home and Tutorials. Homepage tests record fresh, essential-only and Analytics-selected states separately, with provider responses mocked for deterministic control checks; actual public player observations remain separate.
+
 ## Sources verified December 19, 2026
 
 - [Google: Install a web container](https://support.google.com/tagmanager/answer/14847097?hl=en) — current supplied snippet form and high-in-head placement.

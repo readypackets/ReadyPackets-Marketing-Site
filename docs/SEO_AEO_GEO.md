@@ -19,6 +19,8 @@ ReadyPackets uses clear, crawlable HTML as the primary discoverability control. 
 
 Tutorial titles, eight native watch links, packet descriptions and reciprocal offering links are present in the initial static HTML without JavaScript or third-party video loading. Embedded players load only on visitor intent; they do not gate crawlable content. The responsive layout is tested across eight widths (320–1440px) and both themes, including all 128 activated player combinations. Automated accessibility scans complement—not replace—manual assistive-technology, caption and legal review. `llms.txt`/`ai.txt` are supplemental discovery hints, not universally adopted indexing standards.
 
+The December 28 homepage addition includes a static Company Overview heading, a written company introduction, the verified 3:23 duration, local preview, native YouTube link, hero anchor and Tutorials link. WebPage/WebPageElement JSON-LD connects the introduction to the canonical homepage, existing Organization and verified overview watch page. The existing sitemap already lists the homepage; no fragment-only URL or duplicate video page is added. `llms.txt` adds the overview anchor and source link without inventing a transcript. This is not VideoObject rich-result markup: the exact upload date remains unknown. No new crawler permissions, training rights or ranking claims are introduced.
+
 ## Content approach
 
 The landing page uses a narrative pattern useful for readers and answer systems:

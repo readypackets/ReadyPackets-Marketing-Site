@@ -291,7 +291,9 @@ with sync_playwright() as p:
         page.locator(".button-row [data-consent-open]").click()
         page.locator("#analytics-preference").check()
         before = len(external)
-        page.locator('#cookie-preferences button[type="submit"]').click()
+        with page.expect_request("https://www.clarity.ms/tag/*", timeout=10000):
+            with page.expect_request("https://www.googletagmanager.com/gtm.js*", timeout=10000):
+                page.locator('#cookie-preferences button[type="submit"]').click()
         page.wait_for_load_state("networkidle")
         assert len(external) == before + 2, external
     check("nested custom 404 has working root assets, preferences and Google coverage", not_found)

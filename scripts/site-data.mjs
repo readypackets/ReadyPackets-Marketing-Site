@@ -63,6 +63,7 @@ export const pages = {
   "index.html": {
     title: "ReadyPackets | Turn a business idea into a prepared business packet",
     description: "ReadyPackets helps founders move from scattered notes to structured business documentation, operating design, and launch-ready materials.",
+    companyOverview: true,
     body: `
       <section class="hero" aria-labelledby="hero-title">
         <div class="wrap hero-grid">
@@ -73,6 +74,7 @@ export const pages = {
             <div class="button-row">
               <a class="button button--gold" href="${site.portalUrl}" data-portal-link>Start your packet <span aria-hidden="true">→</span></a>
               <a class="button button--light" href="process.html">See the process</a>
+              <a class="button button--light" href="#company-overview">Watch Company Overview</a>
             </div>
           </div>
           <aside class="hero-card" aria-label="What ReadyPackets provides">
@@ -85,6 +87,21 @@ export const pages = {
               <li>A practical foundation for the work that comes next</li>
             </ul>
           </aside>
+        </div>
+      </section>
+
+      <section id="company-overview" class="section section--soft" aria-labelledby="home-overview-title">
+        <div class="wrap tutorial-overview">
+          <div>
+            <p class="eyebrow">Meet ReadyPackets · ${tutorialVideos[0].duration}</p>
+            <h2 id="home-overview-title">Company Overview</h2>
+            <p class="lead">Get to know ReadyPackets and the purpose behind a professionally prepared business packet.</p>
+            <p>We help founders organize their ideas and source materials into clear business documentation, operating frameworks, and launch-ready materials. Watch this short introduction, then explore the process and the packet that fits your next step.</p>
+            <p>Choose <strong>Play here</strong> to load YouTube’s privacy-enhanced player inside this page. YouTube then receives connection and viewing information; playing a video does not turn on this website’s optional Analytics. <strong>Watch on YouTube</strong> is always available.</p>
+            <div class="button-row"><a class="button button--outline" href="/tutorials.html">Browse all tutorials <span aria-hidden="true">→</span></a></div>
+            <p><a href="/privacy.html#embedded-videos">About embedded video privacy</a></p>
+          </div>
+          ${tutorialThumbnailHtml(tutorialVideos[0], tutorialVideos[0].title)}
         </div>
       </section>
 
@@ -233,7 +250,7 @@ export const pages = {
     body: `
       <section class="section section--soft"><div class="narrow"><p class="eyebrow">Privacy &amp; cookie notice</p><h1>Clear choices for the ReadyPackets website.</h1><p class="lead">This notice explains how the ReadyPackets website handles essential preferences and optional analytics or advertising. It does not replace the separate portal privacy information that applies to authenticated portal services.</p></div></section>
       <section class="section"><div class="narrow prose">
-        <p class="notice"><strong>Effective date:</strong> December 27, 2026. This operational notice should be reviewed by the organization’s privacy counsel before a public launch in any jurisdiction where specific disclosures, data-processing terms, or consumer-rights notices are required.</p>
+        <p class="notice"><strong>Effective date:</strong> December 28, 2026. This operational notice should be reviewed by the organization’s privacy counsel before a public launch in any jurisdiction where specific disclosures, data-processing terms, or consumer-rights notices are required.</p>
         <h2>1. Scope</h2><p>This notice applies to the public ReadyPackets website at <code>www.readypackets.com</code> and its static pages. The ReadyPackets portal at <code>my.readypackets.com</code> and/or <code>portal.readypackets.com</code> is a separate authenticated service with separate operational data processing.</p>
         <h2>2. Essential storage</h2><p>The site stores a local privacy-preference record so it can remember whether you selected optional Analytics and/or Advertising. It may also store a non-identifying appearance preference when you explicitly choose Light or Dark mode; System mode is the default and follows your device setting without storing a separate appearance choice. This storage is necessary to honor your selections and is not used for advertising profiling.</p>
         <h2>3. Optional analytics</h2><p>Google Tag Manager is configured to load Google Analytics tags for this public website after you actively select Analytics. Neither the Google container nor Microsoft Clarity loads before that choice. Google Analytics may process page visits, device/browser information, online identifiers, and interactions according to the published Google configuration. Google advertising storage, advertising user data, and ad personalization remain denied in this website integration, even if you separately select Advertising. Microsoft Clarity is also configured for this public website and does not load unless you actively select Analytics. When loaded, Clarity may process website interaction and device/browser information in accordance with its provider configuration. The ReadyPackets website does not send custom account identifiers, e-mail addresses, order identifiers, document names, messages, payment information, or portal-authenticated identifiers to Google or Clarity. Google page-location and referrer settings omit query strings and fragments; container tags and enhanced measurement must also be reviewed to avoid collecting sensitive URLs or content. PostHog is not configured; if it is enabled later, its autocapture and session replay remain disabled and it sends only the reviewed marketing-page path event.</p><p>Provider-side settings—such as data region, retention, IP treatment, masking, deletion, access roles, exports, and data-processing terms—must be configured by ReadyPackets before activation. Do not enable a provider until the notice, lawful basis, and applicable transfer safeguards have been reviewed for the relevant audience.</p>
@@ -242,7 +259,7 @@ export const pages = {
         <h2>6. Links to the portal</h2><p>Links to the portal open a separate origin. The ReadyPackets website does not share a portal session cookie, customer record, order, file, or authenticated identifier with the portal.</p>
         <h2>7. Your rights and contact</h2><p>Depending on where you live, you may have rights to request access, correction, deletion, restriction, objection, portability, or information about processing. For general privacy inquiries, contact <a href="mailto:privacy@readypackets.com">privacy@readypackets.com</a>. Do not transmit sensitive portal or order details by ordinary e-mail.</p>
         <h2>8. Updates</h2><p>ReadyPackets may update this notice as the site, providers, or legal requirements change. A revised effective date will be posted on this page. Material changes to optional analytics or advertising require a new consent choice. This update adds Google to the Analytics category, so earlier saved preferences are invalidated and returning visitors are asked to choose again. A saved preference expires after one year.</p>
-        <h2 id="embedded-videos">9. Optional embedded videos</h2><p>The <a href="/tutorials.html">Tutorials page</a> uses locally hosted previews. No YouTube player, remote thumbnail, or provider connection is loaded until you choose <strong>Play here</strong> for a video. That action loads YouTube’s privacy-enhanced player from <code>www.youtube-nocookie.com</code> and requests playback. YouTube then receives connection and viewing information, including your IP address, browser/device information, and the website origin sent as a referrer to enable playback. YouTube may use storage and process information under its own terms; privacy-enhanced mode does not mean anonymous or processing-free playback.</p><p>Choosing a video does not change your website Analytics or Advertising preference. You can choose <strong>Close video</strong> to unload that player; already-sent information is not deleted and an in-flight request may finish. Opening another embedded video unloads the previous one. The separate <strong>Watch on YouTube</strong> links open YouTube directly, including when JavaScript is unavailable or embedded playback is blocked. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google’s privacy policy<span class="sr-only"> (opens in a new tab)</span></a> and <a href="https://support.google.com/youtube/answer/171780?hl=en" target="_blank" rel="noopener noreferrer">YouTube’s embedded-player information<span class="sr-only"> (opens in a new tab)</span></a>.</p>
+        <h2 id="embedded-videos">9. Optional embedded videos</h2><p>The <a href="/#company-overview">Home page Company Overview</a> and <a href="/tutorials.html">Tutorials page</a> use locally hosted previews. No YouTube player, remote thumbnail, or provider connection is loaded until you choose <strong>Play here</strong> for a video. That action loads YouTube’s privacy-enhanced player from <code>www.youtube-nocookie.com</code> and requests playback. YouTube then receives connection and viewing information, including your IP address, browser/device information, and the website origin sent as a referrer to enable playback. YouTube may use storage and process information under its own terms; privacy-enhanced mode does not mean anonymous or processing-free playback.</p><p>Choosing a video does not change your website Analytics or Advertising preference. You can choose <strong>Close video</strong> to unload that player; already-sent information is not deleted and an in-flight request may finish. Opening another embedded video unloads the previous one. The separate <strong>Watch on YouTube</strong> links open YouTube directly, including when JavaScript is unavailable or embedded playback is blocked. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google’s privacy policy<span class="sr-only"> (opens in a new tab)</span></a> and <a href="https://support.google.com/youtube/answer/171780?hl=en" target="_blank" rel="noopener noreferrer">YouTube’s embedded-player information<span class="sr-only"> (opens in a new tab)</span></a>.</p>
       </div></section>
     `,
   },

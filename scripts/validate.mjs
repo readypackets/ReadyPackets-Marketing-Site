@@ -125,6 +125,25 @@ for (const [file, page] of Object.entries(pages)) {
   }
 }
 
+const homepage = await readFile(path.join(dist, "index.html"), "utf8");
+assert.equal((homepage.match(/data-tutorial-video /g) || []).length, 1, "Homepage must contain one Company Overview player");
+assert.match(homepage, /data-video-id="8yhyoRTAix8" data-video-title="Company Overview"/);
+assert.match(homepage, /id="company-overview" class="section section--soft" aria-labelledby="home-overview-title"/);
+assert.match(homepage, /href="#company-overview">Watch Company Overview/);
+assert.match(homepage, /id="home-overview-title">Company Overview<\/h2>/);
+assert.match(homepage, /src="\/assets\/tutorials\/8yhyoRTAix8\.jpg"/);
+assert.match(homepage, /href="https:\/\/www\.youtube\.com\/watch\?v=8yhyoRTAix8" target="_blank" rel="noopener noreferrer"/);
+assert.match(homepage, /href="\/privacy\.html#embedded-videos"/);
+assert.match(homepage, /playing a video does not turn on this website’s optional Analytics/);
+assert.ok(homepage.indexOf('id="company-overview"') < homepage.indexOf('aria-labelledby="story-title"'), "Company introduction should appear directly after the hero");
+assert.ok(!/<iframe|<video|<source/i.test(homepage), "Home must not preload an external player");
+const homepageSchemas = [...homepage.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((match) => JSON.parse(match[1]));
+const homepageSchema = homepageSchemas.find((schema) => schema["@type"] === "WebPage");
+assert.equal(homepageSchema.url, `${site.url}/`);
+assert.equal(homepageSchema.hasPart["@id"], `${site.url}/#company-overview`);
+assert.equal(homepageSchema.hasPart.about.url, videoUrl(tutorialVideos[0]));
+assert.ok(!("uploadDate" in homepageSchema.hasPart.about), "Do not invent video upload metadata");
+
 const robots = await readFile(path.join(dist, "robots.txt"), "utf8");
 const sitemap = await readFile(path.join(dist, "sitemap.xml"), "utf8");
 const llms = await readFile(path.join(dist, "llms.txt"), "utf8");
